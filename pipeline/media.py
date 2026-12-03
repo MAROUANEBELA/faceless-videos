@@ -66,7 +66,7 @@ def tts(text, out_mp3):
         import edge_tts
 
         async def go():
-            c = edge_tts.Communicate(text, VOICE, rate="+12%", boundary="WordBoundary")
+            c = edge_tts.Communicate(text, VOICE, rate="+20%", boundary="WordBoundary")
             with open(out_mp3, "wb") as f:
                 async for ch in c.stream():
                     if ch["type"] == "audio":

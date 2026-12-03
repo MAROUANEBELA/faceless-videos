@@ -56,8 +56,8 @@ window.render=function(t){
  if(sc.foot)h+=`<div class="foot">${sc.foot}</div>`;
  document.getElementById('cam').innerHTML=h;
  // karaoke captions from voice word timings (absolute)
- const W=D.words;let k=W.findIndex(w=>t>=w[0]&&t<w[1]+.08);if(k<0){k=-1;for(let i=0;i<W.length;i++)if(W[i][0]<=t)k=i}
- let cap='';if(k>=0&&t<=W[W.length-1][1]+.4&&!sc.nocap){const g=Math.floor(k/3)*3;cap=W.slice(g,g+3).map((w,i)=>`<span class="${g+i===k?'on':''}">${w[2]}</span>`).join(' ')}
+ const W=D.words.filter(w=>w[0]>=sc.start&&w[0]<sc.end);let k=W.findIndex(w=>t>=w[0]&&t<w[1]+.08);if(k<0){k=-1;for(let i=0;i<W.length;i++)if(W[i][0]<=t)k=i}
+ let cap='';if(k>=0&&W.length&&t<=W[W.length-1][1]+.4&&!sc.nocap){const g=Math.floor(k/3)*3;cap=W.slice(g,g+3).map((w,i)=>`<span class="${g+i===k?'on':''}">${w[2]}</span>`).join(' ')}
  document.getElementById('cap').innerHTML=cap;
  const hot=sc.kind==='hook'&&sc.lines.some(L=>L.col==='red')?'255,59,59':'198,255,61';
  document.getElementById('glow').style.background=`radial-gradient(circle at ${50+20*Math.sin(t*.7)}% ${45+15*Math.cos(t*.5)}%, rgba(${hot},.20), transparent 45%)`;
