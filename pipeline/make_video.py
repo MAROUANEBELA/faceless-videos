@@ -5,7 +5,11 @@ from playwright.sync_api import sync_playwright
 from media import get_image, tts
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "out"; OUT.mkdir(exist_ok=True)
+OUT = ROOT / os.environ.get("OUT_DIR", "out"); OUT.mkdir(exist_ok=True)
+TEMPLATE = ROOT / os.environ.get("TEMPLATE", "pipeline/template.html")
+MUSIC = ROOT / os.environ.get("MUSIC_SCRIPT", "pipeline/beat.py")
+MUSIC_VOL = float(os.environ.get("MUSIC_VOL", "0.35"))
+SCRIPTS = os.environ.get("SCRIPTS_GLOB", "scripts/*.json")
 FPS = 30
 
 
@@ -18,17 +22,17 @@ def build(video):
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
     scenes, words, audio, t = [], [], [], 0.0
     for i, s in enumerate(video["scenes"]):
-        mp3, vdur, w = tts(s["say"], str(work / f"v{i}.mp3")) if s.get("say") else (None, 0, [])
+        mp3, vdur, w = tts(s["say"], str(work / f"v{i}.mp3"), s.get("voice")) if s.get("say") else (None, 0, [])
         dur = max(s.get("min", 1.8), vdur + 0.35)
         img = get_image(s, str(work / f"img{i}.jpg"))
-        scenes.append({**{k: v for k, v in s.items() if k not in ("say", "image_query", "image_prompt")},
+        scenes.append({**{k: v for k, v in s.items() if k not in ("say", "image_query", "image_prompt", "image_file", "voice")},
                        "idx": i, "start": round(t, 3), "end": round(t + dur, 3),
                        "bg": f"img{i}.jpg" if img else None})
         words += [[t + a + 0.1, t + b + 0.1, x] for a, b, x in w]
         if mp3: audio.append((mp3, t + 0.1))
         t += dur
     data = {"scenes": scenes, "words": words, "dur": round(t, 3)}
-    html = (ROOT / "pipeline/template.html").read_text().replace("<script>", "<script>window.DATA=" + json.dumps(data, ensure_ascii=False) + ";", 1)
+    html = TEMPLATE.read_text().replace("<script>", "<script>window.DATA=" + json.dumps(data, ensure_ascii=False) + ";", 1)
     # page lives in build/<id>/ so ../assets must point to repo assets
     (work / "page.html").write_text(html.replace("../assets/", (ROOT / "assets").as_uri() + "/"))
     # frames -> one file per scene
@@ -52,11 +56,11 @@ def build(video):
     (work / "list.txt").write_text("".join(f"file '{x}'\n" for x in parts))
     sh("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt"), "-c", "copy", str(work / "v.mp4"))
     cuts = ",".join(str(s["start"]) for s in scenes[1:])
-    sh(sys.executable, str(ROOT / "pipeline/beat.py"), str(work / "music.wav"), str(round(t, 2)), cuts)
+    sh(sys.executable, str(MUSIC), str(work / "music.wav"), str(round(t, 2)), cuts)
     # mix: voice on top, music ducked under it
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(work / "v.mp4"), "-i", str(work / "music.wav")]
     for f, _ in audio: cmd += ["-i", f]
-    fl = [f"[1:a]volume={0.35 if audio else 0.9}[m]"]
+    fl = [f"[1:a]volume={MUSIC_VOL if audio else 0.9}[m]"]
     for j, (_, off) in enumerate(audio):
         ms = int(off * 1000); fl.append(f"[{j+2}:a]adelay={ms}|{ms},volume=1.6[a{j}]")
     ins = "[m]" + "".join(f"[a{j}]" for j in range(len(audio)))
@@ -69,7 +73,7 @@ def build(video):
 
 
 if __name__ == "__main__":
-    files = sys.argv[1:] or sorted(glob.glob(str(ROOT / "scripts/*.json")))
+    files = sys.argv[1:] or sorted(glob.glob(str(ROOT / SCRIPTS)))
     for f in files:
         for v in json.loads(pathlib.Path(f).read_text()):
             if os.environ.get("FORCE") or not (OUT / f"{v['id']}.mp4").exists():

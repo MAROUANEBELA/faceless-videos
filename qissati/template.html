@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:F;src:url(../assets/qissati/Fredoka.ttf);font-weight:300 700}
+@font-face{font-family:B;src:url(../assets/qissati/BalooBhaijaan2.ttf);font-weight:400 800}
+:root{--cream:#FFF3E2;--ink:#3B2416;--or:#E4572E;--bl:#1F5FA8;--yl:#F2C14E;--soft:#7A5A45}
+html,body{margin:0;background:var(--cream)}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--cream);font-family:F,sans-serif;color:var(--ink)}
+#bgw{position:absolute;inset:0;overflow:hidden}
+#bgw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#paper{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,#FFF8EE,#F6E1C3)}
+#veil{position:absolute;left:0;right:0;top:0;height:860px;background:linear-gradient(#FFF3E2 0%,rgba(255,243,226,.93) 52%,rgba(255,243,226,0))}
+#veil2{position:absolute;left:0;right:0;bottom:0;height:640px;background:linear-gradient(rgba(255,243,226,0),rgba(255,243,226,.9) 55%,#FFF3E2)}
+#cam{position:absolute;inset:0}
+.c{position:absolute;left:60px;right:60px;text-align:center;line-height:1.12;font-weight:700}
+.c em{font-style:normal;color:var(--or)}
+.ar{font-family:B;direction:rtl;font-weight:800}
+.card{position:absolute;left:90px;right:90px;border-radius:44px;background:#FFF8EE;box-shadow:0 30px 70px rgba(60,30,10,.28),0 0 0 10px #fff}
+.pill{display:inline-block;background:#fff;border:4px solid var(--yl);border-radius:999px;padding:12px 30px;font-size:40px;font-weight:600;color:var(--bl);margin:8px}
+#cap{position:absolute;left:70px;right:70px;top:1490px;text-align:center;font-size:62px;line-height:1.35;font-weight:600}
+#cap span{display:inline-block;margin:0 8px;padding:2px 16px;border-radius:16px;background:rgba(255,248,238,.92);color:var(--ink)}
+#cap span.on{background:var(--or);color:#fff}
+#brand{position:absolute;bottom:70px;left:0;right:0;text-align:center}
+#brand div{display:inline-flex;align-items:center;gap:14px;background:rgba(255,248,238,.95);padding:12px 32px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+#brand b{font-family:B;font-size:44px;color:var(--or)}#brand span{font-size:32px;font-weight:600;color:var(--bl)}
+#bar{position:absolute;top:0;left:0;height:12px;background:var(--or)}
+.tag{position:absolute;top:90px;left:80px;font-size:44px;font-weight:600;color:var(--soft)}
+</style></head><body>
+<div id="st"><div id="paper"></div><div id="bgw"></div><div id="veil"></div><div id="veil2"></div><div id="cam"></div><div id="cap"></div>
+<div id="brand"><div><b>قصتي</b><span>Qissati · @qissati.livres</span></div></div><div id="bar"></div></div>
+<script>
+const D=window.DATA;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=x=>1-Math.pow(1-cl(x),3);
+function enter(u,a,d=.55){const p=eo((u-a)/d);return{o:p,y:(1-p)*34}}
+function line(L,i,u,sc){const a=L.at!=null?L.at:.15+i*.5;const e=enter(u,a);if(e.o<=0)return'';
+ const size=L.size||(L.ar?120:84);let top=sc.top||170;for(let j=0;j<i;j++){const M=sc.lines[j];top+=(M.size||(M.ar?120:84))*1.22+18}
+ const col=L.col==='or'?'var(--or)':L.col==='bl'?'var(--bl)':L.col==='soft'?'var(--soft)':'var(--ink)';
+ let txt=L.t;if(L.count){txt=txt.replace('#',Math.round(L.count*eo((u-a)/.9)))}
+ return `<div class="c ${L.ar?'ar':''}" style="top:${top}px;font-size:${size}px;color:${col};opacity:${e.o};transform:translateY(${e.y}px)">${txt}</div>`}
+function word(W,u){ // big Arabic word reveal (written right to left)
+ const a=W.at||.3,p=cl((u-a)/(W.dur||1.1));if(u<a-.05)return'';
+ return `<div class="card" style="top:${W.top||660}px;height:${W.h||560}px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
+ <div class="ar" style="font-size:${W.size||260}px;color:var(--bl);line-height:1.05;clip-path:inset(0 0 0 ${100-p*100}%)">${W.ar}</div>
+ <div style="font-size:64px;font-weight:600;color:var(--or);opacity:${eo((u-a-(W.dur||1.1))/.4)}">${W.fr||''}</div></div>`}
+let curBg=null;
+window.render=function(t){
+ const sc=D.scenes.find(s=>t>=s.start&&t<s.end)||D.scenes[D.scenes.length-1];const u=t-sc.start, k=u/(sc.end-sc.start);
+ const bw=document.getElementById('bgw');
+ if(sc.bg!==curBg){bw.innerHTML=sc.bg?`<img src="${sc.bg}">`:'';curBg=sc.bg}
+ const im=bw.firstChild;if(im){im.style.transform=`scale(${1.04+.08*k}) translate(${(sc.idx%2?-1:1)*k*14}px,${-k*10}px)`;im.style.objectPosition=sc.pos||'center'}
+ // fade in from the previous scene
+ bw.style.opacity=sc.idx?eo(u/.45):1;
+ document.getElementById('veil').style.opacity=(sc.lines&&sc.lines.length)?1:0;
+ let h='';if(sc.tag)h+=`<div class="tag">${sc.tag}</div>`;
+ (sc.lines||[]).forEach((L,i)=>h+=line(L,i,u,sc));
+ if(sc.word)h+=word(sc.word,u);
+ if(sc.pills){const e=enter(u,sc.pills.at||.6);h+=`<div class="c" style="top:${sc.pills.top||1180}px;opacity:${e.o};transform:translateY(${e.y}px)">${sc.pills.items.map(x=>`<span class="pill">${x}</span>`).join('')}</div>`}
+ if(sc.price){const e=enter(u,sc.price.at||.5);h+=`<div class="card" style="top:${sc.price.top||620}px;padding:50px 40px;text-align:center;opacity:${e.o};transform:translateY(${e.y}px)">
+   <div style="font-size:42px;font-weight:600;color:var(--soft)">${sc.price.label||'Livre personnalisé'}</div>
+   <div style="font-size:150px;font-weight:700;color:var(--or);line-height:1.1">${sc.price.main}</div>
+   <div style="font-size:46px;font-weight:600;color:var(--soft)">${sc.price.sub||''}</div>
+   <div style="height:3px;background:#EEDCC6;margin:26px 40px"></div>
+   <div style="font-size:58px;font-weight:700">${sc.price.cta}</div>
+   <div class="ar" style="font-size:50px;color:var(--bl);margin-top:12px">${sc.price.cta_ar||''}</div></div>`}
+ document.getElementById('cam').innerHTML=h;
+ const W=D.words;let j=W.findIndex(w=>t>=w[0]&&t<w[1]+.08);if(j<0){j=-1;for(let i=0;i<W.length;i++)if(W[i][0]<=t)j=i}
+ let cap='';if(j>=0&&t<=W[W.length-1][1]+.4&&!sc.nocap){const g=Math.floor(j/4)*4;cap=W.slice(g,g+4).map((w,i)=>`<span class="${g+i===j?'on':''}">${w[2]}</span>`).join(' ')}
+ const ce=document.getElementById('cap');ce.innerHTML=cap;ce.style.direction=sc.rtl?'rtl':'ltr';ce.style.fontFamily=sc.rtl?'B':'F';
+ document.getElementById('bar').style.width=(t/D.dur*100)+'%';
+}
+</script></body></html>

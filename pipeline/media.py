@@ -6,6 +6,9 @@ PEXELS = os.environ.get("PEXELS_API_KEY", "")
 CF_ACC = os.environ.get("CF_ACCOUNT_ID", "")
 CF_TOK = os.environ.get("CF_API_TOKEN", "")
 VOICE = os.environ.get("TTS_VOICE", "ar-SA-HamedNeural")
+FLUX_STYLE = os.environ.get("FLUX_STYLE", ", vertical 9:16 food photography, natural light, high detail")
+TTS_RATE = os.environ.get("TTS_RATE", "+12%")
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def pexels_photo(query, out):
@@ -37,7 +40,7 @@ def flux_image(prompt, out):
     try:
         url = f"https://api.cloudflare.com/client/v4/accounts/{CF_ACC}/ai/run/@cf/black-forest-labs/flux-1-schnell"
         r = requests.post(url, timeout=90, headers={"Authorization": f"Bearer {CF_TOK}"},
-                          json={"prompt": prompt + ", vertical 9:16 food photography, natural light, high detail", "steps": 6})
+                          json={"prompt": prompt + FLUX_STYLE, "steps": 6})
         r.raise_for_status()
         b64 = r.json()["result"]["image"]
         pathlib.Path(out).write_bytes(base64.b64decode(b64))
@@ -50,6 +53,8 @@ def flux_image(prompt, out):
 def get_image(scene, out):
     if os.environ.get("TEST_IMG"):
         import shutil; shutil.copy(os.environ["TEST_IMG"], out); return out
+    if scene.get("image_file"):  # an image kept in the repo (e.g. a validated character illustration)
+        import shutil; shutil.copy(ROOT / scene["image_file"], out); return out
     if scene.get("image_query"):
         p = pexels_photo(scene["image_query"], out)
         if p:
@@ -59,14 +64,14 @@ def get_image(scene, out):
     return None
 
 
-def tts(text, out_mp3):
+def tts(text, out_mp3, voice=None):
     """Edge TTS (free). Returns (path, duration_s, words[(start,end,word)]) or (None, est, words_even)."""
     words = []
     try:
         import edge_tts
 
         async def go():
-            c = edge_tts.Communicate(text, VOICE, rate="+12%", boundary="WordBoundary")
+            c = edge_tts.Communicate(text, voice or VOICE, rate=TTS_RATE, boundary="WordBoundary")
             with open(out_mp3, "wb") as f:
                 async for ch in c.stream():
                     if ch["type"] == "audio":
