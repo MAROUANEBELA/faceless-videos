@@ -1,0 +1,37 @@
+name: Render videos
+on:
+  push:
+    paths: ["scripts/**.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Get already-published videos (skip re-render)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p out
+          gh release download videos -D out -p "*.mp4" 2>/dev/null || true
+      - name: Render
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          TTS_VOICE: ar-SA-HamedNeural
+        run: python pipeline/make_video.py
+      - name: Publish files to the "videos" release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view videos >/dev/null 2>&1 || gh release create videos --title "Videos" --notes "Rendered videos"
+          gh release upload videos out/*.mp4 out/*.txt --clobber

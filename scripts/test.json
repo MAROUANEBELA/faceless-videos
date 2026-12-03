@@ -1,0 +1,27 @@
+[
+  {
+    "id": "001-protein-3-foods",
+    "caption": "تنقص وزنك بإبرة التنحيف؟ لا تنسَ البروتين 💪\nاكتب «خطة» في التعليقات وأرسل لك خطة 3 أيام مجانًا.\n\nمعلومات غذائية عامة، استشر طبيبك قبل أي تغيير.\n#بروتين #تغذية #أوزمبيك #مونجارو #صحة",
+    "scenes": [
+      {"kind": "hook", "say": "تنقص وزنك بإبرة التنحيف؟ انتبه، ممكن تخسر عضلاتك.",
+       "image_query": "injection pen weight loss", "image_prompt": "weight loss injection pen on a kitchen table, dramatic light",
+       "lines": [{"t": "تنقص وزنك", "shake": 18}, {"t": "بإبرة التنحيف؟", "col": "lime", "at": 0.5}, {"t": "⚠️ انتبه", "col": "red", "at": 1.6, "shake": 30, "from": 2.4}],
+       "nocap": true, "top": 560},
+      {"say": "الحل؟ بروتين في كل وجبة، من خمسة وعشرين إلى ثلاثين غرام.",
+       "image_query": "high protein meal plate", "image_prompt": "healthy high protein plate, grilled chicken, eggs, greek yogurt",
+       "lines": [{"t": "الحل؟", "col": "muted", "size": 110}, {"t": "بروتين", "hl": "بروتين", "size": 210, "at": 0.45, "from": 2.2}, {"t": "من # إلى 30 غ", "count": 25, "col": "lime", "size": 120, "at": 1.1}]},
+      {"tag": "1/3", "say": "ثلاث بيضات تعطيك حوالي ثمانية عشر غرام.",
+       "image_query": "boiled eggs breakfast", "image_prompt": "three boiled eggs on a plate, breakfast",
+       "lines": [{"t": "3 بيضات", "size": 150}, {"t": "≈ # غ بروتين", "count": 18, "col": "lime", "size": 130, "at": 0.5}]},
+      {"tag": "2/3", "say": "مئتا غرام زبادي يوناني، حوالي عشرين غرام.",
+       "image_query": "greek yogurt bowl", "image_prompt": "bowl of thick greek yogurt with berries",
+       "lines": [{"t": "زبادي يوناني", "size": 140}, {"t": "≈ # غ بروتين", "count": 20, "col": "lime", "size": 130, "at": 0.5}]},
+      {"tag": "3/3", "say": "وعلبة تونة، حوالي خمسة وعشرين غرام.",
+       "image_query": "tuna can salad", "image_prompt": "open can of tuna and fresh salad",
+       "lines": [{"t": "علبة تونة", "size": 150}, {"t": "≈ # غ بروتين", "count": 25, "col": "lime", "size": 130, "at": 0.5}]},
+      {"say": "اكتب خطة في التعليقات، وأرسل لك خطة ثلاثة أيام مجانًا.", "min": 3.2,
+       "lines": [{"t": "اكتب", "size": 130}, {"t": "«خطة»", "hl": "«خطة»", "size": 200, "from": 2, "at": 0.3}, {"t": "في التعليقات 👇", "size": 110, "at": 0.6}, {"t": "وأرسل لك خطة 3 أيام مجانًا", "col": "lime", "size": 76, "at": 1.1}],
+       "foot": "معلومات غذائية عامة · استشر طبيبك", "top": 420, "nocap": true}
+    ]
+  }
+]
