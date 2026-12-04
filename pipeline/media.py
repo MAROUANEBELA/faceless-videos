@@ -86,6 +86,8 @@ def detect_heads(path):
         return heads
     except Exception as e:
         print("detection failed:", e)
+        if os.environ.get("REQUIRE_IMAGES"):  # strict mode: never ship a video whose faces were not checked
+            raise RuntimeError(f"face check unavailable: {e}")
         return None
 
 

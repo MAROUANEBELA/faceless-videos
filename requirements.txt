@@ -2,3 +2,4 @@ playwright==1.49.1
 edge-tts==7.4.2
 requests==2.32.3
 numpy==2.2.1
+pillow
