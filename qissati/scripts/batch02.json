@@ -1,0 +1,597 @@
+[
+ {
+  "id": "q008-mot-soleil",
+  "caption": "« Le soleil » en arabe ? ☀️\nشَمْس = chams = le soleil\n\nDemain matin, ouvrez les rideaux ensemble et dites « chams » ☀️\nEnregistrez pour ne pas oublier 📌\n\n#livrepersonnalise #enfant #apprendrelarabe #قصص_اطفال #Maroc",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Votre enfant sait dire « soleil » en arabe ?",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar playing in a sunny Moroccan garden with orange trees, bright morning sun",
+    "lines": [
+     {
+      "t": "Votre enfant sait dire « soleil » en arabe&nbsp;?",
+      "size": 82
+     }
+    ],
+    "top": 170,
+    "min": 3.2
+   },
+   {
+    "say": "شَمْس",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar playing in a sunny Moroccan garden with orange trees, bright morning sun",
+    "word": {
+     "ar": "شَمْس",
+     "fr": "chams · le soleil",
+     "at": 0.2,
+     "dur": 1.0
+    },
+    "min": 3.4
+   },
+   {
+    "say": "Ce matin, ouvrez les rideaux et dites : chams !",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar playing in a sunny Moroccan garden with orange trees, bright morning sun, close-up, warm smile",
+    "lines": [
+     {
+      "t": "الشمس طالعة!",
+      "ar": true,
+      "size": 96,
+      "col": "bl"
+     },
+     {
+      "t": "Ce matin, ouvrez les rideaux et dites : chams !",
+      "size": 56,
+      "col": "soft",
+      "at": 0.6
+     }
+    ],
+    "top": 200
+   },
+   {
+    "say": "Dans nos livres, chaque page apprend un mot arabe à votre enfant. Et le héros, c'est lui.",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 25%",
+    "lines": [
+     {
+      "t": "1 page = <em>1 mot arabe</em>",
+      "size": 84
+     }
+    ],
+    "top": 170
+   },
+   {
+    "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
+    "min": 5.5,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "pos": "center 70%",
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    },
+    "top": 150
+   }
+  ]
+ },
+ {
+  "id": "q009-mot-maman",
+  "caption": "« Maman » en arabe ? 💛\nأُمِّي = oummi = maman\n\nLe mot qui fait fondre toutes les mamans 💛\nEnvoie-le à une maman qui veut transmettre l'arabe.\n\n#livrepersonnalise #enfant #apprendrelarabe #قصص_اطفال #Maroc",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Comment dit-on « maman » en arabe ?",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging her young Moroccan mother (soft beige sweater, dark hair in a bun) in a cosy living room, both smiling",
+    "lines": [
+     {
+      "t": "Comment dit-on « maman » en arabe&nbsp;?",
+      "size": 82
+     }
+    ],
+    "top": 170,
+    "min": 3.2
+   },
+   {
+    "say": "أُمِّي",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging her young Moroccan mother (soft beige sweater, dark hair in a bun) in a cosy living room, both smiling",
+    "word": {
+     "ar": "أُمِّي",
+     "fr": "oummi · maman",
+     "at": 0.2,
+     "dur": 1.0
+    },
+    "min": 3.4
+   },
+   {
+    "say": "Le premier mot qui fait fondre toutes les mamans.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging her young Moroccan mother (soft beige sweater, dark hair in a bun) in a cosy living room, both smiling, close-up, warm smile",
+    "lines": [
+     {
+      "t": "أحبك يا أمي",
+      "ar": true,
+      "size": 96,
+      "col": "bl"
+     },
+     {
+      "t": "Le premier mot qui fait fondre toutes les mamans.",
+      "size": 56,
+      "col": "soft",
+      "at": 0.6
+     }
+    ],
+    "top": 200
+   },
+   {
+    "say": "Dans nos livres, chaque page apprend un mot arabe à votre enfant. Et le héros, c'est lui.",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 25%",
+    "lines": [
+     {
+      "t": "1 page = <em>1 mot arabe</em>",
+      "size": 84
+     }
+    ],
+    "top": 170
+   },
+   {
+    "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
+    "min": 5.5,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "pos": "center 70%",
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    },
+    "top": 150
+   }
+  ]
+ },
+ {
+  "id": "q013-mot-maison",
+  "caption": "« La maison » en arabe ? 🏠\nبَيْت = bayt = la maison\n\nEn rentrant ce soir, montrez la porte et dites « bayt » 🏠\nEnregistrez cette vidéo 📌\n\n#livrepersonnalise #enfant #apprendrelarabe #قصص_اطفال #Maroc",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "« Maison » en arabe, vous savez ?",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar standing proudly in front of a colourful Moroccan house with a blue door and potted plants",
+    "lines": [
+     {
+      "t": "« Maison » en arabe, vous savez&nbsp;?",
+      "size": 82
+     }
+    ],
+    "top": 170,
+    "min": 3.2
+   },
+   {
+    "say": "بَيْت",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar standing proudly in front of a colourful Moroccan house with a blue door and potted plants",
+    "word": {
+     "ar": "بَيْت",
+     "fr": "bayt · la maison",
+     "at": 0.2,
+     "dur": 1.0
+    },
+    "min": 3.4
+   },
+   {
+    "say": "Montrez votre maison et dites : bayt !",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar standing proudly in front of a colourful Moroccan house with a blue door and potted plants, close-up, warm smile",
+    "lines": [
+     {
+      "t": "هذا بيتي",
+      "ar": true,
+      "size": 96,
+      "col": "bl"
+     },
+     {
+      "t": "Montrez votre maison et dites : bayt !",
+      "size": 56,
+      "col": "soft",
+      "at": 0.6
+     }
+    ],
+    "top": 200
+   },
+   {
+    "say": "Dans nos livres, chaque page apprend un mot arabe à votre enfant. Et le héros, c'est lui.",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 25%",
+    "lines": [
+     {
+      "t": "1 page = <em>1 mot arabe</em>",
+      "size": 84
+     }
+    ],
+    "top": 170
+   },
+   {
+    "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
+    "min": 5.5,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "pos": "center 70%",
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    },
+    "top": 150
+   }
+  ]
+ },
+ {
+  "id": "q010-couleurs",
+  "caption": "4 couleurs en arabe en 20 secondes 🎨\nأحمر ahmar · أزرق azraq · أصفر asfar · أخضر akhdar\n\nRépétez-les avec votre enfant en coloriant ✏️\nEnregistrez pour ce soir 📌\n\n#livrepersonnalise #enfant #apprendrelarabe #قصص_اطفال #Maroc",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Quatre couleurs en arabe, en vingt secondes.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar colouring a big drawing with crayons on the floor, colourful crayons everywhere",
+    "lines": [
+     {
+      "t": "4 couleurs en arabe<br>en <em>20 secondes</em>",
+      "size": 82
+     }
+    ],
+    "min": 3.2
+   },
+   {
+    "say": "أَحْمَر",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "word": {
+     "ar": "أَحْمَر",
+     "fr": "ahmar · rouge",
+     "at": 0.15,
+     "dur": 0.8
+    },
+    "min": 2.4
+   },
+   {
+    "say": "أَزْرَق",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "word": {
+     "ar": "أَزْرَق",
+     "fr": "azraq · bleu",
+     "at": 0.15,
+     "dur": 0.8
+    },
+    "min": 2.4
+   },
+   {
+    "say": "أَصْفَر",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "word": {
+     "ar": "أَصْفَر",
+     "fr": "asfar · jaune",
+     "at": 0.15,
+     "dur": 0.8
+    },
+    "min": 2.4
+   },
+   {
+    "say": "أَخْضَر",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "word": {
+     "ar": "أَخْضَر",
+     "fr": "akhdar · vert",
+     "at": 0.15,
+     "dur": 0.8
+    },
+    "min": 2.4
+   },
+   {
+    "say": "Répétez-les ensemble en coloriant ce soir.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar and her grandmother a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba colouring together at a low table, laughing",
+    "lines": [
+     {
+      "t": "Ce soir,<br>on colorie <em>en arabe</em>",
+      "size": 84
+     }
+    ],
+    "min": 3.2
+   },
+   {
+    "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
+    "min": 5.5,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "pos": "center 70%",
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    },
+    "top": 150
+   }
+  ]
+ },
+ {
+  "id": "q011-histoire-merci",
+  "caption": "Une mini-histoire pour apprendre à dire merci 🙏\nشكرا = choukran\n\nÀ raconter ce soir, avant de dormir 🌙\nVous voulez une histoire où VOTRE enfant est le héros ? Écrivez LIVRE en message 💌\n\n#livrepersonnalise #enfant #apprendrelarabe #قصص_اطفال #Maroc",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Une histoire de trente secondes pour apprendre à dire merci.",
+    "image_prompt": "a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba giving a small wrapped gift to a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar in a sunny riad courtyard",
+    "lines": [
+     {
+      "t": "Une histoire de 30 s<br>pour apprendre <em>le merci</em>",
+      "size": 80
+     }
+    ],
+    "min": 3.4
+   },
+   {
+    "say": "Ce matin, Jedda offre à Lina un petit cadeau.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar holding a small wrapped gift with big surprised eyes, riad courtyard with zellige"
+   },
+   {
+    "say": "Lina l'ouvre : c'est un livre, avec son prénom dessus !",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar opening a picture book with a big happy smile, sitting on a cushion"
+   },
+   {
+    "say": "Lina court vers Jedda et lui dit : choukran. Merci, en arabe.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba, both smiling, warm light",
+    "word": {
+     "ar": "شُكْرًا",
+     "fr": "choukran · merci",
+     "at": 1.6,
+     "dur": 0.9,
+     "top": 1000,
+     "h": 420,
+     "size": 200
+    }
+   },
+   {
+    "say": "Et Jedda répond : un merci dit avec le cœur, c'est le plus beau des cadeaux.",
+    "image_prompt": "a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba smiling tenderly at a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar at sunset on a Moroccan rooftop",
+    "lines": [
+     {
+      "t": "شكرا من القلب",
+      "ar": true,
+      "size": 100,
+      "col": "bl"
+     }
+    ],
+    "top": 200
+   },
+   {
+    "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
+    "min": 5.5,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "pos": "center 70%",
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    },
+    "top": 150
+   }
+  ]
+ },
+ {
+  "id": "q012-prenoms-2",
+  "caption": "Son prénom en arabe ? ✍️\nYoussef يوسف · Inès إيناس · Ayoub أيوب · Lina لينا\n\nLe vôtre ? Dites-le en commentaire 👇 et on vous l'écrit !\n\n#livrepersonnalise #enfant #apprendrelarabe #قصص_اطفال #Maroc",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Votre enfant s'appelle Youssef, Inès, Ayoub ou Lina ? Voici son prénom en arabe.",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "lines": [
+     {
+      "t": "Son prénom<br><em>en arabe</em>, ça donne quoi&nbsp;?",
+      "size": 82
+     }
+    ],
+    "min": 3.2
+   },
+   {
+    "say": "يُوسُف",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "word": {
+     "ar": "يُوسُف",
+     "fr": "Youssef",
+     "at": 0.15,
+     "dur": 0.8
+    },
+    "min": 2.4
+   },
+   {
+    "say": "إِينَاس",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "word": {
+     "ar": "إِينَاس",
+     "fr": "Inès",
+     "at": 0.15,
+     "dur": 0.8
+    },
+    "min": 2.4
+   },
+   {
+    "say": "أَيُّوب",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "word": {
+     "ar": "أَيُّوب",
+     "fr": "Ayoub",
+     "at": 0.15,
+     "dur": 0.8
+    },
+    "min": 2.4
+   },
+   {
+    "say": "لِينَا",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "word": {
+     "ar": "لِينَا",
+     "fr": "Lina",
+     "at": 0.15,
+     "dur": 0.8
+    },
+    "min": 2.4
+   },
+   {
+    "say": "Et le vôtre ? Écrivez son prénom en commentaire, on vous l'écrit en arabe.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar proudly showing a sheet of paper she just wrote on, colorful pencils on a desk",
+    "lines": [
+     {
+      "t": "Et le vôtre&nbsp;?",
+      "size": 110
+     },
+     {
+      "t": "Écrivez son prénom<br>en commentaire 👇",
+      "size": 70,
+      "col": "or",
+      "at": 0.7
+     }
+    ],
+    "min": 3.6
+   },
+   {
+    "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
+    "min": 5.5,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "pos": "center 70%",
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    },
+    "top": 150
+   }
+  ]
+ },
+ {
+  "id": "q014-pub-cadeau",
+  "caption": "Son anniversaire arrive ? 🎁\nOffrez-lui le seul livre où il est le héros, en arabe et en français.\n\n✏️ Sans photo · Prêt en 48 h · 99 DH / 19 €\n💌 Écrivez « LIVRE » en message\n\n#livrepersonnalise #enfant #apprendrelarabe #قصص_اطفال #Maroc",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Son anniversaire arrive ? Voici un cadeau qu'il va relire cent fois.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar at her birthday party with balloons and a cake, opening a wrapped present, joyful",
+    "lines": [
+     {
+      "t": "Son anniversaire<br><em>arrive</em>&nbsp;?",
+      "size": 90
+     }
+    ],
+    "min": 3.4
+   },
+   {
+    "say": "Un livre illustré, rien que pour lui, avec son prénom en arabe et en français.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar reading an illustrated picture book on her bed, amazed, warm lamp light",
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>arabe + français</em>",
+      "size": 84
+     }
+    ]
+   },
+   {
+    "say": "Vous choisissez son apparence, sans aucune photo. Et l'histoire qu'il préfère.",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 25%",
+    "lines": [
+     {
+      "t": "Sans photo,<br>vous choisissez <em>tout</em>",
+      "size": 84
+     }
+    ]
+   },
+   {
+    "say": "Le livre est prêt en quarante-huit heures, à lire sur tablette ou à imprimer.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar and her mother (soft beige sweater, dark hair in a bun) reading a picture book together on a sofa",
+    "lines": [
+     {
+      "t": "Prêt en <em>48 h</em>",
+      "size": 96
+     }
+    ]
+   },
+   {
+    "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
+    "min": 5.5,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "pos": "center 70%",
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    },
+    "top": 150
+   }
+  ]
+ }
+]
