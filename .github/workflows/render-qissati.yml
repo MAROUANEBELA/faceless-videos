@@ -58,4 +58,4 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           gh release view qissati >/dev/null 2>&1 || gh release create qissati --title "Qissati videos" --notes "Rendered Qissati Reels"
-          gh release upload qissati out_qissati/*.mp4 out_qissati/*.txt --clobber
+          shopt -s nullglob; f=(out_qissati/*.mp4 out_qissati/*.txt); [ ${#f[@]} -eq 0 ] && { echo "nothing new to publish"; exit 0; }; gh release upload qissati "${f[@]}" --clobber
