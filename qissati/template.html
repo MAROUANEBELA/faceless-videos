@@ -47,10 +47,14 @@ window.render=function(t){
  const sc=D.scenes.find(s=>t>=s.start&&t<s.end)||D.scenes[D.scenes.length-1];const u=t-sc.start, k=u/(sc.end-sc.start);
  const bw=document.getElementById('bgw');
  if(sc.bg!==curBg){bw.innerHTML=sc.bg?`<img src="${sc.bg}">`:'';curBg=sc.bg}
- const im=bw.firstChild;if(im){im.style.transform=`scale(${1.04+.08*k}) translate(${(sc.idx%2?-1:1)*k*14}px,${-k*10}px)`;im.style.objectPosition=sc.pos||'center'}
+ const im=bw.firstChild;if(im){const P=sc.place||{dy:0,f:1,ox:540,oy:960};
+  // keep faces in the clear band (computed from face detection), gentle Ken Burns around the faces
+  im.style.transformOrigin=`${P.ox}px ${P.oy}px`;
+  im.style.transform=`translate(${(sc.idx%2?-1:1)*k*12}px,${P.dy-k*8}px) scale(${P.f*(1.03+.06*k)})`}
  // fade in from the previous scene
  bw.style.opacity=sc.idx?eo(u/.45):1;
- document.getElementById('veil').style.opacity=(sc.lines&&sc.lines.length)?1:0;
+ const ve=document.getElementById('veil');ve.style.opacity=(sc.lines&&sc.lines.length)?1:0;
+ if(sc.veil){ve.style.height=(sc.veil+180)+'px';ve.style.background=`linear-gradient(#FFF3E2 0,rgba(255,243,226,.95) ${sc.veil+10}px,rgba(255,243,226,0) ${sc.veil+180}px)`}
  let h='';if(sc.tag)h+=`<div class="tag">${sc.tag}</div>`;
  (sc.lines||[]).forEach((L,i)=>h+=line(L,i,u,sc));
  if(sc.word)h+=word(sc.word,u);

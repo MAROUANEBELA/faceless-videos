@@ -2,7 +2,7 @@
 Usage: python pipeline/make_video.py [scripts/file.json ...]"""
 import sys, os, json, glob, pathlib, subprocess, shutil
 from playwright.sync_api import sync_playwright
-from media import get_image, tts
+from media import get_image_checked, tts, wants_people
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / os.environ.get("OUT_DIR", "out"); OUT.mkdir(exist_ok=True)
@@ -17,6 +17,50 @@ def sh(*a):
     subprocess.run(a, check=True)
 
 
+FW, FH = 1080, 1920
+CAP_TOP = 1430  # word-by-word captions start at 1490
+
+
+def text_bottom(s):
+    if not s.get("lines"):
+        return None
+    top = s.get("top", 170)
+    for L in s["lines"]:
+        top += (L.get("size") or (120 if L.get("ar") else 84)) * 1.22 + 18
+    return top
+
+
+def place(s, img, heads):
+    """Move/scale the picture so every face sits in the clear band: below the headline (and its veil),
+    above the captions and any card. Returns template fields: veil (px) and place {dy, f, ox, oy}."""
+    tb = text_bottom(s)
+    out = {"veil": round(tb) if tb else None}
+    if not img or not heads:
+        if img and wants_people(s):
+            print(f"  scene {s.get('kind', '')}: no face found, image left as is")
+        return out
+    from PIL import Image
+    W, H = Image.open(img).size
+    k = max(FW / W, FH / H); dw, dh = W * k, H * k; ox, oy = (FW - dw) / 2, (FH - dh) / 2
+    x0 = min(h[0] for h in heads) * dw + ox; x1 = max(h[2] for h in heads) * dw + ox
+    y0 = min(h[1] for h in heads) * dh + oy; y1 = max(h[3] for h in heads) * dh + oy
+    top = (tb + 190) if tb else 120
+    cards = [c.get("top", d) for c, d in ((s.get("word"), 660), (s.get("price"), 620)) if c]
+    if s.get("pills"): cards.append(s["pills"].get("top", 1180))
+    bottom = (min(cards) - 30) if cards else CAP_TOP
+    band = bottom - top
+    if band < 160:  # a card fills the screen: nothing to protect
+        return out
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    f = min(1.0, band * 0.92 / max(1, y1 - y0)); f = max(f, 0.8)
+    dy = max(-520, min(520, (top + bottom) / 2 - cy))
+    fy0, fy1 = cy + dy - (cy - y0) * f, cy + dy + (y1 - cy) * f
+    ok = fy0 >= top - 10 and fy1 <= bottom + 10
+    print(f"  faces {len(heads)}: band {round(top)}-{round(bottom)} -> {round(fy0)}-{round(fy1)} {'OK' if ok else 'TIGHT'}")
+    out["place"] = {"dy": round(dy), "f": round(f, 3), "ox": round(cx), "oy": round(cy)}
+    return out
+
+
 def build(video):
     vid = video["id"]; work = ROOT / "build" / vid
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
@@ -24,13 +68,13 @@ def build(video):
     for i, s in enumerate(video["scenes"]):
         mp3, vdur, w = tts(s["say"], str(work / f"v{i}.mp3"), s.get("voice")) if s.get("say") else (None, 0, [])
         dur = max(s.get("min", 1.8), vdur + 0.35)
-        img = get_image(s, str(work / f"img{i}.jpg"))
+        img, heads = get_image_checked(s, str(work / f"img{i}.jpg"))
         wants = s.get("image_prompt") or s.get("image_query") or s.get("image_file")
         if wants and not img and os.environ.get("REQUIRE_IMAGES"):
             raise RuntimeError(f"{vid}: scene {i} has no image (check CF_ACCOUNT_ID / CF_API_TOKEN secrets)")
         scenes.append({**{k: v for k, v in s.items() if k not in ("say", "image_query", "image_prompt", "image_file", "voice")},
                        "idx": i, "start": round(t, 3), "end": round(t + dur, 3),
-                       "bg": f"img{i}.jpg" if img else None})
+                       "bg": f"img{i}.jpg" if img else None, **place(s, img, heads)})
         words += [[t + a + 0.1, t + b + 0.1, x] for a, b, x in w]
         if mp3: audio.append((mp3, t + 0.1))
         t += dur

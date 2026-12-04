@@ -50,6 +50,78 @@ def flux_image(prompt, out):
         return None
 
 
+CHARACTER_WORDS = ("girl", "boy", "grandmother", "mother", "father", "child", "kid", "lina", "jedda", "woman", "man")
+
+
+def wants_people(scene):
+    p = (scene.get("image_prompt") or "").lower()
+    return any(w in p for w in CHARACTER_WORDS) or bool(scene.get("image_file"))
+
+
+def detect_heads(path):
+    """Head boxes (normalised 0-1: x0, y0, x1, y1) of the people in an image, via Cloudflare's free
+    DETR object detector. A head is taken as the top part of each 'person' box. Returns None when the
+    service is unavailable, [] when nobody is found."""
+    if os.environ.get("TEST_HEADS"):
+        return json.loads(os.environ["TEST_HEADS"])
+    if not (CF_ACC and CF_TOK):
+        return None
+    try:
+        from PIL import Image
+        W, H = Image.open(path).size
+        url = f"https://api.cloudflare.com/client/v4/accounts/{CF_ACC}/ai/run/@cf/facebook/detr-resnet-50"
+        r = requests.post(url, timeout=60, headers={"Authorization": f"Bearer {CF_TOK}"},
+                          json={"image": list(pathlib.Path(path).read_bytes())})
+        r.raise_for_status()
+        heads = []
+        for d in r.json().get("result", []):
+            if d.get("label") != "person" or d.get("score", 0) < 0.6:
+                continue
+            b = d["box"]
+            x0, y0, x1, y1 = b["xmin"] / W, b["ymin"] / H, b["xmax"] / W, b["ymax"] / H
+            if (x1 - x0) * (y1 - y0) < 0.02:  # ignore tiny background figures
+                continue
+            hh = min(y1 - y0, (x1 - x0) * 1.1) * 0.45  # head = top ~45% of a body as wide as it is tall
+            heads.append([x0, y0, x1, min(y1, y0 + hh)])
+        return heads
+    except Exception as e:
+        print("detection failed:", e)
+        return None
+
+
+def head_ok(heads):
+    """Every head fully inside the picture (not cut by an edge)."""
+    return bool(heads) and all(h[0] > 0.01 and h[2] < 0.99 and h[1] > 0.015 for h in heads)
+
+
+def get_image_checked(scene, out, tries=3):
+    """Image plus head boxes. For a scene with characters, regenerate (up to `tries` images) until
+    every face is whole and visible, and keep the best candidate."""
+    img = get_image(scene, out)
+    if not img or not wants_people(scene):
+        return img, None
+    heads = detect_heads(img)
+    if heads is None or head_ok(heads) or not scene.get("image_prompt"):
+        return img, heads
+    best = (img, heads)
+    framing = [", characters shown from the waist up, whole faces fully visible and centred, empty space above their heads",
+               ", medium shot, faces looking at the viewer, complete heads, nothing cropped"]
+    for k in range(tries - 1):
+        alt = out.replace(".jpg", f"_t{k}.jpg")
+        if not flux_image(scene["image_prompt"] + framing[k % len(framing)], alt):
+            continue
+        h2 = detect_heads(alt)
+        print(f"  retry {k + 1}: {len(h2 or [])} face(s), ok={head_ok(h2)}")
+        if head_ok(h2):
+            os.replace(alt, out)
+            return out, h2
+        if h2 and (not best[1] or len(h2) > len(best[1])):
+            best = (alt, h2)
+    if best[0] != out:
+        os.replace(best[0], out)
+    return out, best[1]
+
+
 def get_image(scene, out):
     if os.environ.get("TEST_IMG"):
         import shutil; shutil.copy(os.environ["TEST_IMG"], out); return out

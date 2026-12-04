@@ -52,7 +52,7 @@ jobs:
           FORCE: ${{ inputs.force && '1' || '' }}
           TTS_VOICE: fr-FR-DeniseNeural
           TTS_RATE: "+0%"
-          FLUX_STYLE: ", soft watercolor children's book illustration, warm palette, gentle light, cosy, no text, no letters, no words, vertical composition, high detail"
+          FLUX_STYLE: ", soft watercolor children's book illustration, warm palette, gentle light, cosy, whole faces clearly visible and not cropped, characters in the middle of the frame, no text, no letters, no words, vertical composition, high detail"
         run: python pipeline/make_video.py
       - name: Publish files to the "qissati" release
         env: { GH_TOKEN: "${{ github.token }}" }
