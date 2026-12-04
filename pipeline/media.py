@@ -68,7 +68,7 @@ def pixabay_photo(query, out, must=None):
         pathlib.Path(out).write_bytes(requests.get(h["largeImageURL"], timeout=30).content)
         return out
     except Exception as e:
-        print("pixabay failed:", query, e)
+        print("pixabay failed:", query, type(e).__name__)
         return None
 
 
