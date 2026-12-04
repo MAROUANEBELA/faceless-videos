@@ -47,11 +47,34 @@ def flux_image(prompt, out):
         return None
 
 
+PIXABAY = os.environ.get("PIXABAY_API_KEY", "")
+
+
+def pixabay_photo(query, out):
+    """Portrait photo from Pixabay (free, commercial use OK, no attribution needed)."""
+    if not PIXABAY:
+        return None
+    try:
+        r = requests.get("https://pixabay.com/api/", timeout=20, params={
+            "key": PIXABAY, "q": query, "image_type": "photo", "orientation": "vertical",
+            "safesearch": "true", "per_page": 10, "min_height": 1600})
+        r.raise_for_status()
+        hits = r.json().get("hits", [])
+        if not hits:
+            return None
+        h = hits[int(hashlib.md5(query.encode()).hexdigest(), 16) % len(hits)]
+        pathlib.Path(out).write_bytes(requests.get(h["largeImageURL"], timeout=30).content)
+        return out
+    except Exception as e:
+        print("pixabay failed:", query, e)
+        return None
+
+
 def get_image(scene, out):
     if os.environ.get("TEST_IMG"):
         import shutil; shutil.copy(os.environ["TEST_IMG"], out); return out
     if scene.get("image_query"):
-        p = pexels_photo(scene["image_query"], out)
+        p = pexels_photo(scene["image_query"], out) or pixabay_photo(scene["image_query"], out)
         if p:
             return p
     if scene.get("image_prompt"):
