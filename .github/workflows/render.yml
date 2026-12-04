@@ -1,7 +1,7 @@
 name: Render videos
 on:
   push:
-    paths: ["scripts/**.json"]
+    paths: ["scripts/**.json", "samples/voices.txt"]
   workflow_dispatch:
     inputs:
       force:
@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Install tools
@@ -37,9 +38,11 @@ jobs:
           TTS_VOICE: ar-SA-HamedNeural
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE: ${{ inputs.force && '1' || '' }}
-        run: python pipeline/make_video.py
+        run: |
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q samples/voices.txt; then python pipeline/voice_samples.py; fi
+          python pipeline/make_video.py
       - name: Publish files to the "videos" release
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           gh release view videos >/dev/null 2>&1 || gh release create videos --title "Videos" --notes "Rendered videos"
-          gh release upload videos out/*.mp4 out/*.txt --clobber
+          gh release upload videos out/*.mp4 out/*.txt $(ls out/*.mp3 2>/dev/null) --clobber
