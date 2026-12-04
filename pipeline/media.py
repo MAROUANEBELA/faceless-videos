@@ -59,41 +59,34 @@ def wants_people(scene):
 
 
 def detect_heads(path):
-    """Head boxes (normalised 0-1: x0, y0, x1, y1) of the people in an image, via Cloudflare's free
-    DETR object detector. A head is taken as the top part of each 'person' box. Returns None when the
-    service is unavailable, [] when nobody is found."""
+    """Face boxes (normalised 0-1: x0, y0, x1, y1), enlarged to cover hair and chin, found with
+    OpenCV's YuNet detector running locally (free, no quota; works on illustrations).
+    Returns [] when no face is found."""
     if os.environ.get("TEST_HEADS"):
         return json.loads(os.environ["TEST_HEADS"])
-    if not (CF_ACC and CF_TOK):
-        return None
-    try:
-        from PIL import Image
-        W, H = Image.open(path).size
-        url = f"https://api.cloudflare.com/client/v4/accounts/{CF_ACC}/ai/run/@cf/facebook/detr-resnet-50"
-        r = requests.post(url, timeout=60, headers={"Authorization": f"Bearer {CF_TOK}"},
-                          json={"image": list(pathlib.Path(path).read_bytes())})
-        r.raise_for_status()
-        heads = []
-        for d in r.json().get("result", []):
-            if d.get("label") != "person" or d.get("score", 0) < 0.6:
-                continue
-            b = d["box"]
-            x0, y0, x1, y1 = b["xmin"] / W, b["ymin"] / H, b["xmax"] / W, b["ymax"] / H
-            if (x1 - x0) * (y1 - y0) < 0.02:  # ignore tiny background figures
-                continue
-            hh = min(y1 - y0, (x1 - x0) * 1.1) * 0.45  # head = top ~45% of a body as wide as it is tall
-            heads.append([x0, y0, x1, min(y1, y0 + hh)])
-        return heads
-    except Exception as e:
-        print("detection failed:", e)
-        if os.environ.get("REQUIRE_IMAGES"):  # strict mode: never ship a video whose faces were not checked
-            raise RuntimeError(f"face check unavailable: {e}")
-        return None
+    import cv2
+    im = cv2.imread(str(path))
+    if im is None:
+        return []
+    H, W = im.shape[:2]
+    det = cv2.FaceDetectorYN.create(str(ROOT / "assets/models/face_detection_yunet_2023mar.onnx"), "", (W, H), 0.6)
+    _, faces = det.detect(im)
+    boxes = []
+    for f in (faces if faces is not None else []):
+        x, y, w, h = [float(v) for v in f[:4]]
+        if w * h < 0.002 * W * H:  # tiny background face
+            continue
+        b = [(x - 0.25 * w) / W, (y - 0.45 * h) / H, (x + 1.25 * w) / W, (y + 1.15 * h) / H]
+        if any(abs(b[0] - o[0]) < 0.05 and abs(b[1] - o[1]) < 0.05 for o in boxes):  # duplicate
+            continue
+        boxes.append(b)
+    return boxes
 
 
 def head_ok(heads):
-    """Every head fully inside the picture (not cut by an edge)."""
-    return bool(heads) and all(h[0] > 0.01 and h[2] < 0.99 and h[1] > 0.015 for h in heads)
+    """Every head whole: inside the picture, not cut by an edge, not a giant close-up."""
+    return bool(heads) and all(h[0] > -0.01 and h[2] < 1.01 and h[1] > -0.01 and h[3] < 1.0
+                               and (h[2] - h[0]) < 0.55 for h in heads)
 
 
 def get_image_checked(scene, out, tries=3):
