@@ -2,7 +2,7 @@
 Usage: python pipeline/make_video.py [scripts/file.json ...]"""
 import sys, os, json, glob, pathlib, subprocess, shutil
 from playwright.sync_api import sync_playwright
-from media import get_image, tts
+from media import get_image, tts, gemini_voiceover
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "out"; OUT.mkdir(exist_ok=True)
@@ -17,8 +17,13 @@ def build(video):
     vid = video["id"]; work = ROOT / "build" / vid
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
     scenes, words, audio, t = [], [], [], 0.0
+    says = [s.get("say", "") for s in video["scenes"]]
+    gem = gemini_voiceover(says, work) if all(says) else None
     for i, s in enumerate(video["scenes"]):
-        mp3, vdur, w = tts(s["say"], str(work / f"v{i}.mp3")) if s.get("say") else (None, 0, [])
+        if gem:
+            mp3, vdur, w = gem[i]
+        else:
+            mp3, vdur, w = tts(s["say"], str(work / f"v{i}.mp3")) if s.get("say") else (None, 0, [])
         dur = max(s.get("min", 1.8), vdur + 0.35)
         img = get_image(s, str(work / f"img{i}.jpg"))
         scenes.append({**{k: v for k, v in s.items() if k not in ("say", "image_query", "image_prompt")},

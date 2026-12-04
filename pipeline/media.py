@@ -83,3 +83,60 @@ def tts(text, out_mp3):
         ws = text.split()
         step = 0.36
         return None, max(1.6, len(ws) * step), [[i * step, (i + 1) * step, w] for i, w in enumerate(ws)]
+
+
+GEMINI = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_MODELS = [m for m in os.environ.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts,gemini-2.5-pro-preview-tts").split(",") if m]
+GEMINI_VOICE = os.environ.get("GEMINI_VOICE", "Charon")
+
+
+def gemini_voiceover(texts, workdir):
+    """One Gemini TTS request for the whole video (free tier ~10 requests/day), split back into
+    one wav per scene at the longest pauses. Returns list of (path, dur, words) or None."""
+    if not GEMINI:
+        return None
+    import re
+    prompt = ("اقرأ النص التالي بصوت راوٍ عربي واثق وحماسي، بإيقاع سريع مثل فيديوهات ريلز، "
+              "وتوقف ثانية كاملة عند كل سطر جديد:\n\n" + "\n\n".join(texts))
+    pcm = None
+    for m in GEMINI_MODELS:
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                              params={"key": GEMINI}, timeout=180, json={
+                                  "contents": [{"parts": [{"text": prompt}]}],
+                                  "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                                      "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}})
+            r.raise_for_status()
+            pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+            print("gemini tts ok:", m); break
+        except Exception as e:
+            print("gemini tts failed:", m, str(e)[:200])
+    if not pcm:
+        return None
+    full = pathlib.Path(workdir) / "voice_full.wav"
+    raw = pathlib.Path(workdir) / "voice.pcm"; raw.write_bytes(pcm)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw), str(full)], check=True)
+    total = len(pcm) / 2 / 24000
+    log = subprocess.run(["ffmpeg", "-i", str(full), "-af", "silencedetect=noise=-35dB:d=0.3", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    sil = [(e - s, (s + e) / 2) for s, e in zip(st, en) if 0.2 < s and e < total - 0.1]
+    n = len(texts)
+    if len(sil) < n - 1:
+        print("gemini: not enough pauses to split, using edge tts"); return None
+    cuts = sorted(c for _, c in sorted(sil, reverse=True)[: n - 1])
+    bounds = [0.0] + cuts + [total]
+    out = []
+    for i, t in enumerate(texts):
+        a, b = bounds[i], bounds[i + 1]
+        seg = pathlib.Path(workdir) / f"v{i}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", str(full),
+                        "-af", "silenceremove=start_periods=1:start_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse",
+                        str(seg)], check=True)
+        d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(seg)]).decode().strip())
+        ws = t.split(); L = sum(len(w) + 1 for w in ws) or 1; c = 0; words = []
+        for w in ws:  # word timing proportional to length (Gemini gives no timestamps)
+            s0 = d * c / L; c += len(w) + 1; words.append([s0, d * c / L, w])
+        out.append((str(seg), d, words))
+    return out
