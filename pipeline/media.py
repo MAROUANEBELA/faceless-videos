@@ -127,7 +127,7 @@ def gemini_voiceover(texts, workdir):
     for m in GEMINI_MODELS:
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
-                              params={"key": GEMINI}, timeout=180, json={
+                              headers={"x-goog-api-key": GEMINI}, timeout=180, json={
                                   "contents": [{"parts": [{"text": prompt}]}],
                                   "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                                       "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}})
@@ -135,7 +135,7 @@ def gemini_voiceover(texts, workdir):
             pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
             print("gemini tts ok:", m); break
         except Exception as e:
-            print("gemini tts failed:", m, str(e)[:200])
+            print("gemini tts failed:", m, type(e).__name__ + " " + str(getattr(getattr(e, "response", None), "status_code", "")))
     if not pcm:
         return None
     full = pathlib.Path(workdir) / "voice_full.wav"
