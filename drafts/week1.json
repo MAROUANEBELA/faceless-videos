@@ -1,0 +1,901 @@
+[
+ {
+  "id": "w1-01-3-mistakes",
+  "caption": "3 أخطاء في الأكل تخليك تخسر عضلاتك مع إبرة التنحيف 😳\n\nمعلومات غذائية عامة، استشر طبيبك قبل أي تغيير.\n#تغذية #بروتين #صحة #إبرة_التنحيف #نزول_الوزن",
+  "scenes": [
+   {
+    "say": "ثلاثة أخطاء في الأكل تخليك تخسر عضلاتك مع إبرة التنحيف.",
+    "image_query": "healthy breakfast table",
+    "must": [
+     "food",
+     "breakfast",
+     "meal"
+    ],
+    "image_prompt": "healthy breakfast table, appetizing food photography",
+    "lines": [
+     {
+      "t": "3 أخطاء",
+      "size": 170,
+      "col": "red",
+      "shake": 20
+     },
+     {
+      "t": "تخسّرك عضلاتك",
+      "size": 120,
+      "at": 0.5
+     }
+    ],
+    "kind": "hook",
+    "nocap": true
+   },
+   {
+    "say": "الخطأ الأول: تاكل قليل بزاف من البروتين.",
+    "image_query": "grilled chicken breast",
+    "must": [
+     "chicken"
+    ],
+    "image_prompt": "grilled chicken breast, appetizing food photography",
+    "lines": [
+     {
+      "t": "❌ 1",
+      "size": 120,
+      "col": "red"
+     },
+     {
+      "t": "بروتين قليل",
+      "hl": "بروتين",
+      "size": 150,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "say": "الخطأ الثاني: تنسى الماء طول النهار.",
+    "image_query": "glass of water",
+    "must": [
+     "water",
+     "glass"
+    ],
+    "image_prompt": "glass of water, appetizing food photography",
+    "lines": [
+     {
+      "t": "❌ 2",
+      "size": 120,
+      "col": "red"
+     },
+     {
+      "t": "تنسى الماء",
+      "size": 150,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "say": "الخطأ الثالث: تتجاهل الرياضة، حتى المشي.",
+    "image_query": "walking shoes park",
+    "must": [
+     "walk",
+     "shoes",
+     "park"
+    ],
+    "image_prompt": "walking shoes park, appetizing food photography",
+    "lines": [
+     {
+      "t": "❌ 3",
+      "size": 120,
+      "col": "red"
+     },
+     {
+      "t": "بلا حركة",
+      "size": 150,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "say": "اكتب خطة في التعليقات، وأرسل لك خطة ثلاثة أيام مجانًا.",
+    "min": 3.2,
+    "lines": [
+     {
+      "t": "اكتب",
+      "size": 130
+     },
+     {
+      "t": "«خطة»",
+      "hl": "«خطة»",
+      "size": 200,
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "في التعليقات 👇",
+      "size": 110,
+      "at": 0.6
+     },
+     {
+      "t": "وأرسل لك خطة 3 أيام مجانًا",
+      "col": "lime",
+      "size": 76,
+      "at": 1.1
+     }
+    ],
+    "foot": "معلومات غذائية عامة · استشر طبيبك",
+    "top": 420,
+    "nocap": true
+   }
+  ]
+ },
+ {
+  "id": "w1-02-breakfast-30g",
+  "caption": "فطور فيه حوالي 30 غرام بروتين في 5 دقائق 🍳\n\nمعلومات غذائية عامة، استشر طبيبك قبل أي تغيير.\n#تغذية #بروتين #صحة #إبرة_التنحيف #نزول_الوزن",
+  "scenes": [
+   {
+    "say": "فطور فيه حوالي ثلاثين غرام بروتين، في خمس دقائق.",
+    "image_query": "scrambled eggs breakfast",
+    "must": [
+     "egg"
+    ],
+    "image_prompt": "scrambled eggs breakfast, appetizing food photography",
+    "lines": [
+     {
+      "t": "فطور",
+      "size": 150
+     },
+     {
+      "t": "≈ # غ بروتين",
+      "count": 30,
+      "col": "lime",
+      "size": 140,
+      "at": 0.4
+     },
+     {
+      "t": "في 5 دقائق ⏱️",
+      "size": 100,
+      "at": 0.9
+     }
+    ],
+    "kind": "hook",
+    "nocap": true
+   },
+   {
+    "say": "ثلاث بيضات، حوالي ثمانية عشر غرام.",
+    "image_query": "boiled eggs",
+    "must": [
+     "egg"
+    ],
+    "image_prompt": "boiled eggs, appetizing food photography",
+    "lines": [
+     {
+      "t": "3 بيضات",
+      "size": 150
+     },
+     {
+      "t": "≈ # غ",
+      "count": 18,
+      "col": "lime",
+      "size": 130,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "ومئة وخمسين غرام زبادي يوناني، حوالي خمسة عشر غرام.",
+    "image_query": "yogurt bowl berries",
+    "must": [
+     "yogurt",
+     "yoghurt"
+    ],
+    "image_prompt": "yogurt bowl berries, appetizing food photography",
+    "lines": [
+     {
+      "t": "زبادي يوناني",
+      "size": 140
+     },
+     {
+      "t": "≈ # غ",
+      "count": 15,
+      "col": "lime",
+      "size": 130,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "زيد خبز أسمر وخضار، وصافي.",
+    "image_query": "whole grain bread vegetables",
+    "must": [
+     "bread"
+    ],
+    "image_prompt": "whole grain bread vegetables, appetizing food photography",
+    "lines": [
+     {
+      "t": "+ خبز أسمر",
+      "size": 130
+     },
+     {
+      "t": "+ خضار 🥒",
+      "size": 130,
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "اكتب خطة في التعليقات، وأرسل لك خطة ثلاثة أيام مجانًا.",
+    "min": 3.2,
+    "lines": [
+     {
+      "t": "اكتب",
+      "size": 130
+     },
+     {
+      "t": "«خطة»",
+      "hl": "«خطة»",
+      "size": 200,
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "في التعليقات 👇",
+      "size": 110,
+      "at": 0.6
+     },
+     {
+      "t": "وأرسل لك خطة 3 أيام مجانًا",
+      "col": "lime",
+      "size": 76,
+      "at": 1.1
+     }
+    ],
+    "foot": "معلومات غذائية عامة · استشر طبيبك",
+    "top": 420,
+    "nocap": true
+   }
+  ]
+ },
+ {
+  "id": "w1-03-nausea",
+  "caption": "غثيان مع إبرة التنحيف؟ 4 أفكار أكل خفيفة 🤢\n\nمعلومات غذائية عامة، استشر طبيبك قبل أي تغيير.\n#تغذية #بروتين #صحة #إبرة_التنحيف #نزول_الوزن",
+  "scenes": [
+   {
+    "say": "عندك غثيان مع إبرة التنحيف؟ هذه أربع أفكار خفيفة.",
+    "image_query": "ginger tea cup",
+    "must": [
+     "tea",
+     "ginger"
+    ],
+    "image_prompt": "ginger tea cup, appetizing food photography",
+    "lines": [
+     {
+      "t": "غثيان؟",
+      "size": 170,
+      "col": "red",
+      "shake": 18
+     },
+     {
+      "t": "4 أفكار خفيفة",
+      "size": 120,
+      "at": 0.5
+     }
+    ],
+    "kind": "hook",
+    "nocap": true
+   },
+   {
+    "say": "كل كميات صغيرة، وببطء.",
+    "image_query": "small plate food",
+    "must": [
+     "plate",
+     "food"
+    ],
+    "image_prompt": "small plate food, appetizing food photography",
+    "lines": [
+     {
+      "t": "كميات صغيرة",
+      "hl": "صغيرة",
+      "size": 140
+     }
+    ]
+   },
+   {
+    "say": "الأكل البارد ريحته أخف من السخون.",
+    "image_query": "cold salad bowl",
+    "must": [
+     "salad"
+    ],
+    "image_prompt": "cold salad bowl, appetizing food photography",
+    "lines": [
+     {
+      "t": "أكل بارد",
+      "size": 150
+     },
+     {
+      "t": "ريحته أخف",
+      "size": 110,
+      "col": "lime",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "ابتعد عن المقلي والدسم الثقيل.",
+    "image_query": "fried food",
+    "must": [
+     "fried",
+     "fries"
+    ],
+    "image_prompt": "fried food, appetizing food photography",
+    "lines": [
+     {
+      "t": "❌ المقلي",
+      "size": 150,
+      "col": "red"
+     }
+    ]
+   },
+   {
+    "say": "وإذا استمر الغثيان، كلم طبيبك.",
+    "image_query": "doctor consultation",
+    "must": [
+     "doctor"
+    ],
+    "image_prompt": "doctor consultation, appetizing food photography",
+    "lines": [
+     {
+      "t": "استمر الغثيان؟",
+      "size": 120
+     },
+     {
+      "t": "كلّم طبيبك",
+      "hl": "طبيبك",
+      "size": 140,
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "اكتب خطة في التعليقات، وأرسل لك خطة ثلاثة أيام مجانًا.",
+    "min": 3.2,
+    "lines": [
+     {
+      "t": "اكتب",
+      "size": 130
+     },
+     {
+      "t": "«خطة»",
+      "hl": "«خطة»",
+      "size": 200,
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "في التعليقات 👇",
+      "size": 110,
+      "at": 0.6
+     },
+     {
+      "t": "وأرسل لك خطة 3 أيام مجانًا",
+      "col": "lime",
+      "size": 76,
+      "at": 1.1
+     }
+    ],
+    "foot": "معلومات غذائية عامة · استشر طبيبك",
+    "top": 420,
+    "nocap": true
+   }
+  ]
+ },
+ {
+  "id": "w1-04-snacks",
+  "caption": "4 سناكات غنية بالبروتين 💪\n\nمعلومات غذائية عامة، استشر طبيبك قبل أي تغيير.\n#تغذية #بروتين #صحة #إبرة_التنحيف #نزول_الوزن",
+  "scenes": [
+   {
+    "say": "أربع سناكات غنية بالبروتين، ما تحتاج طبخ.",
+    "image_query": "healthy snacks",
+    "must": [
+     "snack",
+     "food"
+    ],
+    "image_prompt": "healthy snacks, appetizing food photography",
+    "lines": [
+     {
+      "t": "4 سناكات",
+      "size": 160
+     },
+     {
+      "t": "غنية بالبروتين",
+      "hl": "بالبروتين",
+      "size": 120,
+      "at": 0.4
+     }
+    ],
+    "kind": "hook",
+    "nocap": true
+   },
+   {
+    "say": "حمص مسلوق، كأس فيه حوالي خمسة عشر غرام.",
+    "image_query": "chickpeas bowl",
+    "must": [
+     "chickpea"
+    ],
+    "image_prompt": "chickpeas bowl, appetizing food photography",
+    "lines": [
+     {
+      "t": "حمص",
+      "size": 150
+     },
+     {
+      "t": "≈ # غ",
+      "count": 15,
+      "col": "lime",
+      "size": 130,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "علبة تونة، حوالي خمسة وعشرين غرام.",
+    "image_query": "tuna salad",
+    "must": [
+     "tuna"
+    ],
+    "image_prompt": "tuna salad, appetizing food photography",
+    "lines": [
+     {
+      "t": "تونة",
+      "size": 150
+     },
+     {
+      "t": "≈ # غ",
+      "count": 25,
+      "col": "lime",
+      "size": 130,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "مئة غرام جبن قريش، حوالي أحد عشر غرام.",
+    "image_query": "cottage cheese",
+    "must": [
+     "cheese"
+    ],
+    "image_prompt": "cottage cheese, appetizing food photography",
+    "lines": [
+     {
+      "t": "جبن قريش",
+      "size": 150
+     },
+     {
+      "t": "≈ # غ",
+      "count": 11,
+      "col": "lime",
+      "size": 130,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "وبيضتين مسلوقتين، حوالي اثني عشر غرام.",
+    "image_query": "boiled eggs",
+    "must": [
+     "egg"
+    ],
+    "image_prompt": "boiled eggs, appetizing food photography",
+    "lines": [
+     {
+      "t": "بيضتين",
+      "size": 150
+     },
+     {
+      "t": "≈ # غ",
+      "count": 12,
+      "col": "lime",
+      "size": 130,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "اكتب خطة في التعليقات، وأرسل لك خطة ثلاثة أيام مجانًا.",
+    "min": 3.2,
+    "lines": [
+     {
+      "t": "اكتب",
+      "size": 130
+     },
+     {
+      "t": "«خطة»",
+      "hl": "«خطة»",
+      "size": 200,
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "في التعليقات 👇",
+      "size": 110,
+      "at": 0.6
+     },
+     {
+      "t": "وأرسل لك خطة 3 أيام مجانًا",
+      "col": "lime",
+      "size": 76,
+      "at": 1.1
+     }
+    ],
+    "foot": "معلومات غذائية عامة · استشر طبيبك",
+    "top": 420,
+    "nocap": true
+   }
+  ]
+ },
+ {
+  "id": "w1-05-muscle",
+  "caption": "كيف تحافظ على عضلاتك وأنت تنقص الوزن 🏋️\n\nمعلومات غذائية عامة، استشر طبيبك قبل أي تغيير.\n#تغذية #بروتين #صحة #إبرة_التنحيف #نزول_الوزن",
+  "scenes": [
+   {
+    "say": "تنقص الوزن؟ هكذا تحافظ على عضلاتك.",
+    "image_query": "dumbbells workout",
+    "must": [
+     "dumbbell",
+     "fitness",
+     "gym"
+    ],
+    "image_prompt": "dumbbells workout, appetizing food photography",
+    "lines": [
+     {
+      "t": "تنقص الوزن؟",
+      "size": 140
+     },
+     {
+      "t": "حافظ على عضلاتك 💪",
+      "size": 120,
+      "col": "lime",
+      "at": 0.5
+     }
+    ],
+    "kind": "hook",
+    "nocap": true
+   },
+   {
+    "say": "أولًا: بروتين في كل وجبة.",
+    "image_query": "grilled chicken breast",
+    "must": [
+     "chicken"
+    ],
+    "image_prompt": "grilled chicken breast, appetizing food photography",
+    "lines": [
+     {
+      "t": "1",
+      "size": 110,
+      "col": "lime"
+     },
+     {
+      "t": "بروتين في كل وجبة",
+      "size": 120,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "say": "ثانيًا: تمارين مقاومة، مرتين أو ثلاث في الأسبوع.",
+    "image_query": "resistance band exercise",
+    "must": [
+     "exercise",
+     "fitness",
+     "workout"
+    ],
+    "image_prompt": "resistance band exercise, appetizing food photography",
+    "lines": [
+     {
+      "t": "2",
+      "size": 110,
+      "col": "lime"
+     },
+     {
+      "t": "تمارين مقاومة",
+      "hl": "مقاومة",
+      "size": 130,
+      "at": 0.3
+     },
+     {
+      "t": "2–3 مرات أسبوعيًا",
+      "size": 90,
+      "at": 0.7
+     }
+    ]
+   },
+   {
+    "say": "ثالثًا: امشِ كل يوم، ولو عشرين دقيقة.",
+    "image_query": "walking park",
+    "must": [
+     "walk",
+     "park"
+    ],
+    "image_prompt": "walking park, appetizing food photography",
+    "lines": [
+     {
+      "t": "3",
+      "size": 110,
+      "col": "lime"
+     },
+     {
+      "t": "امشِ كل يوم 🚶",
+      "size": 130,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "say": "اكتب خطة في التعليقات، وأرسل لك خطة ثلاثة أيام مجانًا.",
+    "min": 3.2,
+    "lines": [
+     {
+      "t": "اكتب",
+      "size": 130
+     },
+     {
+      "t": "«خطة»",
+      "hl": "«خطة»",
+      "size": 200,
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "في التعليقات 👇",
+      "size": 110,
+      "at": 0.6
+     },
+     {
+      "t": "وأرسل لك خطة 3 أيام مجانًا",
+      "col": "lime",
+      "size": 76,
+      "at": 1.1
+     }
+    ],
+    "foot": "معلومات غذائية عامة · استشر طبيبك",
+    "top": 420,
+    "nocap": true
+   }
+  ]
+ },
+ {
+  "id": "w1-06-water",
+  "caption": "علامات تقول لك: اشرب ماء أكثر 💧\n\nمعلومات غذائية عامة، استشر طبيبك قبل أي تغيير.\n#تغذية #بروتين #صحة #إبرة_التنحيف #نزول_الوزن",
+  "scenes": [
+   {
+    "say": "تعب، صداع، ودوخة؟ يمكن تحتاج ماء أكثر.",
+    "image_query": "glass of water",
+    "must": [
+     "water"
+    ],
+    "image_prompt": "glass of water, appetizing food photography",
+    "lines": [
+     {
+      "t": "تعب؟ صداع؟",
+      "size": 150,
+      "col": "red",
+      "shake": 16
+     },
+     {
+      "t": "يمكن تحتاج ماء 💧",
+      "size": 120,
+      "at": 0.6
+     }
+    ],
+    "kind": "hook",
+    "nocap": true
+   },
+   {
+    "say": "مع إبرة التنحيف تحس بعطش أقل، فتنسى تشرب.",
+    "image_query": "woman drinking water",
+    "must": [
+     "water",
+     "drink"
+    ],
+    "image_prompt": "woman drinking water, appetizing food photography",
+    "lines": [
+     {
+      "t": "عطش أقل",
+      "size": 140
+     },
+     {
+      "t": "= تنسى تشرب",
+      "size": 120,
+      "col": "lime",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "الحل: قارورة ماء قدامك طول النهار.",
+    "image_query": "water bottle desk",
+    "must": [
+     "bottle",
+     "water"
+    ],
+    "image_prompt": "water bottle desk, appetizing food photography",
+    "lines": [
+     {
+      "t": "قارورة قدامك",
+      "hl": "قارورة",
+      "size": 130
+     }
+    ]
+   },
+   {
+    "say": "وزد الشوربة والخيار والبطيخ.",
+    "image_query": "cucumber watermelon",
+    "must": [
+     "cucumber",
+     "watermelon"
+    ],
+    "image_prompt": "cucumber watermelon, appetizing food photography",
+    "lines": [
+     {
+      "t": "شوربة · خيار · بطيخ",
+      "size": 100
+     }
+    ]
+   },
+   {
+    "say": "اكتب خطة في التعليقات، وأرسل لك خطة ثلاثة أيام مجانًا.",
+    "min": 3.2,
+    "lines": [
+     {
+      "t": "اكتب",
+      "size": 130
+     },
+     {
+      "t": "«خطة»",
+      "hl": "«خطة»",
+      "size": 200,
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "في التعليقات 👇",
+      "size": 110,
+      "at": 0.6
+     },
+     {
+      "t": "وأرسل لك خطة 3 أيام مجانًا",
+      "col": "lime",
+      "size": 76,
+      "at": 1.1
+     }
+    ],
+    "foot": "معلومات غذائية عامة · استشر طبيبك",
+    "top": 420,
+    "nocap": true
+   }
+  ]
+ },
+ {
+  "id": "w1-07-fiber",
+  "caption": "الإمساك مع إبرة التنحيف؟ 3 أطعمة تساعدك 🥦\n\nمعلومات غذائية عامة، استشر طبيبك قبل أي تغيير.\n#تغذية #بروتين #صحة #إبرة_التنحيف #نزول_الوزن",
+  "scenes": [
+   {
+    "say": "الإمساك مع إبرة التنحيف؟ ثلاثة أطعمة تساعدك.",
+    "image_query": "vegetables bowl",
+    "must": [
+     "vegetable"
+    ],
+    "image_prompt": "vegetables bowl, appetizing food photography",
+    "lines": [
+     {
+      "t": "إمساك؟",
+      "size": 170,
+      "col": "red",
+      "shake": 18
+     },
+     {
+      "t": "3 أطعمة تساعدك",
+      "size": 120,
+      "at": 0.5
+     }
+    ],
+    "kind": "hook",
+    "nocap": true
+   },
+   {
+    "say": "الشوفان في الفطور.",
+    "image_query": "oatmeal bowl",
+    "must": [
+     "oat"
+    ],
+    "image_prompt": "oatmeal bowl, appetizing food photography",
+    "lines": [
+     {
+      "t": "الشوفان",
+      "size": 150
+     }
+    ]
+   },
+   {
+    "say": "الخضار في كل وجبة.",
+    "image_query": "fresh vegetables",
+    "must": [
+     "vegetable"
+    ],
+    "image_prompt": "fresh vegetables, appetizing food photography",
+    "lines": [
+     {
+      "t": "الخضار 🥦",
+      "size": 150
+     }
+    ]
+   },
+   {
+    "say": "والعدس، وفيه بروتين كمان.",
+    "image_query": "lentil soup",
+    "must": [
+     "lentil"
+    ],
+    "image_prompt": "lentil soup, appetizing food photography",
+    "lines": [
+     {
+      "t": "العدس",
+      "size": 150
+     },
+     {
+      "t": "+ بروتين 💪",
+      "size": 110,
+      "col": "lime",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "ومعهم الماء، وإذا استمر الإمساك، كلم طبيبك.",
+    "image_query": "glass of water",
+    "must": [
+     "water"
+    ],
+    "image_prompt": "glass of water, appetizing food photography",
+    "lines": [
+     {
+      "t": "+ الماء 💧",
+      "size": 130
+     },
+     {
+      "t": "استمر؟ كلّم طبيبك",
+      "size": 100,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "اكتب خطة في التعليقات، وأرسل لك خطة ثلاثة أيام مجانًا.",
+    "min": 3.2,
+    "lines": [
+     {
+      "t": "اكتب",
+      "size": 130
+     },
+     {
+      "t": "«خطة»",
+      "hl": "«خطة»",
+      "size": 200,
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "في التعليقات 👇",
+      "size": 110,
+      "at": 0.6
+     },
+     {
+      "t": "وأرسل لك خطة 3 أيام مجانًا",
+      "col": "lime",
+      "size": 76,
+      "at": 1.1
+     }
+    ],
+    "foot": "معلومات غذائية عامة · استشر طبيبك",
+    "top": 420,
+    "nocap": true
+   }
+  ]
+ }
+]
