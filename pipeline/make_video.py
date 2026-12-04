@@ -25,6 +25,9 @@ def build(video):
         mp3, vdur, w = tts(s["say"], str(work / f"v{i}.mp3"), s.get("voice")) if s.get("say") else (None, 0, [])
         dur = max(s.get("min", 1.8), vdur + 0.35)
         img = get_image(s, str(work / f"img{i}.jpg"))
+        wants = s.get("image_prompt") or s.get("image_query") or s.get("image_file")
+        if wants and not img and os.environ.get("REQUIRE_IMAGES"):
+            raise RuntimeError(f"{vid}: scene {i} has no image (check CF_ACCOUNT_ID / CF_API_TOKEN secrets)")
         scenes.append({**{k: v for k, v in s.items() if k not in ("say", "image_query", "image_prompt", "image_file", "voice")},
                        "idx": i, "start": round(t, 3), "end": round(t + dur, 3),
                        "bg": f"img{i}.jpg" if img else None})
@@ -74,7 +77,16 @@ def build(video):
 
 if __name__ == "__main__":
     files = sys.argv[1:] or sorted(glob.glob(str(ROOT / SCRIPTS)))
+    failed = []
     for f in files:
         for v in json.loads(pathlib.Path(f).read_text()):
             if os.environ.get("FORCE") or not (OUT / f"{v['id']}.mp4").exists():
-                build(v)
+                try:
+                    build(v)
+                except Exception as e:  # never ship a broken video: skip it and fail the run at the end
+                    print("FAILED", v["id"], e)
+                    for ext in ("mp4", "txt"):
+                        (OUT / f"{v['id']}.{ext}").unlink(missing_ok=True)
+                    failed.append(v["id"])
+    if failed:
+        sys.exit("videos not rendered: " + ", ".join(failed))
