@@ -50,7 +50,7 @@ def flux_image(prompt, out):
 PIXABAY = os.environ.get("PIXABAY_API_KEY", "")
 
 
-def pixabay_photo(query, out):
+def pixabay_photo(query, out, must=None):
     """Portrait photo from Pixabay (free, commercial use OK, no attribution needed)."""
     if not PIXABAY:
         return None
@@ -60,6 +60,8 @@ def pixabay_photo(query, out):
             "safesearch": "true", "per_page": 10, "min_height": 1600})
         r.raise_for_status()
         hits = r.json().get("hits", [])
+        must = [m.lower() for m in (must or query.split()[:1])]
+        hits = [h for h in hits if any(m in h.get("tags", "").lower() for m in must)]
         if not hits:
             return None
         h = hits[int(hashlib.md5(query.encode()).hexdigest(), 16) % len(hits)]
@@ -74,7 +76,7 @@ def get_image(scene, out):
     if os.environ.get("TEST_IMG"):
         import shutil; shutil.copy(os.environ["TEST_IMG"], out); return out
     if scene.get("image_query"):
-        p = pexels_photo(scene["image_query"], out) or pixabay_photo(scene["image_query"], out)
+        p = pexels_photo(scene["image_query"], out) or pixabay_photo(scene["image_query"], out, scene.get("must"))
         if p:
             return p
     if scene.get("image_prompt"):
@@ -158,8 +160,13 @@ def gemini_voiceover(texts, workdir):
                         "-af", "silenceremove=start_periods=1:start_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse",
                         str(seg)], check=True)
         d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(seg)]).decode().strip())
-        ws = t.split(); L = sum(len(w) + 1 for w in ws) or 1; c = 0; words = []
-        for w in ws:  # word timing proportional to length (Gemini gives no timestamps)
-            s0 = d * c / L; c += len(w) + 1; words.append([s0, d * c / L, w])
+        _, edur, ew = tts(t, str(pathlib.Path(workdir) / f"align{i}.mp3"))
+        if ew and edur:
+            last = ew[-1][1] or edur
+            words = [[a * d / last, b * d / last, w] for a, b, w in ew]
+        else:
+            ws = t.split(); L = sum(len(w) + 1 for w in ws) or 1; c = 0; words = []
+            for w in ws:
+                s0 = d * c / L; c += len(w) + 1; words.append([s0, d * c / L, w])
         out.append((str(seg), d, words))
     return out

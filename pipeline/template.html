@@ -50,7 +50,7 @@ window.render=function(t){
  const im=bw.firstChild;if(im){const k=(u/(sc.end-sc.start));im.style.transform=`scale(${1.08+.12*k}) translate(${(sc.idx%2?-1:1)*k*18}px,${-k*12}px)`}
  document.getElementById('shade').style.opacity=sc.bg?1:0;
  const ph=(t%BEAT)/BEAT;document.getElementById('cam').style.transform=`scale(${1+.018*Math.exp(-ph*7)+.04*Math.exp(-u*6)})`;
- let h='';if(sc.tag)h+=`<div class="tag">${sc.tag}</div>`;
+ let h='';
  if(sc.emoji)h+=emoji(sc.emoji,u);
  sc.lines.forEach((L,i)=>h+=line(L,i,sc.lines.length,u,sc));
  if(sc.foot)h+=`<div class="foot">${sc.foot}</div>`;
