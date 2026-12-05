@@ -34,6 +34,24 @@ def pexels_photo(query, out):
 
 
 def flux_image(prompt, out):
+    """Cached FLUX image: an image already generated for the exact same prompt is reused (no quota)."""
+    cache = os.environ.get("IMG_CACHE")
+    if cache:
+        import hashlib, shutil
+        key = hashlib.sha1((prompt + FLUX_STYLE).encode()).hexdigest()[:16]
+        hit = pathlib.Path(cache) / f"{key}.jpg"
+        if hit.exists():
+            shutil.copy(hit, out)
+            return out
+        if _flux_image(prompt, out):
+            pathlib.Path(cache).mkdir(parents=True, exist_ok=True)
+            shutil.copy(out, hit)
+            return out
+        return None
+    return _flux_image(prompt, out)
+
+
+def _flux_image(prompt, out):
     """AI image from Cloudflare Workers AI (free daily allocation)."""
     if not (CF_ACC and CF_TOK):
         return None

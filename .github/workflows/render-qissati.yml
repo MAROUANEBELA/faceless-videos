@@ -33,6 +33,12 @@ jobs:
             echo "::error::Secrets CF_ACCOUNT_ID / CF_API_TOKEN missing: images cannot be generated. Add them in Settings > Secrets and variables > Actions."
             exit 1
           fi
+      - name: Get cached images (saves the free daily image quota)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p img_cache
+          gh release download qissati-img -D img_cache -p "*.jpg" 2>/dev/null || true
+          ls img_cache | wc -l
       - name: Get already-rendered videos (skip re-render)
         if: ${{ !inputs.force }}
         env: { GH_TOKEN: "${{ github.token }}" }
@@ -49,6 +55,7 @@ jobs:
           MUSIC_VOL: "0.16"
           OUT_DIR: "out_qissati"
           REQUIRE_IMAGES: "1"
+          IMG_CACHE: "img_cache"
           FORCE: ${{ inputs.force && '1' || '' }}
           TTS_VOICE: fr-FR-DeniseNeural
           TTS_RATE: "+0%"
@@ -59,3 +66,13 @@ jobs:
         run: |
           gh release view qissati >/dev/null 2>&1 || gh release create qissati --title "Qissati videos" --notes "Rendered Qissati Reels"
           shopt -s nullglob; f=(out_qissati/*.mp4 out_qissati/*.txt); [ ${#f[@]} -eq 0 ] && { echo "nothing new to publish"; exit 0; }; gh release upload qissati "${f[@]}" --clobber
+      - name: Save new images to the cache
+        if: ${{ always() }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view qissati-img >/dev/null 2>&1 || gh release create qissati-img --title "Qissati image cache" --notes "Generated images, reused by prompt"
+          have=$(gh release view qissati-img --json assets -q '.assets[].name')
+          shopt -s nullglob; new=()
+          for f in img_cache/*.jpg; do grep -qx "$(basename "$f")" <<< "$have" || new+=("$f"); done
+          [ ${#new[@]} -eq 0 ] && { echo "no new images"; exit 0; }
+          gh release upload qissati-img "${new[@]}"
