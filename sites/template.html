@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{name}} — {{city}}</title>
+<style>
+@font-face{font-family:P;src:url(fonts/playfair-display-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:P;src:url(fonts/playfair-display-latin-400-italic.woff2);font-style:italic}
+@font-face{font-family:I;src:url(fonts/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:I;src:url(fonts/inter-latin-600-normal.woff2);font-weight:600}
+:root{--bg:#0f0d0b;--ink:#f4ede4;--mut:#b7aa9a;--gold:#c9a36a;--card:#1a1714;--line:#2c2722}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:I,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.hero{position:relative;height:620px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,13,11,.55) 0%,rgba(15,13,11,0) 30%,rgba(15,13,11,.2) 55%,var(--bg) 100%)}
+nav{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px 22px}
+.logo{font-family:P;font-size:20px;letter-spacing:.02em}
+.menu-ic{width:26px;height:14px;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.hcopy{position:absolute;left:0;right:0;bottom:34px;z-index:2;padding:0 24px}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:P;font-weight:600;font-size:52px;line-height:1.02;margin:10px 0 12px}
+h1 em{font-style:italic;font-weight:400;color:var(--gold)}
+.rating{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--mut)}
+.stars{color:var(--gold);letter-spacing:2px}
+.btns{display:flex;gap:10px;margin-top:20px}
+.b1,.b2{flex:1;text-align:center;padding:15px 0;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none}
+.b1{background:var(--gold);color:#17120c}.b2{border:1px solid rgba(244,237,228,.35);color:var(--ink)}
+section{padding:34px 24px 6px}
+.k{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+h2{font-family:P;font-weight:600;font-size:30px;margin:0 0 18px}
+.lead{color:var(--mut);font-size:15px;line-height:1.7;margin:-6px 0 0}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{position:relative;border-radius:18px;overflow:hidden;height:190px;background:var(--card)}
+.card.big{grid-column:span 2;height:220px}
+.card img{width:100%;height:100%;object-fit:cover}
+.card span{position:absolute;left:14px;bottom:12px;font-family:P;font-size:20px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.65))}
+.card span{z-index:1}
+.q{border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:12px;background:var(--card)}
+.q p{font-family:P;font-style:italic;font-size:18px;line-height:1.5;margin:8px 0 10px}
+.q small{color:var(--mut);font-size:12px}
+.info{border-top:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row b{font-weight:600}.row span{color:var(--mut);text-align:right;max-width:62%}
+footer{padding:36px 24px 110px;text-align:center;color:var(--mut);font-size:12px}
+footer .logo{display:block;color:var(--ink);margin-bottom:6px;font-size:24px}
+.sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:5;display:flex;gap:10px;background:rgba(26,23,20,.86);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:8px}
+.sticky a{flex:1;text-align:center;padding:12px 0;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;color:var(--ink)}
+.sticky a.wa{background:#25d366;color:#06140b}
+</style></head><body>
+<header class="hero"><img src="{{hero}}" alt="">
+ <nav><div class="logo">{{name}}</div><div class="menu-ic"></div></nav>
+ <div class="hcopy">
+  <div class="eyebrow">{{kicker}} · {{city}}</div>
+  <h1>{{title1}} <em>{{title2}}</em></h1>
+  <div class="rating"><span class="stars">★★★★★</span><span>{{rating}} · {{reviews}} avis Google</span></div>
+  <div class="btns"><a class="b1" href="#">Réserver une table</a><a class="b2" href="#">Voir la carte</a></div>
+ </div>
+</header>
+<section><div class="k">Notre maison</div><h2>{{about_title}}</h2><p class="lead">{{about}}</p></section>
+<section id="carte"><div class="k">À la carte</div><h2>Nos incontournables</h2>
+ <div class="cards">
+  <div class="card big"><img src="{{img1}}" alt=""><span>{{cat1}}</span></div>
+  <div class="card"><img src="{{img2}}" alt=""><span>{{cat2}}</span></div>
+  <div class="card"><img src="{{img3}}" alt=""><span>{{cat3}}</span></div>
+ </div></section>
+<section><div class="k">Ils en parlent</div><h2>{{rating}} sur Google</h2>
+ <div class="q"><span class="stars">★★★★★</span><p>« {{q1}} »</p><small>Avis Google</small></div>
+ <div class="q"><span class="stars">★★★★★</span><p>« {{q2}} »</p><small>Avis Google</small></div>
+</section>
+<section class="info"><div class="k" style="margin-top:6px">Nous trouver</div>
+ <div class="row"><b>Horaires</b><span>{{hours}}</span></div>
+ <div class="row"><b>Adresse</b><span>{{address}}</span></div>
+ <div class="row"><b>Téléphone</b><span>{{phone}}</span></div>
+</section>
+<footer><span class="logo">{{name}}</span>{{city}} · Maroc</footer>
+<div class="sticky"><a href="#">Itinéraire</a><a class="wa" href="#">WhatsApp</a></div>
+</body></html>

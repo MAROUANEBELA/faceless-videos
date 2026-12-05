@@ -1,0 +1,667 @@
+[
+ {
+  "slug": "l-octave",
+  "name": "L'Octave",
+  "city": "Casablanca",
+  "phone": "+212 6 08 01 01 59",
+  "rating": "4,8",
+  "reviews": "359",
+  "hours": "Lun–Sam · 6:30 –2:00",
+  "address": "6 Rue Michel Ange, Casablanca 20250",
+  "kind": "resto",
+  "kicker": "Restaurant",
+  "title1": "Une table",
+  "title2": "d'exception.",
+  "about_title": "Une cuisine de caractère",
+  "about": "Une carte de saison, un service attentionné et un cadre élégant : l'adresse idéale pour un dîner entre amis ou une occasion spéciale.",
+  "cat1": "Plats signature",
+  "cat2": "Desserts",
+  "cat3": "Cocktails",
+  "q1": "Such a wonderful experience from start to finish.",
+  "q2": "I genuinely don’t understand how this place has so many positive reviews.",
+  "img_queries": [
+   [
+    "gourmet dish",
+    [
+     "food",
+     "dish",
+     "gourmet"
+    ]
+   ],
+   [
+    "dessert plate",
+    [
+     "dessert",
+     "cake"
+    ]
+   ],
+   [
+    "cocktail",
+    [
+     "cocktail"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "restaurant interior evening",
+   [
+    "restaurant"
+   ]
+  ]
+ },
+ {
+  "slug": "boho-cafe",
+  "name": "Boho Café",
+  "city": "Rabat",
+  "phone": "+212 6 90 03 61 70",
+  "rating": "4,7",
+  "reviews": "4 160",
+  "hours": "Lun–Sam · 9:00 –9:00",
+  "address": "10 Rue EL Yamama, Rabat 10000",
+  "kind": "cafe",
+  "kicker": "Coffee house",
+  "title1": "Le café,",
+  "title2": "autrement.",
+  "about_title": "Un lieu où l'on prend le temps",
+  "about": "Cafés soignés, petit-déjeuner généreux et ambiance chaleureuse : une adresse pensée pour se poser, travailler ou partager un moment.",
+  "cat1": "Cafés signature",
+  "cat2": "Petit-déjeuner",
+  "cat3": "Brunch",
+  "q1": "I mean, what a lovely, lovely place in the centre of Rabat.",
+  "q2": "It's an amazing experience.",
+  "img_queries": [
+   [
+    "latte art coffee",
+    [
+     "coffee",
+     "latte",
+     "cafe"
+    ]
+   ],
+   [
+    "croissant breakfast",
+    [
+     "croissant",
+     "breakfast"
+    ]
+   ],
+   [
+    "pancakes brunch",
+    [
+     "pancake",
+     "brunch"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "cozy cafe interior",
+   [
+    "cafe",
+    "coffee"
+   ]
+  ]
+ },
+ {
+  "slug": "simple-coffee",
+  "name": "Simple Coffee",
+  "city": "Rabat",
+  "phone": "+212 6 61 54 33 67",
+  "rating": "4,2",
+  "reviews": "249",
+  "hours": "Tous les jours · 7:30 –12:00",
+  "address": "35 Rue Aguelmane Sidi Ali, Rabat 10000",
+  "kind": "cafe",
+  "kicker": "Coffee house",
+  "title1": "Le café,",
+  "title2": "autrement.",
+  "about_title": "Un lieu où l'on prend le temps",
+  "about": "Cafés soignés, petit-déjeuner généreux et ambiance chaleureuse : une adresse pensée pour se poser, travailler ou partager un moment.",
+  "cat1": "Cafés signature",
+  "cat2": "Petit-déjeuner",
+  "cat3": "Brunch",
+  "q1": "Une adresse qu'on recommande les yeux fermés.",
+  "q2": "Accueil chaleureux et cadre magnifique.",
+  "img_queries": [
+   [
+    "latte art coffee",
+    [
+     "coffee",
+     "latte",
+     "cafe"
+    ]
+   ],
+   [
+    "croissant breakfast",
+    [
+     "croissant",
+     "breakfast"
+    ]
+   ],
+   [
+    "pancakes brunch",
+    [
+     "pancake",
+     "brunch"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "cozy cafe interior",
+   [
+    "cafe",
+    "coffee"
+   ]
+  ]
+ },
+ {
+  "slug": "awal-cafe",
+  "name": "Awal Café",
+  "city": "Rabat",
+  "phone": "+212 6 11 11 36 71",
+  "rating": "4,4",
+  "reviews": "818",
+  "hours": "Tous les jours · 9:00 –9:00",
+  "address": "35, Av. Oqba Ibn Naafi, n 4, Magasin, Rabat 10090",
+  "kind": "cafe",
+  "kicker": "Coffee house",
+  "title1": "Le café,",
+  "title2": "autrement.",
+  "about_title": "Un lieu où l'on prend le temps",
+  "about": "Cafés soignés, petit-déjeuner généreux et ambiance chaleureuse : une adresse pensée pour se poser, travailler ou partager un moment.",
+  "cat1": "Cafés signature",
+  "cat2": "Petit-déjeuner",
+  "cat3": "Brunch",
+  "q1": "One of my favorite spots in Rabat.",
+  "q2": "A lovely place to start your morning at.",
+  "img_queries": [
+   [
+    "latte art coffee",
+    [
+     "coffee",
+     "latte",
+     "cafe"
+    ]
+   ],
+   [
+    "croissant breakfast",
+    [
+     "croissant",
+     "breakfast"
+    ]
+   ],
+   [
+    "pancakes brunch",
+    [
+     "pancake",
+     "brunch"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "cozy cafe interior",
+   [
+    "cafe",
+    "coffee"
+   ]
+  ]
+ },
+ {
+  "slug": "ya-habbibi-marrakech",
+  "name": "Y’A Habbibi Marrakech",
+  "city": "Marrakech",
+  "phone": "+212 6 37 56 61 40",
+  "rating": "4,8",
+  "reviews": "984",
+  "hours": "Tous les jours · 10:00 –12:30",
+  "address": "Imm Calavon angle rue Loubnane, Rue de la Liberté, Marrakech 40000",
+  "kind": "maroc",
+  "kicker": "Cuisine marocaine",
+  "title1": "Saveurs",
+  "title2": "d'ici.",
+  "about_title": "L'hospitalité marocaine, à table",
+  "about": "Recettes de tradition, produits frais et un accueil qui fait se sentir chez soi : une table pour découvrir le meilleur de la cuisine marocaine.",
+  "cat1": "Tajines",
+  "cat2": "Couscous",
+  "cat3": "Thé à la menthe",
+  "q1": "A wonderful experience at Y'a Habbibi for dinner.",
+  "q2": "I came here on my first evening, and I immediately felt like I had arrived in Morocco at this place.",
+  "img_queries": [
+   [
+    "tagine moroccan",
+    [
+     "tagine",
+     "tajine",
+     "moroccan"
+    ]
+   ],
+   [
+    "couscous",
+    [
+     "couscous"
+    ]
+   ],
+   [
+    "moroccan mint tea",
+    [
+     "tea"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "moroccan restaurant",
+   [
+    "moroccan",
+    "restaurant",
+    "morocco"
+   ]
+  ]
+ },
+ {
+  "slug": "lao-marrakech",
+  "name": "laÔ Marrakech",
+  "city": "Marrakech",
+  "phone": "+212 6 62 86 80 40",
+  "rating": "4,6",
+  "reviews": "924",
+  "hours": "Lun–Sam · 7:00 –2:00",
+  "address": "benhafssa 14, et 16, Rue Oued El Makhazine, novembre 40000",
+  "kind": "resto",
+  "kicker": "Restaurant",
+  "title1": "Une table",
+  "title2": "d'exception.",
+  "about_title": "Une cuisine de caractère",
+  "about": "Une carte de saison, un service attentionné et un cadre élégant : l'adresse idéale pour un dîner entre amis ou une occasion spéciale.",
+  "cat1": "Plats signature",
+  "cat2": "Desserts",
+  "cat3": "Cocktails",
+  "q1": "The food was delicious, and all the staff were friendly and helpful.",
+  "q2": "This restaurant is highly rated for a reason.",
+  "img_queries": [
+   [
+    "gourmet dish",
+    [
+     "food",
+     "dish",
+     "gourmet"
+    ]
+   ],
+   [
+    "dessert plate",
+    [
+     "dessert",
+     "cake"
+    ]
+   ],
+   [
+    "cocktail",
+    [
+     "cocktail"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "restaurant interior evening",
+   [
+    "restaurant"
+   ]
+  ]
+ },
+ {
+  "slug": "le-jardin",
+  "name": "Le Jardin",
+  "city": "Tanger",
+  "phone": "+212 6 21 41 44 44",
+  "rating": "4,4",
+  "reviews": "878",
+  "hours": "Lun–Sam · 7:00 –12:00",
+  "address": "Ave Mohammed V, Tangier 90000",
+  "kind": "cafe",
+  "kicker": "Coffee house",
+  "title1": "Le café,",
+  "title2": "autrement.",
+  "about_title": "Un lieu où l'on prend le temps",
+  "about": "Cafés soignés, petit-déjeuner généreux et ambiance chaleureuse : une adresse pensée pour se poser, travailler ou partager un moment.",
+  "cat1": "Cafés signature",
+  "cat2": "Petit-déjeuner",
+  "cat3": "Brunch",
+  "q1": "We had a wonderful breakfast experience at Le Jardin in Tangier.",
+  "q2": "Exceptional coffee that stands out from the crowd.",
+  "img_queries": [
+   [
+    "latte art coffee",
+    [
+     "coffee",
+     "latte",
+     "cafe"
+    ]
+   ],
+   [
+    "croissant breakfast",
+    [
+     "croissant",
+     "breakfast"
+    ]
+   ],
+   [
+    "pancakes brunch",
+    [
+     "pancake",
+     "brunch"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "cozy cafe interior",
+   [
+    "cafe",
+    "coffee"
+   ]
+  ]
+ },
+ {
+  "slug": "cafeteria-dopamine",
+  "name": "Dopamine",
+  "city": "Tanger",
+  "phone": "+212 7 75 76 92 97",
+  "rating": "4,9",
+  "reviews": "1 735",
+  "hours": "Tous les jours · 8:00 –11:00",
+  "address": "Rue du Port، طنجة 90000",
+  "kind": "cafe",
+  "kicker": "Coffee house",
+  "title1": "Le café,",
+  "title2": "autrement.",
+  "about_title": "Un lieu où l'on prend le temps",
+  "about": "Cafés soignés, petit-déjeuner généreux et ambiance chaleureuse : une adresse pensée pour se poser, travailler ou partager un moment.",
+  "cat1": "Cafés signature",
+  "cat2": "Petit-déjeuner",
+  "cat3": "Brunch",
+  "q1": "Really good spot with great matcha, iced drinks and sweet treats.",
+  "q2": "Really good coffee, espresso was great quality.",
+  "img_queries": [
+   [
+    "latte art coffee",
+    [
+     "coffee",
+     "latte",
+     "cafe"
+    ]
+   ],
+   [
+    "croissant breakfast",
+    [
+     "croissant",
+     "breakfast"
+    ]
+   ],
+   [
+    "pancakes brunch",
+    [
+     "pancake",
+     "brunch"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "cozy cafe interior",
+   [
+    "cafe",
+    "coffee"
+   ]
+  ]
+ },
+ {
+  "slug": "fez-medina-rooftop-restaurant-lounge",
+  "name": "Fez Medina Rooftop",
+  "city": "Fès",
+  "phone": "+212 6 61 20 71 27",
+  "rating": "4,6",
+  "reviews": "266",
+  "hours": "Lun–Sam · 10:00 –10:00",
+  "address": "327G+G72 Foundouq El Jadid Al Qatanin, Rue, Fès 30110",
+  "kind": "maroc",
+  "kicker": "Cuisine marocaine",
+  "title1": "Saveurs",
+  "title2": "d'ici.",
+  "about_title": "L'hospitalité marocaine, à table",
+  "about": "Recettes de tradition, produits frais et un accueil qui fait se sentir chez soi : une table pour découvrir le meilleur de la cuisine marocaine.",
+  "cat1": "Tajines",
+  "cat2": "Couscous",
+  "cat3": "Thé à la menthe",
+  "q1": "Our Riad host recommended this place for our first dinner as we arrived in the evening.",
+  "q2": "The food here was delicious.",
+  "img_queries": [
+   [
+    "tagine moroccan",
+    [
+     "tagine",
+     "tajine",
+     "moroccan"
+    ]
+   ],
+   [
+    "couscous",
+    [
+     "couscous"
+    ]
+   ],
+   [
+    "moroccan mint tea",
+    [
+     "tea"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "moroccan restaurant",
+   [
+    "moroccan",
+    "restaurant",
+    "morocco"
+   ]
+  ]
+ },
+ {
+  "slug": "nomai-fes",
+  "name": "Nomai Fès",
+  "city": "Fès",
+  "phone": "+212 6 61 80 09 81",
+  "rating": "4,6",
+  "reviews": "1 699",
+  "hours": "Lun–Sam · 12:00–11:00",
+  "address": "Champs de Course, Lot. Prestigia, RDC Av. Omar Ibnou Khattab, Fès 30000",
+  "kind": "resto",
+  "kicker": "Restaurant",
+  "title1": "Une table",
+  "title2": "d'exception.",
+  "about_title": "Une cuisine de caractère",
+  "about": "Une carte de saison, un service attentionné et un cadre élégant : l'adresse idéale pour un dîner entre amis ou une occasion spéciale.",
+  "cat1": "Plats signature",
+  "cat2": "Desserts",
+  "cat3": "Cocktails",
+  "q1": "I can’t say enough about about my experience at Nomai.",
+  "q2": "Incredible experience at Nomai.",
+  "img_queries": [
+   [
+    "gourmet dish",
+    [
+     "food",
+     "dish",
+     "gourmet"
+    ]
+   ],
+   [
+    "dessert plate",
+    [
+     "dessert",
+     "cake"
+    ]
+   ],
+   [
+    "cocktail",
+    [
+     "cocktail"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "restaurant interior evening",
+   [
+    "restaurant"
+   ]
+  ]
+ },
+ {
+  "slug": "restaurant-dar-tresor-fes",
+  "name": "Dar Trésor",
+  "city": "Fès",
+  "phone": "+212 6 39 37 32 04",
+  "rating": "4,8",
+  "reviews": "616",
+  "hours": "Tous les jours · 9:00 –10:00",
+  "address": "1 Derb Mokri, Fes 30110",
+  "kind": "maroc",
+  "kicker": "Cuisine marocaine",
+  "title1": "Saveurs",
+  "title2": "d'ici.",
+  "about_title": "L'hospitalité marocaine, à table",
+  "about": "Recettes de tradition, produits frais et un accueil qui fait se sentir chez soi : une table pour découvrir le meilleur de la cuisine marocaine.",
+  "cat1": "Tajines",
+  "cat2": "Couscous",
+  "cat3": "Thé à la menthe",
+  "q1": "Wonderful place to experience authentic Moroccan homemade food.",
+  "q2": "Food was great and so fresh, you can tell it is homemade with care.",
+  "img_queries": [
+   [
+    "tagine moroccan",
+    [
+     "tagine",
+     "tajine",
+     "moroccan"
+    ]
+   ],
+   [
+    "couscous",
+    [
+     "couscous"
+    ]
+   ],
+   [
+    "moroccan mint tea",
+    [
+     "tea"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "moroccan restaurant",
+   [
+    "moroccan",
+    "restaurant",
+    "morocco"
+   ]
+  ]
+ },
+ {
+  "slug": "wake-up",
+  "name": "Wake Up",
+  "city": "Agadir",
+  "phone": "+212 6 67 67 74 91",
+  "rating": "4,5",
+  "reviews": "978",
+  "hours": "Lun–Sam · 8:00 –12:00",
+  "address": "9CXX+8X6, Av. Mohamed El Fassi, Agadir 80000",
+  "kind": "cafe",
+  "kicker": "Coffee house",
+  "title1": "Le café,",
+  "title2": "autrement.",
+  "about_title": "Un lieu où l'on prend le temps",
+  "about": "Cafés soignés, petit-déjeuner généreux et ambiance chaleureuse : une adresse pensée pour se poser, travailler ou partager un moment.",
+  "cat1": "Cafés signature",
+  "cat2": "Petit-déjeuner",
+  "cat3": "Brunch",
+  "q1": "We had breakfast here while we were in Agadir.",
+  "q2": "Amazing breakfast with generous portions and incredible flavor.",
+  "img_queries": [
+   [
+    "latte art coffee",
+    [
+     "coffee",
+     "latte",
+     "cafe"
+    ]
+   ],
+   [
+    "croissant breakfast",
+    [
+     "croissant",
+     "breakfast"
+    ]
+   ],
+   [
+    "pancakes brunch",
+    [
+     "pancake",
+     "brunch"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "cozy cafe interior",
+   [
+    "cafe",
+    "coffee"
+   ]
+  ]
+ },
+ {
+  "slug": "bo-passage",
+  "name": "Bô Passage",
+  "city": "Agadir",
+  "phone": "+212 6 65 97 93 33",
+  "rating": "4,2",
+  "reviews": "1 260",
+  "hours": "Tous les jours · 7:00 –1:00",
+  "address": "Immeuble Technopole 1 Quartier, Agadir Bay, Agadir 80000",
+  "kind": "resto",
+  "kicker": "Restaurant",
+  "title1": "Une table",
+  "title2": "d'exception.",
+  "about_title": "Une cuisine de caractère",
+  "about": "Une carte de saison, un service attentionné et un cadre élégant : l'adresse idéale pour un dîner entre amis ou une occasion spéciale.",
+  "cat1": "Plats signature",
+  "cat2": "Desserts",
+  "cat3": "Cocktails",
+  "q1": "I had a wonderful experience at Bô Passage Petit Déjeuner, Brunch, Coffee & More.",
+  "q2": "Had brunch there this morning and honestly, I loved it.",
+  "img_queries": [
+   [
+    "gourmet dish",
+    [
+     "food",
+     "dish",
+     "gourmet"
+    ]
+   ],
+   [
+    "dessert plate",
+    [
+     "dessert",
+     "cake"
+    ]
+   ],
+   [
+    "cocktail",
+    [
+     "cocktail"
+    ]
+   ]
+  ],
+  "hero_query": [
+   "restaurant interior evening",
+   [
+    "restaurant"
+   ]
+  ]
+ }
+]

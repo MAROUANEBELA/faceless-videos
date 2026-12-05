@@ -1,0 +1,26 @@
+name: Build site mockups
+on:
+  push:
+    paths: ["sites/prospects.json", "sites/template.html", "sites/build.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q playwright==1.49.1 requests==2.32.3
+          python -m playwright install --with-deps chromium
+      - env: { PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}" }
+        run: python sites/build.py
+      - name: Upload mockups and pages
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          cd sites/out && for d in */; do (cd "$d" && zip -qr "../${d%/}.zip" .); done; cd ../..
+          gh release view mockups >/dev/null 2>&1 || gh release create mockups --title "Site mockups" --notes "WhatsApp mockups and pages"
+          shopt -s nullglob; gh release upload mockups sites/out/*.jpg sites/out/*.zip --clobber
