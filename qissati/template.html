@@ -32,7 +32,9 @@ html,body{margin:0;background:var(--cream)}
 const D=window.DATA;
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=x=>1-Math.pow(1-cl(x),3);
 function enter(u,a,d=.55){const p=eo((u-a)/d);return{o:p,y:(1-p)*34}}
-function line(L,i,u,sc){const a=L.at!=null?L.at:.15+i*.5;const e=enter(u,a);if(e.o<=0)return'';
+function line(L,i,u,sc){const a=L.at!=null?L.at:.15+i*.5;
+ // hook: the first line is on screen from frame 0 (viewers decide in the first second)
+ const e=(sc.idx===0&&i===0)?{o:1,y:0}:enter(u,a);if(e.o<=0)return'';
  const size=L.size||(L.ar?120:84);let top=sc.top||170;for(let j=0;j<i;j++){const M=sc.lines[j];top+=(M.size||(M.ar?120:84))*1.22+18}
  const col=L.col==='or'?'var(--or)':L.col==='bl'?'var(--bl)':L.col==='soft'?'var(--soft)':'var(--ink)';
  let txt=L.t;if(L.count){txt=txt.replace('#',Math.round(L.count*eo((u-a)/.9)))}
@@ -50,7 +52,7 @@ window.render=function(t){
  const im=bw.firstChild;if(im){const P=sc.place||{dy:0,f:1,ox:540,oy:960};
   // keep faces in the clear band (computed from face detection), gentle Ken Burns around the faces
   im.style.transformOrigin=`${P.ox}px ${P.oy}px`;
-  im.style.transform=`translate(${(sc.idx%2?-1:1)*k*12}px,${P.dy-k*8}px) scale(${P.f*(1.03+.06*k)})`}
+  im.style.transform=`translate(${(sc.idx%2?-1:1)*k*12}px,${P.dy-k*8}px) scale(${P.f*(1.03+.06*k+(sc.idx===0?.12*(1-eo(u/.7)):0))})`} // hook: quick zoom-out in the first 0.7 s
  // fade in from the previous scene
  bw.style.opacity=sc.idx?eo(u/.45):1;
  const ve=document.getElementById('veil');ve.style.opacity=(sc.lines&&sc.lines.length)?1:0;
