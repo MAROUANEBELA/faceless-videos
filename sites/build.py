@@ -41,7 +41,7 @@ def build(p, browser):
     pg = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
     pg.goto((d / "frame.html").as_uri()); pg.wait_for_timeout(1200)
     pg.screenshot(path=str(OUT / f"{p['slug']}.jpg"), type="jpeg", quality=90)
-    pg.evaluate("document.querySelector('iframe').contentWindow.document.getElementById('carte').scrollIntoView()")
+    pg.frames[1].evaluate("document.getElementById('carte').scrollIntoView()")
     pg.wait_for_timeout(400)
     pg.screenshot(path=str(OUT / f"{p['slug']}-2.jpg"), type="jpeg", quality=90); pg.close()
     print("ok", p["slug"])
