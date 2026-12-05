@@ -41,6 +41,8 @@ def flux_image(prompt, out):
         url = f"https://api.cloudflare.com/client/v4/accounts/{CF_ACC}/ai/run/@cf/black-forest-labs/flux-1-schnell"
         r = requests.post(url, timeout=90, headers={"Authorization": f"Bearer {CF_TOK}"},
                           json={"prompt": prompt + FLUX_STYLE, "steps": 6})
+        if r.status_code != 200:
+            print("flux error", r.status_code, r.text[:300])
         r.raise_for_status()
         b64 = r.json()["result"]["image"]
         pathlib.Path(out).write_bytes(base64.b64decode(b64))
