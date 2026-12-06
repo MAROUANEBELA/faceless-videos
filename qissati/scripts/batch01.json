@@ -64,8 +64,8 @@
    {
     "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
     "min": 5.5,
-    "image_file": "assets/qissati/lina_tea.jpg",
-    "pos": "center 70%",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
     "lines": [
      {
       "t": "Son prénom,<br><em>son livre</em>",
@@ -78,7 +78,8 @@
      "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
      "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
     },
-    "top": 150
+    "top": 150,
+    "nocap": true
    }
   ]
  },
@@ -147,8 +148,8 @@
    {
     "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
     "min": 5.5,
-    "image_file": "assets/qissati/lina_tea.jpg",
-    "pos": "center 70%",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
     "lines": [
      {
       "t": "Son prénom,<br><em>son livre</em>",
@@ -161,7 +162,8 @@
      "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
      "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
     },
-    "top": 150
+    "top": 150,
+    "nocap": true
    }
   ]
  },
@@ -230,8 +232,8 @@
    {
     "say": "Et si votre enfant devenait le héros de son propre livre ? Arabe et français, avec son prénom, prêt en quarante-huit heures. Écrivez LIVRE en message.",
     "min": 5.5,
-    "image_file": "assets/qissati/lina_tea.jpg",
-    "pos": "center 70%",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
     "lines": [
      {
       "t": "Son prénom,<br><em>son livre</em>",
@@ -244,7 +246,8 @@
      "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
      "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
     },
-    "top": 150
+    "top": 150,
+    "nocap": true
    }
   ]
  },
@@ -301,8 +304,8 @@
    {
     "say": "Et si le héros de la prochaine histoire, c'était votre enfant ? Avec son prénom, en arabe et en français. Écrivez LIVRE en message.",
     "min": 5.5,
-    "image_file": "assets/qissati/lina_tea.jpg",
-    "pos": "center 70%",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
     "lines": [
      {
       "t": "Son prénom,<br><em>son livre</em>",
@@ -315,7 +318,8 @@
      "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
      "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
     },
-    "top": 150
+    "top": 150,
+    "nocap": true
    }
   ]
  },
@@ -409,8 +413,8 @@
    {
     "say": "Et dans nos livres, son prénom est écrit en arabe et en français, à chaque page. Écrivez LIVRE en message.",
     "min": 5.5,
-    "image_file": "assets/qissati/lina_tea.jpg",
-    "pos": "center 70%",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
     "lines": [
      {
       "t": "Son prénom,<br><em>son livre</em>",
@@ -423,7 +427,8 @@
      "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
      "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
     },
-    "top": 150
+    "top": 150,
+    "nocap": true
    }
   ]
  },
@@ -502,8 +507,8 @@
    {
     "say": "Quatre-vingt-dix-neuf dirhams au Maroc. Écrivez LIVRE en message, et on crée le livre de votre enfant.",
     "min": 5.5,
-    "image_file": "assets/qissati/lina_tea.jpg",
-    "pos": "center 70%",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
     "lines": [
      {
       "t": "Son prénom,<br><em>son livre</em>",
@@ -516,7 +521,8 @@
      "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
      "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
     },
-    "top": 150
+    "top": 150,
+    "nocap": true
    }
   ]
  },
@@ -568,8 +574,8 @@
    {
     "say": "Et si on écrivait la rentrée de votre enfant, avec son prénom, en arabe et en français ? Écrivez LIVRE en message.",
     "min": 5.5,
-    "image_file": "assets/qissati/lina_tea.jpg",
-    "pos": "center 70%",
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
     "lines": [
      {
       "t": "Son prénom,<br><em>son livre</em>",
@@ -582,7 +588,8 @@
      "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
      "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
     },
-    "top": 150
+    "top": 150,
+    "nocap": true
    }
   ]
  }

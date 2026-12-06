@@ -45,14 +45,14 @@ def place(s, img, heads):
     x0 = min(h[0] for h in heads) * dw + ox; x1 = max(h[2] for h in heads) * dw + ox
     y0 = min(h[1] for h in heads) * dh + oy; y1 = max(h[3] for h in heads) * dh + oy
     top = (tb + 190) if tb else 120
-    cards = [c.get("top", d) for c, d in ((s.get("word"), 660), (s.get("price"), 620)) if c]
+    cards = [c.get("top", d) for c, d in ((s.get("word"), 990), (s.get("price"), 960)) if c]
     if s.get("pills"): cards.append(s["pills"].get("top", 1180))
     bottom = (min(cards) - 30) if cards else CAP_TOP
     band = bottom - top
     if band < 160:  # a card fills the screen: nothing to protect
         return out
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
-    f = min(1.0, band * 0.92 / max(1, y1 - y0)); f = max(f, 0.8)
+    f = min(1.0, band * 0.92 / max(1, y1 - y0)); f = max(f, 0.6 if cards else 0.8)  # behind a card the picture may shrink more
     dy = max(-520, min(520, (top + bottom) / 2 - cy))
     fy0, fy1 = cy + dy - (cy - y0) * f, cy + dy + (y1 - cy) * f
     ok = fy0 >= top - 10 and fy1 <= bottom + 10
