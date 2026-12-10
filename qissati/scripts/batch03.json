@@ -6,7 +6,7 @@
    {
     "kind": "hook",
     "say": "Il comprend l'arabe, mais il répond en français ?",
-    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar cuddling on a sofa with her mother reading a picture book together, warm living room",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging her young Moroccan mother (soft beige sweater, dark hair in a bun) in a cosy living room, both smiling",
     "lines": [
      {
       "t": "Il comprend l'arabe…<br><em>mais répond en français&nbsp;?</em>",
@@ -36,8 +36,8 @@
     ]
    },
    {
-    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
-    "min": 4.5,
+    "say": "Son prénom, son livre : écrivez LIVRE.",
+    "min": 3.2,
     "image_file": "assets/qissati/lina_sheet.jpg",
     "pos": "center 20%",
     "nocap": true,
@@ -64,7 +64,7 @@
    {
     "kind": "hook",
     "say": "Et si son prénom était sur la couverture ?",
-    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar opening a picture book with a big happy smile, sitting on a cushion",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar in bed at night holding an open picture book, amazed smile, warm lamp",
     "lines": [
      {
       "t": "Et si <em>son prénom</em><br>était sur la couverture&nbsp;?",
@@ -94,8 +94,8 @@
     ]
    },
    {
-    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
-    "min": 4.5,
+    "say": "Son prénom, son livre : écrivez LIVRE.",
+    "min": 3.2,
     "image_file": "assets/qissati/lina_sheet.jpg",
     "pos": "center 20%",
     "nocap": true,
@@ -152,8 +152,8 @@
     ]
    },
    {
-    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
-    "min": 4.5,
+    "say": "Son prénom, son livre : écrivez LIVRE.",
+    "min": 3.2,
     "image_file": "assets/qissati/lina_sheet.jpg",
     "pos": "center 20%",
     "nocap": true,
@@ -210,8 +210,8 @@
     ]
    },
    {
-    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
-    "min": 4.5,
+    "say": "Son prénom, son livre : écrivez LIVRE.",
+    "min": 3.2,
     "image_file": "assets/qissati/lina_sheet.jpg",
     "pos": "center 20%",
     "nocap": true,
@@ -263,8 +263,8 @@
     "min": 3.0
    },
    {
-    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
-    "min": 4.5,
+    "say": "Son prénom, son livre : écrivez LIVRE.",
+    "min": 3.2,
     "image_file": "assets/qissati/lina_sheet.jpg",
     "pos": "center 20%",
     "nocap": true,
@@ -316,8 +316,8 @@
     "min": 3.0
    },
    {
-    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
-    "min": 4.5,
+    "say": "Son prénom, son livre : écrivez LIVRE.",
+    "min": 3.2,
     "image_file": "assets/qissati/lina_sheet.jpg",
     "pos": "center 20%",
     "nocap": true,
@@ -344,7 +344,7 @@
    {
     "kind": "hook",
     "say": "Ce soir : moins d'écran, plus d'histoires.",
-    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar cuddling on a sofa with her mother reading a picture book together, warm living room",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar reading an illustrated picture book on her bed, amazed, warm lamp light",
     "lines": [
      {
       "t": "Ce soir&nbsp;: moins d'écran,<br><em>plus d'histoires</em>",
@@ -374,8 +374,8 @@
     ]
    },
    {
-    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
-    "min": 4.5,
+    "say": "Son prénom, son livre : écrivez LIVRE.",
+    "min": 3.2,
     "image_file": "assets/qissati/lina_sheet.jpg",
     "pos": "center 20%",
     "nocap": true,
