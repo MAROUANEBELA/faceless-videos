@@ -1,0 +1,398 @@
+[
+ {
+  "id": "q015-repond-francais",
+  "caption": "Il comprend l'arabe… mais il répond en français ? 😅\n\nUne histoire où IL est le héros, en arabe et en français : c'est souvent ce qui débloque tout 💛\n\n99 DH · 19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfant #apprendrelarabe #parentsmaroc #قصص_اطفال #Maroc #diaspora",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Il comprend l'arabe, mais il répond en français ?",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar cuddling on a sofa with her mother reading a picture book together, warm living room",
+    "lines": [
+     {
+      "t": "Il comprend l'arabe…<br><em>mais répond en français&nbsp;?</em>",
+      "size": 80
+     }
+    ],
+    "top": 170,
+    "min": 2.6
+   },
+   {
+    "say": "La solution : une histoire où c'est lui le héros, en arabe et en français.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar in bed at night holding an open picture book, amazed smile, warm lamp",
+    "top": 200,
+    "lines": [
+     {
+      "t": "هو البطل ديال القصة",
+      "ar": true,
+      "size": 92,
+      "col": "bl"
+     },
+     {
+      "t": "Une histoire où il est le héros, en arabe et en français",
+      "size": 58,
+      "col": "soft",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
+    "min": 4.5,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q016-prenom-couverture",
+  "caption": "Et si SON prénom était sur la couverture ? 📖✨\n\nUn livre illustré, en arabe + français, où votre enfant est le héros.\nSans photo, on choisit juste son apparence.\n\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfant #apprendrelarabe #parentsmaroc #قصص_اطفال #Maroc #diaspora",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Et si son prénom était sur la couverture ?",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar opening a picture book with a big happy smile, sitting on a cushion",
+    "lines": [
+     {
+      "t": "Et si <em>son prénom</em><br>était sur la couverture&nbsp;?",
+      "size": 80
+     }
+    ],
+    "top": 170,
+    "min": 2.6
+   },
+   {
+    "say": "Son prénom, sur chaque page. Un mot arabe, à chaque page.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar proudly showing a sheet of paper she just wrote on, colorful pencils on a desk",
+    "top": 200,
+    "lines": [
+     {
+      "t": "اسمه فكل صفحة",
+      "ar": true,
+      "size": 92,
+      "col": "bl"
+     },
+     {
+      "t": "Son prénom sur chaque page + un mot arabe",
+      "size": 58,
+      "col": "soft",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
+    "min": 4.5,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q017-jedda-comprend",
+  "caption": "Jedda raconte en arabe… et il ne comprend pas ? 💔\n\nOn a créé des histoires bilingues, avec votre enfant en héros, pour qu'il comprenne ses grands-parents 💛\n\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfant #apprendrelarabe #parentsmaroc #قصص_اطفال #Maroc #diaspora",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Jedda raconte en arabe, et il ne comprend pas ?",
+    "image_prompt": "a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba smiling tenderly at a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar at sunset on a Moroccan rooftop",
+    "lines": [
+     {
+      "t": "Jedda raconte en arabe…<br><em>il ne comprend pas&nbsp;?</em>",
+      "size": 80
+     }
+    ],
+    "top": 170,
+    "min": 2.6
+   },
+   {
+    "say": "Avec une histoire où il est le héros, il apprend les mots de Jedda.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba, both smiling, warm light",
+    "top": 200,
+    "lines": [
+     {
+      "t": "باش يفهم جدّتو",
+      "ar": true,
+      "size": 92,
+      "col": "bl"
+     },
+     {
+      "t": "Il apprend les mots de sa grand-mère",
+      "size": 58,
+      "col": "soft",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
+    "min": 4.5,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q018-cadeau-vie",
+  "caption": "Le cadeau qu'il gardera toute sa vie 🎁\n\nUn livre où il est le héros, avec son prénom, en arabe + français. Parfait pour un anniversaire ou les vacances d'hiver.\n\nPrêt en 48 h · 99 DH / 19 €\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfant #apprendrelarabe #parentsmaroc #قصص_اطفال #Maroc #diaspora",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Le cadeau qu'il gardera toute sa vie.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar holding a small wrapped gift with big surprised eyes, riad courtyard with zellige",
+    "lines": [
+     {
+      "t": "Le cadeau qu'il gardera<br><em>toute sa vie</em> 🎁",
+      "size": 80
+     }
+    ],
+    "top": 170,
+    "min": 2.6
+   },
+   {
+    "say": "Un livre où il est le héros, avec son prénom.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar in bed at night holding an open picture book, amazed smile, warm lamp",
+    "top": 200,
+    "lines": [
+     {
+      "t": "هدية فيها سميتو",
+      "ar": true,
+      "size": 92,
+      "col": "bl"
+     },
+     {
+      "t": "Un livre où il est le héros, avec son prénom",
+      "size": 58,
+      "col": "soft",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
+    "min": 4.5,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q019-lune-court",
+  "caption": "« Lune » en arabe en 3 secondes 🌙\nقَمَر = qamar\n\nCe soir, montrez-lui la lune et dites « qamar » ✨\n\nVotre enfant en héros d'un livre arabe + français ? Écrivez LIVRE 📩\n\n#livrepersonnalise #enfant #apprendrelarabe #parentsmaroc #قصص_اطفال #Maroc #diaspora",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Dites « lune » en arabe, en trois secondes.",
+    "image_prompt": "a full moon above Moroccan rooftops at night, a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar pointing at it",
+    "lines": [
+     {
+      "t": "« Lune » en arabe,<br><em>en 3 secondes</em> 🌙",
+      "size": 80
+     }
+    ],
+    "top": 170,
+    "min": 2.6
+   },
+   {
+    "say": "قَمَر",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "image_prompt": "a full moon above Moroccan rooftops at night, a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar pointing at it, close-up",
+    "word": {
+     "ar": "قَمَر",
+     "fr": "qamar · la lune",
+     "at": 0.2,
+     "dur": 1.0
+    },
+    "min": 3.0
+   },
+   {
+    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
+    "min": 4.5,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q020-chat-court",
+  "caption": "« Chat » en arabe en 3 secondes 🐱\nقِطَّة = qitta\n\nVotre enfant en héros d'un livre arabe + français ? Écrivez LIVRE 📩\n\n#livrepersonnalise #enfant #apprendrelarabe #parentsmaroc #قصص_اطفال #Maroc #diaspora",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Dites « chat » en arabe, en trois secondes.",
+    "image_prompt": "a fluffy orange kitten sitting on a Moroccan zellige floor, a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar petting it gently",
+    "lines": [
+     {
+      "t": "« Chat » en arabe,<br><em>en 3 secondes</em> 🐱",
+      "size": 80
+     }
+    ],
+    "top": 170,
+    "min": 2.6
+   },
+   {
+    "say": "قِطَّة",
+    "voice": "ar-MA-MounaNeural",
+    "rtl": true,
+    "nocap": true,
+    "image_prompt": "a fluffy orange kitten sitting on a Moroccan zellige floor, a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar petting it gently, close-up",
+    "word": {
+     "ar": "قِطَّة",
+     "fr": "qitta · le chat",
+     "at": 0.2,
+     "dur": 1.0
+    },
+    "min": 3.0
+   },
+   {
+    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
+    "min": 4.5,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q021-moins-ecran",
+  "caption": "Moins d'écran ce soir, plus d'histoires 📖🌙\n\n10 minutes de lecture, en arabe et en français, avec votre enfant en héros. C'est ça qu'il retiendra.\n\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfant #apprendrelarabe #parentsmaroc #قصص_اطفال #Maroc #diaspora",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Ce soir : moins d'écran, plus d'histoires.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar cuddling on a sofa with her mother reading a picture book together, warm living room",
+    "lines": [
+     {
+      "t": "Ce soir&nbsp;: moins d'écran,<br><em>plus d'histoires</em>",
+      "size": 80
+     }
+    ],
+    "top": 170,
+    "min": 2.6
+   },
+   {
+    "say": "Dix minutes, une histoire où il est le héros. C'est ça qu'il retiendra.",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar in bed at night holding an open picture book, amazed smile, warm lamp",
+    "top": 200,
+    "lines": [
+     {
+      "t": "عشر دقايق ديال القراية",
+      "ar": true,
+      "size": 92,
+      "col": "bl"
+     },
+     {
+      "t": "10 minutes, une histoire où il est le héros",
+      "size": 58,
+      "col": "soft",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "Son prénom, son livre. Arabe et français, prêt en 48 heures. Écrivez LIVRE en message.",
+    "min": 4.5,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "main": "99 DH",
+     "sub": "19 € à l'étranger",
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج"
+    }
+   }
+  ]
+ }
+]
