@@ -140,7 +140,7 @@
   ]
  },
  {
-  "id": "b02-ypp-2027-v2",
+  "id": "b02-ypp-2027-v3",
   "lang": "en",
   "voice": "en-US-AndrewNeural",
   "rate": "+8%",
@@ -150,7 +150,6 @@
    {
     "kind": "hook",
     "say": "Want ad money from YouTube? Here are the real requirements.",
-    "image_query": "content creator filming",
     "lines": [
      {
       "t": "Ad money",
@@ -572,7 +571,7 @@
   ]
  },
  {
-  "id": "b05-creator-programs-v2",
+  "id": "b05-creator-programs-v3",
   "lang": "en",
   "voice": "en-US-AndrewNeural",
   "rate": "+8%",
@@ -582,7 +581,6 @@
    {
     "kind": "hook",
     "say": "Brands will pay you to post. But the fine print can cost you.",
-    "image_query": "smartphone social media",
     "lines": [
      {
       "t": "Paid to post?",
