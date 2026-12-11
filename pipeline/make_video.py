@@ -18,12 +18,13 @@ def build(video):
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
     scenes, words, audio, t = [], [], [], 0.0
     says = [s.get("say", "") for s in video["scenes"]]
-    gem = gemini_voiceover(says, work) if all(says) else None
+    en = video.get("lang") == "en"
+    gem = gemini_voiceover(says, work) if (all(says) and not en) else None
     for i, s in enumerate(video["scenes"]):
         if gem:
             mp3, vdur, w = gem[i]
         else:
-            mp3, vdur, w = tts(s["say"], str(work / f"v{i}.mp3")) if s.get("say") else (None, 0, [])
+            mp3, vdur, w = tts(s["say"], str(work / f"v{i}.mp3"), video.get("voice"), video.get("rate", "+20%")) if s.get("say") else (None, 0, [])
         dur = max(s.get("min", 1.8), vdur + 0.35)
         img = get_image(s, str(work / f"img{i}.jpg"))
         scenes.append({**{k: v for k, v in s.items() if k not in ("say", "image_query", "image_prompt")},
@@ -33,7 +34,7 @@ def build(video):
         if mp3: audio.append((mp3, t + 0.1))
         t += dur
     data = {"scenes": scenes, "words": words, "dur": round(t, 3)}
-    html = (ROOT / "pipeline/template.html").read_text().replace("<script>", "<script>window.DATA=" + json.dumps(data, ensure_ascii=False) + ";", 1)
+    html = (ROOT / ("pipeline/template_en.html" if en else "pipeline/template.html")).read_text().replace("<script>", "<script>window.DATA=" + json.dumps(data, ensure_ascii=False) + ";", 1)
     # page lives in build/<id>/ so ../assets must point to repo assets
     (work / "page.html").write_text(html.replace("../assets/", (ROOT / "assets").as_uri() + "/"))
     # frames -> one file per scene

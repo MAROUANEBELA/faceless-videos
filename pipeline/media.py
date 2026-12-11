@@ -84,14 +84,14 @@ def get_image(scene, out):
     return None
 
 
-def tts(text, out_mp3):
+def tts(text, out_mp3, voice=None, rate="+20%"):
     """Edge TTS (free). Returns (path, duration_s, words[(start,end,word)]) or (None, est, words_even)."""
     words = []
     try:
         import edge_tts
 
         async def go():
-            c = edge_tts.Communicate(text, VOICE, rate="+20%", boundary="WordBoundary")
+            c = edge_tts.Communicate(text, voice or VOICE, rate=rate, boundary="WordBoundary")
             with open(out_mp3, "wb") as f:
                 async for ch in c.stream():
                     if ch["type"] == "audio":

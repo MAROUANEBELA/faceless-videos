@@ -1,0 +1,725 @@
+[
+ {
+  "id": "b01-shorts-pay",
+  "lang": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "title": "What 1,000,000 Shorts views really pays",
+  "caption": "What does 1,000,000 YouTube Shorts views actually pay? About $70-$200 at the median, based on one study.\n\nSources: AIR Media-Tech study of 274 channels (median Shorts RPM about $0.07-$0.20 per 1,000 views; US audiences about $0.33). Estimates, not guarantees.\nNarration is an AI voice. Facts and script by Briefwolf.\n#youtubeshorts #creatoreconomy #youtubemonetization #shorts",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "A million YouTube Shorts views. How much does that actually pay?",
+    "image_query": "smartphone vertical video",
+    "lines": [
+     {
+      "t": "1,000,000",
+      "size": 150,
+      "shake": 18
+     },
+     {
+      "t": "views.",
+      "size": 120,
+      "at": 0.5
+     },
+     {
+      "t": "Pay?",
+      "size": 210,
+      "col": "red",
+      "at": 1.4,
+      "shake": 30
+     }
+    ]
+   },
+   {
+    "say": "One study of 274 channels found median Shorts revenue between 7 and 20 cents per thousand views.",
+    "lines": [
+     {
+      "t": "Median pay",
+      "size": 110,
+      "col": "muted"
+     },
+     {
+      "t": "$0.07–0.20",
+      "size": 150,
+      "col": "lime",
+      "at": 0.5
+     },
+     {
+      "t": "per 1,000 views",
+      "size": 90,
+      "at": 1.1
+     }
+    ],
+    "foot": "Source: AIR Media-Tech, 274 channels"
+   },
+   {
+    "say": "Do the math. A million views is roughly 70 to 200 dollars.",
+    "lines": [
+     {
+      "t": "1M views",
+      "size": 150
+     },
+     {
+      "t": "≈ $70–$200",
+      "size": 140,
+      "col": "lime",
+      "at": 0.6
+     }
+    ],
+    "foot": "Estimate from the range above"
+   },
+   {
+    "say": "U.S. viewers pay more, about 33 cents per thousand. Still only around 330 dollars per million.",
+    "lines": [
+     {
+      "t": "US viewers",
+      "size": 130
+     },
+     {
+      "t": "≈ $330",
+      "size": 190,
+      "col": "lime",
+      "at": 0.5
+     },
+     {
+      "t": "per 1M views",
+      "size": 90,
+      "col": "muted",
+      "at": 1.1
+     }
+    ],
+    "foot": "Source: AIR Media-Tech"
+   },
+   {
+    "say": "So Shorts alone rarely pay the bills. Think of them as the front door, not the whole house.",
+    "image_query": "laptop analytics chart",
+    "lines": [
+     {
+      "t": "Shorts =",
+      "size": 130
+     },
+     {
+      "t": "the front door",
+      "size": 120,
+      "col": "lime",
+      "at": 0.7
+     },
+     {
+      "t": "not the house",
+      "size": 110,
+      "at": 1.5
+     }
+    ]
+   },
+   {
+    "say": "Follow Briefwolf for sourced creator economy facts.",
+    "min": 3.0,
+    "nocap": true,
+    "top": 560,
+    "lines": [
+     {
+      "t": "Follow",
+      "size": 130
+     },
+     {
+      "t": "Briefwolf",
+      "size": 190,
+      "hl": "Briefwolf",
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "Sourced creator facts",
+      "size": 80,
+      "col": "lime",
+      "at": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b02-ypp-2027",
+  "lang": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "title": "YouTube monetization requirements (and what changes in 2027)",
+  "caption": "What do you need to earn ad revenue on YouTube? 1,000 subscribers plus 4,000 public long-form watch hours OR 10M Shorts views in 90 days. Reports say the bar rises in 2027.\n\nSources: YouTube Help (Partner Program eligibility); Digital Trends, Aug 11 2026 (reported higher thresholds starting next year; exact date and countries not stated). Always check YouTube Help for your country.\nNarration is an AI voice.\n#youtubepartnerprogram #youtubemonetization #creatoreconomy #shorts",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Want ad money from YouTube? Here are the real requirements.",
+    "image_query": "content creator filming",
+    "lines": [
+     {
+      "t": "Ad money",
+      "size": 160,
+      "shake": 18
+     },
+     {
+      "t": "from YouTube?",
+      "size": 120,
+      "at": 0.5
+     },
+     {
+      "t": "The real rules",
+      "size": 110,
+      "col": "red",
+      "at": 1.5,
+      "shake": 24
+     }
+    ]
+   },
+   {
+    "say": "Route one: 1,000 subscribers and 4,000 public watch hours in the last 12 months.",
+    "lines": [
+     {
+      "t": "1,000 subs",
+      "size": 140
+     },
+     {
+      "t": "4,000 hours",
+      "size": 140,
+      "col": "lime",
+      "at": 0.6
+     },
+     {
+      "t": "last 12 months",
+      "size": 90,
+      "col": "muted",
+      "at": 1.3
+     }
+    ],
+    "foot": "Source: YouTube Help"
+   },
+   {
+    "say": "Route two: 1,000 subscribers and 10 million Shorts views in 90 days.",
+    "lines": [
+     {
+      "t": "10M Shorts views",
+      "size": 110
+     },
+     {
+      "t": "in 90 days",
+      "size": 130,
+      "col": "lime",
+      "at": 0.6
+     },
+     {
+      "t": "+ 1,000 subs",
+      "size": 100,
+      "at": 1.3
+     }
+    ],
+    "foot": "Source: YouTube Help"
+   },
+   {
+    "say": "Watch hours earned in the Shorts feed don't count toward the 4,000.",
+    "lines": [
+     {
+      "t": "Shorts hours",
+      "size": 130
+     },
+     {
+      "t": "don't count",
+      "size": 160,
+      "col": "red",
+      "at": 0.6,
+      "shake": 20
+     }
+    ],
+    "foot": "Source: YouTube Help"
+   },
+   {
+    "say": "And Digital Trends reported in August that both bars are set to double starting in 2027.",
+    "lines": [
+     {
+      "t": "2027",
+      "size": 230,
+      "col": "red",
+      "shake": 22
+     },
+     {
+      "t": "8,000 hours",
+      "size": 120,
+      "col": "lime",
+      "at": 0.8
+     },
+     {
+      "t": "or 20M Shorts views",
+      "size": 80,
+      "at": 1.4
+     }
+    ],
+    "foot": "Source: Digital Trends, Aug 2026"
+   },
+   {
+    "say": "Follow Briefwolf. And always check YouTube Help before you plan around a number.",
+    "min": 3.0,
+    "nocap": true,
+    "top": 560,
+    "lines": [
+     {
+      "t": "Follow",
+      "size": 130
+     },
+     {
+      "t": "Briefwolf",
+      "size": 190,
+      "hl": "Briefwolf",
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "Sourced creator facts",
+      "size": 80,
+      "col": "lime",
+      "at": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b03-shorts-links",
+  "lang": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "title": "Links in Shorts: what actually works",
+  "caption": "Links in Shorts descriptions and comments aren't clickable. What works instead: the Related video link, your channel profile links, and YouTube Shopping affiliate links for eligible creators.\n\nSource: YouTube Help (Shorts links). Check which options your channel is eligible for.\nNarration is an AI voice.\n#youtubeshorts #affiliatemarketing #creatoreconomy #shorts",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "You put a link in your Shorts description? Nobody can click it.",
+    "image_query": "person using smartphone",
+    "lines": [
+     {
+      "t": "Link in your",
+      "size": 120,
+      "shake": 16
+     },
+     {
+      "t": "Short?",
+      "size": 200,
+      "at": 0.5
+     },
+     {
+      "t": "Not clickable",
+      "size": 110,
+      "col": "red",
+      "at": 1.4,
+      "shake": 26
+     }
+    ]
+   },
+   {
+    "say": "Links in Shorts descriptions and comments are not clickable for viewers.",
+    "lines": [
+     {
+      "t": "Description",
+      "size": 130
+     },
+     {
+      "t": "Comments",
+      "size": 130,
+      "at": 0.5
+     },
+     {
+      "t": "No clicks",
+      "size": 170,
+      "col": "red",
+      "at": 1.2,
+      "shake": 20
+     }
+    ],
+    "foot": "Source: YouTube Help"
+   },
+   {
+    "say": "What works: the related video link, which sends viewers to one of your long videos.",
+    "lines": [
+     {
+      "t": "Related video",
+      "size": 110
+     },
+     {
+      "t": "→ long video",
+      "size": 130,
+      "col": "lime",
+      "at": 0.7
+     }
+    ],
+    "foot": "Source: YouTube Help"
+   },
+   {
+    "say": "In a long video description, your links are clickable.",
+    "lines": [
+     {
+      "t": "Long video",
+      "size": 130
+     },
+     {
+      "t": "links work",
+      "size": 150,
+      "col": "lime",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "say": "Creators who qualify can also tag products with YouTube Shopping affiliate links.",
+    "lines": [
+     {
+      "t": "YouTube Shopping",
+      "size": 100
+     },
+     {
+      "t": "affiliate links",
+      "size": 120,
+      "col": "lime",
+      "at": 0.6
+     }
+    ],
+    "foot": "If your channel is eligible"
+   },
+   {
+    "say": "So the funnel is: Short, then long video, then link.",
+    "lines": [
+     {
+      "t": "Short",
+      "size": 140
+     },
+     {
+      "t": "then long video",
+      "size": 110,
+      "at": 0.7
+     },
+     {
+      "t": "then link",
+      "size": 140,
+      "col": "lime",
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "say": "Follow Briefwolf for sourced creator economy facts.",
+    "min": 3.0,
+    "nocap": true,
+    "top": 560,
+    "lines": [
+     {
+      "t": "Follow",
+      "size": 130
+     },
+     {
+      "t": "Briefwolf",
+      "size": 190,
+      "hl": "Briefwolf",
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "Sourced creator facts",
+      "size": 80,
+      "col": "lime",
+      "at": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b04-ai-slop-policy",
+  "lang": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "title": "What YouTube's inauthentic content rule demonetizes",
+  "caption": "Is AI content banned on YouTube? Not exactly. Mass-produced, repetitive, templated videos are the target; original commentary and insight is what keeps a channel monetizable.\n\nSources: Tubefilter (Jul 13 2026) on YouTube's clarification; vidIQ guide on reused/inauthentic content. Not legal or policy advice; read YouTube's current policy.\nNarration is an AI voice.\n#youtubepolicy #aicontent #youtubemonetization #shorts",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Is AI content banned on YouTube? Not exactly. Here's what gets demonetized.",
+    "image_query": "laptop keyboard dark",
+    "lines": [
+     {
+      "t": "AI videos",
+      "size": 160,
+      "shake": 16
+     },
+     {
+      "t": "banned?",
+      "size": 150,
+      "at": 0.5
+     },
+     {
+      "t": "Not exactly.",
+      "size": 120,
+      "col": "red",
+      "at": 1.4,
+      "shake": 22
+     }
+    ]
+   },
+   {
+    "say": "YouTube's inauthentic content policy targets mass-produced, repetitive videos.",
+    "lines": [
+     {
+      "t": "Mass-produced",
+      "size": 100
+     },
+     {
+      "t": "repetitive",
+      "size": 130,
+      "col": "red",
+      "at": 0.6
+     },
+     {
+      "t": "= no ad money",
+      "size": 100,
+      "at": 1.3
+     }
+    ],
+    "foot": "Sources: Tubefilter, vidIQ"
+   },
+   {
+    "say": "Think templated slideshows, or an AI voice over stock footage with nothing original added.",
+    "lines": [
+     {
+      "t": "Template",
+      "size": 120
+     },
+     {
+      "t": "+ stock footage",
+      "size": 100,
+      "at": 0.5
+     },
+     {
+      "t": "+ AI voice",
+      "size": 100,
+      "at": 1.0
+     },
+     {
+      "t": "= risky",
+      "size": 170,
+      "col": "red",
+      "at": 1.6,
+      "shake": 18
+     }
+    ]
+   },
+   {
+    "say": "AI personas posing as health, finance or legal experts are another red flag.",
+    "lines": [
+     {
+      "t": "Fake AI experts",
+      "size": 110
+     },
+     {
+      "t": "health · finance · legal",
+      "size": 70,
+      "col": "muted",
+      "at": 0.7
+     }
+    ],
+    "foot": "Sources: Tubefilter, vidIQ"
+   },
+   {
+    "say": "What helps: your own commentary, your own insight, a real point of view.",
+    "lines": [
+     {
+      "t": "Add your own",
+      "size": 110
+     },
+     {
+      "t": "commentary",
+      "size": 150,
+      "col": "lime",
+      "at": 0.6
+     },
+     {
+      "t": "and insight",
+      "size": 110,
+      "at": 1.3
+     }
+    ]
+   },
+   {
+    "say": "Follow Briefwolf. This video uses an AI voice, and says so.",
+    "min": 3.0,
+    "nocap": true,
+    "top": 560,
+    "lines": [
+     {
+      "t": "Follow",
+      "size": 130
+     },
+     {
+      "t": "Briefwolf",
+      "size": 190,
+      "hl": "Briefwolf",
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "Sourced creator facts",
+      "size": 80,
+      "col": "lime",
+      "at": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b05-creator-programs",
+  "lang": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "title": "How creator reward programs work (Picsart Earn example)",
+  "caption": "Brands pay creators to post, but the fine print matters. Using Picsart Earn as an example: pay is per campaign, no follower minimum, account at least 30 days old, content stays live 30+ days, disclose the partnership, and buying views gets you removed.\n\nSource: Picsart Earn terms page. Not affiliated with or sponsored by Picsart. Rules can change; read the current terms.\nNarration is an AI voice.\n#creatoreconomy #picsart #creatorprograms #shorts",
+  "scenes": [
+   {
+    "kind": "hook",
+    "say": "Brands will pay you to post. But the fine print can cost you.",
+    "image_query": "smartphone social media",
+    "lines": [
+     {
+      "t": "Paid to post?",
+      "size": 130,
+      "shake": 16
+     },
+     {
+      "t": "Read the",
+      "size": 110,
+      "at": 0.6
+     },
+     {
+      "t": "fine print.",
+      "size": 170,
+      "col": "red",
+      "at": 1.2,
+      "shake": 22
+     }
+    ]
+   },
+   {
+    "say": "Take Picsart Earn. Pay depends on each campaign: views, engagement or a fixed fee.",
+    "lines": [
+     {
+      "t": "Pay depends",
+      "size": 110
+     },
+     {
+      "t": "on the campaign",
+      "size": 110,
+      "col": "lime",
+      "at": 0.6
+     }
+    ],
+    "foot": "Source: Picsart Earn terms"
+   },
+   {
+    "say": "No follower minimum, but your connected account must be at least 30 days old.",
+    "lines": [
+     {
+      "t": "No minimum",
+      "size": 130
+     },
+     {
+      "t": "followers",
+      "size": 130,
+      "at": 0.5
+     },
+     {
+      "t": "30+ day account",
+      "size": 100,
+      "col": "lime",
+      "at": 1.2
+     }
+    ],
+    "foot": "Source: Picsart Earn terms"
+   },
+   {
+    "say": "Posts must be original, and stay live for at least 30 days after approval.",
+    "lines": [
+     {
+      "t": "Stay live",
+      "size": 130
+     },
+     {
+      "t": "30+ days",
+      "size": 170,
+      "col": "lime",
+      "at": 0.6
+     }
+    ],
+    "foot": "Source: Picsart Earn terms"
+   },
+   {
+    "say": "You must disclose the partnership within the first 30 seconds of the video.",
+    "lines": [
+     {
+      "t": "Disclose it",
+      "size": 130
+     },
+     {
+      "t": "first 30 seconds",
+      "size": 100,
+      "col": "lime",
+      "at": 0.6
+     }
+    ],
+    "foot": "Source: Picsart Earn terms"
+   },
+   {
+    "say": "Buy views or use bots, and you can be removed, lose your balance, and be charged back.",
+    "lines": [
+     {
+      "t": "Buy views?",
+      "size": 150,
+      "shake": 18
+     },
+     {
+      "t": "Removed.",
+      "size": 170,
+      "col": "red",
+      "at": 0.8,
+      "shake": 24
+     },
+     {
+      "t": "Balance lost.",
+      "size": 110,
+      "at": 1.6
+     }
+    ],
+    "foot": "Source: Picsart Earn terms"
+   },
+   {
+    "say": "Follow Briefwolf. Not affiliated with Picsart.",
+    "min": 3.0,
+    "nocap": true,
+    "top": 560,
+    "lines": [
+     {
+      "t": "Follow",
+      "size": 130
+     },
+     {
+      "t": "Briefwolf",
+      "size": 190,
+      "hl": "Briefwolf",
+      "from": 2,
+      "at": 0.3
+     },
+     {
+      "t": "Sourced creator facts",
+      "size": 80,
+      "col": "lime",
+      "at": 1.0
+     }
+    ]
+   }
+  ]
+ }
+]
