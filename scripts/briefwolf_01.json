@@ -1,6 +1,6 @@
 [
  {
-  "id": "b01-shorts-pay",
+  "id": "b01-shorts-pay-v2",
   "lang": "en",
   "voice": "en-US-AndrewNeural",
   "rate": "+8%",
@@ -140,7 +140,7 @@
   ]
  },
  {
-  "id": "b02-ypp-2027",
+  "id": "b02-ypp-2027-v2",
   "lang": "en",
   "voice": "en-US-AndrewNeural",
   "rate": "+8%",
@@ -282,7 +282,7 @@
   ]
  },
  {
-  "id": "b03-shorts-links",
+  "id": "b03-shorts-links-v2",
   "lang": "en",
   "voice": "en-US-AndrewNeural",
   "rate": "+8%",
@@ -430,7 +430,7 @@
   ]
  },
  {
-  "id": "b04-ai-slop-policy",
+  "id": "b04-ai-slop-policy-v2",
   "lang": "en",
   "voice": "en-US-AndrewNeural",
   "rate": "+8%",
@@ -572,7 +572,7 @@
   ]
  },
  {
-  "id": "b05-creator-programs",
+  "id": "b05-creator-programs-v2",
   "lang": "en",
   "voice": "en-US-AndrewNeural",
   "rate": "+8%",
