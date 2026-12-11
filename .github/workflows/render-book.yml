@@ -1,0 +1,59 @@
+name: Render Qissati books
+on:
+  push:
+    paths: ["qissati/books/**.json", "pipeline/make_book.py"]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-render every book"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: { group: qissati-book, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install tools
+        run: |
+          pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Get cached images
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p img_cache
+          gh release download qissati-img -D img_cache -p "*.jpg" 2>/dev/null || true
+      - name: Get already-rendered books
+        if: ${{ !inputs.force }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p out_books
+          gh release download qissati-books -D out_books -p "*.pdf" 2>/dev/null || true
+      - name: Render
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          OUT_DIR: out_books
+          IMG_CACHE: img_cache
+          FORCE: ${{ inputs.force && '1' || '' }}
+          FLUX_STYLE: ", soft watercolor children's book illustration, warm palette, gentle light, cosy, whole faces clearly visible and not cropped, characters in the middle of the frame, no text, no letters, no words, square composition, high detail"
+        run: python pipeline/make_book.py
+      - name: Publish books
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view qissati-books >/dev/null 2>&1 || gh release create qissati-books --title "Qissati books" --notes "Personalised PDF books"
+          shopt -s nullglob; f=(out_books/*.pdf out_books/*-preview.jpg); [ ${#f[@]} -eq 0 ] && exit 0; gh release upload qissati-books "${f[@]}" --clobber
+      - name: Save new images to the cache
+        if: ${{ always() }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          have=$(gh release view qissati-img --json assets -q '.assets[].name')
+          shopt -s nullglob; new=()
+          for f in img_cache/*.jpg; do grep -qx "$(basename "$f")" <<< "$have" || new+=("$f"); done
+          [ ${#new[@]} -eq 0 ] && exit 0
+          gh release upload qissati-img "${new[@]}"

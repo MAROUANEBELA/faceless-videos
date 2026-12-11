@@ -1,0 +1,67 @@
+{
+ "id": "b001-lina-courage",
+ "child": "Lina",
+ "child_ar": "لِينَا",
+ "lang": "fr",
+ "title_ar": "لِينَا وَالبَحْرُ الكَبِير",
+ "title": "Lina et la grande mer",
+ "cover_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar standing proudly on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance, smiling, holding a small red bucket, full body",
+ "pages": [
+  {
+   "ar": "تُحِبُّ لِينَا البَحْرَ، لَكِنَّهَا تَخَافُ مِنَ الأَمْوَاجِ.",
+   "txt": "Lina aime la mer… mais elle a peur des vagues.",
+   "word_ar": "بَحْر",
+   "word": "bahr · la mer",
+   "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar sitting on the sand looking a bit worried at the waves on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance"
+  },
+  {
+   "ar": "مَدَّتِ الجَدَّةُ يَدَهَا وَقَالَتْ: «تَعَالَيْ، نَذْهَبُ مَعًا.»",
+   "txt": "Jedda lui tend la main : « Viens, on y va ensemble. »",
+   "word_ar": "يَد",
+   "word": "yad · la main",
+   "image_prompt": "a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba kindly holding out her hand to a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance, both smiling"
+  },
+  {
+   "ar": "تَنَفَّسَتْ لِينَا بِعُمْقٍ: وَاحِد، اِثْنَان، ثَلَاثَة!",
+   "txt": "Lina respire fort : un, deux, trois !",
+   "word_ar": "ثَلَاثَة",
+   "word": "thalatha · trois",
+   "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar taking a deep breath with eyes closed and a brave face, holding hands with a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance"
+  },
+  {
+   "ar": "لَمَسَتْ مَوْجَةٌ صَغِيرَةٌ قَدَمَيْهَا، فَضَحِكَتْ لِينَا!",
+   "txt": "Une petite vague chatouille ses pieds… et Lina rit !",
+   "word_ar": "مَوْجَة",
+   "word": "mawja · la vague",
+   "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar laughing as a tiny wave touches her feet at the edge of the water on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance"
+  },
+  {
+   "ar": "تَقَدَّمَتْ خُطْوَةً، ثُمَّ خُطْوَةً أُخْرَى.",
+   "txt": "Elle avance d'un pas, puis d'un autre.",
+   "word_ar": "خُطْوَة",
+   "word": "khutwa · un pas",
+   "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar walking happily into shallow water up to her ankles, a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba watching proudly from the shore on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance"
+  },
+  {
+   "ar": "عَلَى الرَّمْلِ، وَلَدٌ صَغِيرٌ يَبْكِي. هُوَ أَيْضًا خَائِفٌ.",
+   "txt": "Sur le sable, un petit garçon pleure : lui aussi a peur.",
+   "word_ar": "رَمْل",
+   "word": "raml · le sable",
+   "image_prompt": "a small Moroccan boy with short black hair and a blue t-shirt sitting on the sand looking sad and scared of the sea, a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar looking at him with kindness on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance"
+  },
+  {
+   "ar": "مَدَّتْ لِينَا يَدَهَا: «تَعَالَ، نَذْهَبُ مَعًا.»",
+   "txt": "Lina lui tend la main : « Viens, on y va ensemble. »",
+   "word_ar": "مَعًا",
+   "word": "ma'an · ensemble",
+   "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar holding hands with a small Moroccan boy with short black hair and a blue t-shirt, both walking towards the gentle waves and smiling on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance"
+  },
+  {
+   "ar": "الشَّجَاعَةُ أَنْ نَخَافَ… وَنَتَقَدَّمَ رَغْمَ ذَلِكَ.",
+   "txt": "Le courage, c'est avoir peur… et avancer quand même.",
+   "word_ar": "شَجَاعَة",
+   "word": "shaja'a · le courage",
+   "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar, a small Moroccan boy with short black hair and a blue t-shirt and a kind Moroccan grandmother with round glasses, red headscarf and teal djellaba laughing together, splashing in the shallow water at sunset on a sunny sandy beach in Asilah, Morocco, gentle blue sea, white houses in the distance"
+  }
+ ]
+}
