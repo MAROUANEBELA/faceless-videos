@@ -1,0 +1,22 @@
+{
+  "niches": {
+    "history_myths": ["history myths debunked", "historical myths vs evidence", "what really happened ancient history", "common history misconceptions", "history lies we were taught", "the truth about famous historical event"],
+    "science_myths": ["science myths debunked", "common science misconceptions explained", "physics myths vs evidence", "things you were taught wrong science", "popular science myth busted", "is it true science fact check"],
+    "ancient_mysteries": ["ancient mysteries explained", "unsolved historical mysteries", "lost civilizations what really happened", "ancient world mysteries evidence", "mysteries of ancient egypt explained", "what happened to ancient library or city"]
+  },
+  "topics": [
+    "did Nero really fiddle while Rome burned",
+    "did Marie Antoinette really say let them eat cake",
+    "were the pyramids built by slaves",
+    "were the dark ages really dark",
+    "did medieval people think the earth was flat",
+    "was Napoleon actually short",
+    "were Salem witches burned",
+    "did Caligula make his horse a consul",
+    "tutankhamun curse real",
+    "why did the Roman Empire really fall",
+    "did Vikings wear horned helmets",
+    "what happened to the lost colony of Roanoke",
+    "who destroyed the library of alexandria"
+  ]
+}
