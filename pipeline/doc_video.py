@@ -484,11 +484,11 @@ def make_thumb(asset, text, path, col):
     vg = np.linspace(0, 1, 1280); g = np.clip(1.0 - 0.55 * (np.abs(vg - 0.5) * 2) ** 2, 0.35, 1)[None, :, None]
     im = (im * g).astype(np.uint8)
     pil = Image.fromarray(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil)
-    f = font(F_MONT, 190, "Black")
+    f = font(F_MONT, 150, "Black")
     lines = text.upper().split("|")
-    y = 720 - len(lines) * 200 - 30
+    y = 30
     for l in lines:
-        d.text((60, y), l, font=f, fill=tuple(col), stroke_width=10, stroke_fill=(0, 0, 0)); y += 200
+        d.text((50, y), l, font=f, fill=tuple(col), stroke_width=9, stroke_fill=(0, 0, 0)); y += 165
     pil.save(path)
 
 
