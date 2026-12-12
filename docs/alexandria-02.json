@@ -1,0 +1,745 @@
+{
+ "id": "alexandria-02",
+ "active": true,
+ "render": false,
+ "title": "Who Really Destroyed the Library of Alexandria?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "-3%",
+ "captions": true,
+ "thumbs": [
+  {
+   "layout": "lineup",
+   "bg": 0,
+   "text": "Who did it?",
+   "faces": [
+    2,
+    38,
+    43
+   ]
+  },
+  {
+   "layout": "hero",
+   "bg": 0,
+   "face": 2,
+   "text": "WAS IT|CAESAR?"
+  }
+ ],
+ "description": "Who really destroyed the Library of Alexandria? Julius Caesar, Emperor Aurelian, Bishop Theophilus and Caliph Umar have all been blamed. Here is what the ancient sources and historians actually say, and why the most damaging blow may not have involved fire at all.",
+ "sources": [
+  "World History Encyclopedia, What happened to the Great Library at Alexandria? https://www.worldhistory.org/article/207/",
+  "National Geographic, Who burned the Library of Alexandria? https://www.nationalgeographic.com/history/article/who-burned-library-of-alexandria-egypt"
+ ],
+ "outro": {
+  "title": "Sources",
+  "lines": [
+   "World History Encyclopedia",
+   "What happened to the Great Library at Alexandria?",
+   "",
+   "National Geographic",
+   "Who burned the Library of Alexandria?",
+   "",
+   "Image credits in the description"
+  ]
+ },
+ "shots": [
+  {
+   "say": "The Library of Alexandria supposedly burned down in a single night. The problem? Historians can't agree on which night.",
+   "v": {
+    "src": "commons",
+    "q": "Library of Alexandria",
+    "pick": 2,
+    "id": "burn"
+   },
+   "alt": [
+    {
+     "src": "video",
+     "q": "fire flames dark",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Ancient Library of Alexandria Corven",
+      "pick": 0,
+      "tone": "sepia"
+     },
+     "at": 3.7
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "say": "Julius Caesar. A Roman emperor. A bishop. A caliph. Every one of them has been blamed.",
+   "v": {
+    "src": "commons",
+    "q": "Julius Caesar bust",
+    "pick": 4,
+    "id": "caesar"
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Aurelian bust",
+      "pick": 4,
+      "id": "aurelian"
+     },
+     "xf": 0.12
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Serapeum Alexandria",
+      "pick": 0,
+      "id": "serapeum"
+     },
+     "xf": 0.12
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Arabic manuscript",
+      "pick": 0,
+      "id": "manuscript"
+     },
+     "xf": 0.12
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "It's one of history's most famous losses of knowledge. If the popular story is wrong, we've been misunderstanding how knowledge really disappears.",
+   "v": {
+    "src": "commons",
+    "q": "Alexandria ruins",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "video",
+     "q": "ancient ruins fog",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "papyrus scroll",
+      "pick": 1
+     },
+     "at": 3.6
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "say": "We'll question every suspect. And the most damaging blow may not involve fire at all.",
+   "v": {
+    "src": "video",
+    "q": "desert dunes wind",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Alexandria Egypt desert ruins",
+     "pick": 0
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "Around three hundred B.C., Alexander the Great's empire split apart, and Egypt fell to one of his generals: Ptolemy. He wanted his new capital, Alexandria, to become the intellectual center of the Greek world.",
+   "v": {
+    "src": "commons",
+    "q": "Diadochi map",
+    "pick": 0
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Ptolemy I Soter",
+      "pick": 0
+     },
+     "at": 6.2
+    }
+   ],
+   "chapter": {
+    "n": 1,
+    "title": "A Dream in Egypt"
+   },
+   "tag": "Egypt · c. 300 BC"
+  },
+  {
+   "say": "According to ancient sources, Ptolemy the First proposed the library, and his son built it as part of a research institute called the Mouseion, the house of the Muses. It's where we get the word museum.",
+   "v": {
+    "src": "commons",
+    "q": "Library of Alexandria",
+    "pick": 3
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Alexandria Egypt ancient plan",
+      "pick": 0
+     },
+     "at": 5.2,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "ancient Alexandria map",
+       "pick": 0
+      }
+     ]
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Apollo and the Muses painting",
+      "pick": 0
+     },
+     "at": 9.8,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Muses",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "src": "World History Encyclopedia"
+  },
+  {
+   "say": "The crown supported scholars to study, write, and argue. Eratosthenes, one of its librarians, worked out the circumference of the Earth.",
+   "v": {
+    "src": "commons",
+    "q": "School of Athens Raphael",
+    "pick": 0
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Eratosthenes",
+      "pick": 0
+     },
+     "at": 4.4
+    }
+   ],
+   "tag": "Eratosthenes · c. 240 BC"
+  },
+  {
+   "say": "And how do you fill a library? The Ptolemies were ruthless about it. Ancient writers say ships entering the harbor were searched for books. Any scroll found was seized and copied, and the owner got the copy back.",
+   "v": {
+    "src": "commons",
+    "q": "Pharos Alexandria",
+    "pick": 0
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "ancient Greek merchant ship",
+      "pick": 0
+     },
+     "at": 5.0,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Roman merchant ship mosaic",
+       "pick": 0
+      }
+     ]
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "scribe copying manuscript",
+      "pick": 0
+     },
+     "at": 10.6,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Seated Scribe",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ptolemy the Third reportedly borrowed Athens' official copies of the great tragedies, put down a huge deposit of fifteen talents of silver, and then kept the originals.",
+   "v": {
+    "src": "commons",
+    "q": "Theatre of Dionysus Athens",
+    "pick": 1
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Ptolemy III Euergetes",
+     "pick": 2
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Ptolemy III Euergetes",
+      "pick": 2
+     },
+     "at": 4.3
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Ptolemaic silver tetradrachm",
+      "pick": 0
+     },
+     "at": 8.2,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Ptolemy tetradrachm coin",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ancient writers give totals as high as four hundred and ninety thousand scrolls. Ancient numbers are notoriously shaky, but the point stands: nothing like it had ever existed.",
+   "v": {
+    "src": "commons",
+    "q": "papyrus roll",
+    "pick": 1
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "ancient library scrolls shelves",
+      "pick": 0
+     },
+     "at": 7.0,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Library Celsus Ephesus",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "stat": {
+    "big": "490,000",
+    "small": "scrolls: the highest ancient estimates, which modern historians treat with caution",
+    "at": 1.2
+   }
+  },
+  {
+   "say": "So what happened? Here's the thing: there is no single moment. Historian Roger Bagnall calls it \"a murder mystery with a number of suspects.\" Let's start with the famous ones.",
+   "v": {
+    "src": "commons",
+    "q": "Alexandria Kom el-Dikka Roman theatre",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Alexandria ruins",
+     "pick": 1
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Burning of the Library of Alexandria",
+      "pick": 0
+     },
+     "at": 5.5,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Library of Alexandria",
+       "pick": 1
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 2,
+    "title": "The Famous Suspects"
+   },
+   "src": "National Geographic"
+  },
+  {
+   "say": "Suspect number one: Julius Caesar, forty-eight B.C. Trapped in Alexandria during a civil war, Caesar set fire to ships in the harbor, and the flames reached the docks.",
+   "v": {
+    "src": "commons",
+    "q": "Julius Caesar bust",
+    "pick": 4
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Pharos Alexandria",
+      "pick": 3
+     },
+     "at": 5.6
+    }
+   ],
+   "tag": "Alexandria · 48 BC"
+  },
+  {
+   "say": "The philosopher Seneca says forty thousand scrolls burned. But many historians think those were books stored in warehouses near the docks, not the library itself.",
+   "v": {
+    "src": "commons",
+    "q": "ancient Alexandria harbor port",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Pharos Alexandria",
+     "pick": 2
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "papyrus scrolls stored",
+      "pick": 0
+     },
+     "at": 5.2,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "papyrus roll",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "stat": {
+    "big": "40,000",
+    "small": "scrolls burned, according to Seneca. Probably warehouse stock, many historians argue",
+    "at": 1.5
+   }
+  },
+  {
+   "say": "And the library clearly carried on. Mark Antony supposedly gave Cleopatra two hundred thousand scrolls from Pergamon to make up for it, though even that story is disputed.",
+   "v": {
+    "src": "commons",
+    "q": "Meeting of Antony and Cleopatra Alma-Tadema",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Cleopatra Antony",
+     "pick": 2
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Pergamon library",
+      "pick": 0
+     },
+     "at": 4.4,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Pergamon acropolis",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Suspect number two: Bishop Theophilus, three ninety-one A.D. Religious riots destroyed the Serapeum, a temple that held a smaller daughter library. But there's no evidence the main library still existed by then.",
+   "v": {
+    "src": "commons",
+    "q": "Serapeum Alexandria",
+    "pick": 0
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Theophilus of Alexandria",
+      "pick": 0
+     },
+     "at": 5.4,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Coptic Pope Theophilus",
+       "pick": 0
+      }
+     ]
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Pompey's Pillar Alexandria",
+      "pick": 0
+     },
+     "at": 10.8
+    }
+   ],
+   "tag": "Alexandria · 391 AD"
+  },
+  {
+   "say": "Suspect number three, and the most famous accusation of all: that in six forty-two, the Caliph Umar ordered the last books burned to heat the city's bathhouses. That story first appears about six hundred years later. Historians consider it a legend.",
+   "v": {
+    "src": "commons",
+    "q": "Arabic manuscript",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "video",
+     "q": "old manuscript pages",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Arab conquest of Egypt",
+      "pick": 0
+     },
+     "at": 6.0,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Amr ibn al-As",
+       "pick": 0
+      }
+     ]
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Roman bath ruins",
+      "pick": 0
+     },
+     "at": 11.0
+    }
+   ],
+   "tag": "Alexandria · 642 AD",
+   "src": "World History Encyclopedia"
+  },
+  {
+   "say": "So who did the real damage? The quietest suspect of all. In a hundred and forty-five B.C., Ptolemy the Eighth expelled Alexandria's foreign scholars, and many fled. Many historians see this as the most probable start of the decline.",
+   "v": {
+    "src": "commons",
+    "q": "Ptolemy VIII",
+    "pick": 2,
+    "id": "ptolemy8"
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Seated Scribe Louvre",
+      "pick": 0
+     },
+     "at": 9.4,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Egyptian scribe statue",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 3,
+    "title": "The Real Culprit"
+   },
+   "tag": "Alexandria · 145 BC",
+   "src": "World History Encyclopedia"
+  },
+  {
+   "say": "Think about what that means. A library is not a building. It is people. When the scholars left, the heart left with them.",
+   "v": {
+    "src": "commons",
+    "q": "ancient scholars manuscript Alexandria",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "School of Athens Raphael",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Alexandria ruins",
+      "pick": 2
+     },
+     "at": 4.4
+    }
+   ]
+  },
+  {
+   "say": "Three centuries later, in two seventy-two A.D., the emperor Aurelian fought to retake the city, and the district that held the library was devastated. In two ninety-seven, Diocletian's siege flattened that part of town again.",
+   "v": {
+    "src": "commons",
+    "q": "Aurelian bust",
+    "pick": 4
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Diocletian bust",
+      "pick": 0,
+      "id": "dio"
+     },
+     "at": 8.6
+    }
+   ],
+   "tag": "Alexandria · 272 AD"
+  },
+  {
+   "say": "So who did it? Probably everyone, a little. Royal funding dried up. Rulers changed. Scholars left. War hit the same district again and again. Many historians now describe a slow decline through neglect, not one catastrophic night.",
+   "v": {
+    "src": "commons",
+    "q": "ancient Egypt ruins sunset",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Alexandria Egypt desert ruins",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Catacombs of Kom el Shoqafa",
+      "pick": 0
+     },
+     "at": 8.0,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Alexandria Egypt ruins",
+       "pick": 3
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 4,
+    "title": "The Verdict"
+   },
+   "src": "National Geographic"
+  },
+  {
+   "say": "Papyrus scrolls only survive if someone keeps recopying them. Without money and scholars, a library doesn't have to burn. It simply fades.",
+   "v": {
+    "src": "commons",
+    "q": "papyrus close up",
+    "pick": 0
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "papyrus plant",
+      "pick": 0
+     },
+     "at": 5.2
+    }
+   ]
+  },
+  {
+   "say": "The real lesson isn't one night of fire. It's how easily a society can let its knowledge slip away, one budget cut and one expelled scholar at a time.",
+   "v": {
+    "src": "video",
+    "q": "candle burning dark",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Roman oil lamp",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Roman oil lamp",
+      "pick": 0
+     },
+     "at": 6.2
+    }
+   ]
+  },
+  {
+   "say": "In two thousand and two, Egypt opened the Bibliotheca Alexandrina near the old site, a new library for a new age. If you like history that checks its sources, subscribe. There's more myth versus evidence on the way.",
+   "v": {
+    "src": "commons",
+    "q": "Bibliotheca Alexandrina",
+    "pick": 2
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Bibliotheca Alexandrina interior reading room",
+      "pick": 0
+     },
+     "at": 6.2,
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Bibliotheca Alexandrina",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "pause": 1.2
+  }
+ ],
+ "disclosure": "Disclosure: the narration is an AI-generated voice, and the script was drafted with AI assistance and checked against the sources above. Images are historical works from Wikimedia Commons (credits above); atmospheric footage is from Pixabay."
+}

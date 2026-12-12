@@ -317,11 +317,18 @@ def main(doc_path):
     did = doc["id"]; out = pathlib.Path("out"); out.mkdir(exist_ok=True)
     work = pathlib.Path("work") / did; work.mkdir(parents=True, exist_ok=True)
     shots = doc["shots"]
-    print(f"== {did}: {len(shots)} shots")
+    units = []  # visual units: each shot's main visual plus its optional "cuts"
+    for si, sh in enumerate(shots):
+        units.append({"si": si, "cut": False, "at": None, "shot": sh})
+        for c in sh.get("cuts", []):
+            units.append({"si": si, "cut": True, "at": c.get("at"), "xf": c.get("xf", 0.3),
+                          "shot": {"v": c["v"], "alt": c.get("alt", []), "say": "(cut) " + sh["say"]}})
+    ushots = [u["shot"] for u in units]
+    print(f"== {did}: {len(shots)} shots, {len(units)} visuals")
 
     # 1. assets
     assets, seen_all = [], []
-    for i, sh in enumerate(shots):
+    for i, sh in enumerate(ushots):
         if OFFLINE:
             p = str(work / f"ph{i}.jpg"); placeholder_still(p, i)
             assets.append({"kind": "still", "path": p, "src": "placeholder", "title": "test", "license": "", "artist": ""}); seen_all.append([]); continue
@@ -339,12 +346,17 @@ def main(doc_path):
             nxt = next((x for x in assets if x), None); assets[i] = dict(nxt, reused=True) if nxt else None
     if not OFFLINE:
         try:
-            sheets = A.contact_sheets(did, shots, seen_all, out, [(a or {}).get("spec") for a in assets])
+            sheets = A.contact_sheets(did, ushots, seen_all, out, [(a or {}).get("spec") for a in assets])
             print("sheets:", sheets)
         except Exception as e:
             print("contact sheet failed", e)
     manifest = [{"i": i, **{k: v for k, v in (a or {}).items() if k in ("src", "title", "license", "artist", "page", "reused", "kind")}} for i, a in enumerate(assets)]
     (out / f"{did}_assets.json").write_text(json.dumps(manifest, indent=1))
+    for ti, th in enumerate(doc.get("thumbs", [])):
+        try:
+            make_thumb2(assets, th, out / f"{did}_thumb{ti + 1}.png")
+        except Exception as e:
+            print("thumb failed", ti, repr(e))
     if not doc.get("render"):
         print("render=false -> assets only"); return
     if any(a is None for a in assets):
@@ -394,25 +406,39 @@ def main(doc_path):
         music = np.zeros(nS, np.float32)
     mixwav = AU.mix(voice[:nS], np.resize(music, nS), sfx, str(work / "mix.wav"))
 
-    # 3. visuals timeline
-    n_all = len(shots) + (1 if outro else 0)
-    vs = []
-    xfs = []
+    # 3. visuals timeline (one entry per visual unit, plus the outro)
+    ustart = [0.0] * len(units)
+    for si in range(len(shots)):
+        idxs = [k for k, u in enumerate(units) if u["si"] == si]
+        sp0 = starts[si] + leads[si]; end = starts[si] + durs[si]
+        for j, k in enumerate(idxs):
+            if j == 0:
+                ustart[k] = starts[si]
+            else:
+                at = units[k]["at"]
+                ustart[k] = sp0 + at if at is not None else sp0 + (end - sp0) * j / len(idxs)
+    n_all = len(units) + (1 if outro else 0)
+    vs, xfs = [], []
     for i in range(n_all):
-        sh = shots[i] if i < len(shots) else {}
-        xf = 0.0 if i == 0 else sh.get("xf", 0.55 if not (i < len(shots) and shots[i].get("chapter")) else 0.9)
+        if i < len(units):
+            u = units[i]
+            xf = 0.0 if i == 0 else (u["xf"] if u["cut"] else (0.9 if u["shot"].get("chapter") else u["shot"].get("xf", 0.55)))
+            st = ustart[i]
+        else:
+            xf, st = 0.55, t
         xfs.append(xf)
-        st = starts[i] if i < len(starts) else t
         vs.append(0.0 if i == 0 else st - xf / 2)
     vend = [(vs[i + 1] + xfs[i + 1]) if i + 1 < n_all else total + 0.5 for i in range(n_all)]
     vdur = [vend[i] - vs[i] for i in range(n_all)]
+    holds = [vs[i + 1] - vs[i] for i in range(len(units) - 1)] if len(units) > 1 else []
+    print(f"visual holds: n={len(units)} avg={sum(holds) / max(1, len(holds)):.1f}s max={max(holds or [0]):.1f}s min={min(holds or [0]):.1f}s over8={sum(h > 8 for h in holds)}")
     asset_for = lambda i: assets[min(i, len(assets) - 1)] if i < len(assets) else assets[-1]
     cache = {}
 
     def source(i):
         if i not in cache:
             a = asset_for(i)
-            if i >= len(shots):  # outro background: reuse last shot's asset with different motion
+            if i >= len(units):  # outro background: reuse last asset with different motion
                 cache[i] = Still(a["path"], i + 3) if a["kind"] == "still" else Clip(a["path"], i)
             else:
                 cache[i] = Still(a["path"], i, (a.get("spec") or {}).get("tone")) if a["kind"] == "still" else Clip(a["path"], i)
@@ -470,6 +496,67 @@ def main(doc_path):
     th = doc.get("thumb")
     if th:
         make_thumb(assets[th["shot"]], th["text"], out / f"{did}_thumb.png", th.get("col", [255, 214, 64]))
+
+
+def _asset_img(a):
+    if a["kind"] == "video":
+        cap = cv2.VideoCapture(a["path"]); cap.set(cv2.CAP_PROP_POS_FRAMES, 30); ok, im = cap.read(); cap.release()
+    else:
+        im = cv2.imread(a["path"])
+    return Image.fromarray(cv2.cvtColor(im, cv2.COLOR_BGR2RGB))
+
+
+def _cover(im, w, h, fx=0.5, fy=0.4):
+    s = max(w / im.width, h / im.height)
+    im = im.resize((max(w, int(im.width * s)), max(h, int(im.height * s))), Image.LANCZOS)
+    x = int((im.width - w) * fx); y = int((im.height - h) * fy)
+    return im.crop((x, y, x + w, y + h))
+
+
+def _stroke_text(d, xy, text, fnt, fill, stroke=10):
+    d.text(xy, text, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
+
+
+def make_thumb2(assets, th, path):
+    """Simple, high-contrast 1280x720 thumbnails. layouts: lineup (3 'suspects' under a question) / hero (one face + 2-line text)."""
+    Wt, Ht = 1280, 720
+    bg = _cover(_asset_img(assets[th["bg"]]), Wt, Ht, 0.5, th.get("bgfy", 0.4)).filter(ImageFilter.GaussianBlur(th.get("blur", 3)))
+    bg = Image.fromarray((np.array(bg).astype(np.float32) * th.get("dark", 0.42)).astype(np.uint8))
+    d = ImageDraw.Draw(bg)
+    YEL, WHT, RED = (255, 205, 60), (255, 255, 255), (232, 52, 44)
+    lay = th.get("layout", "lineup")
+    if lay == "lineup":
+        fnt = font(F_MONT, th.get("size", 138), "Black")
+        txt = th["text"].upper(); bb = d.textbbox((0, 0), txt, font=fnt)
+        _stroke_text(d, ((Wt - (bb[2] - bb[0])) // 2 - bb[0], 16 - bb[1]), txt, fnt, YEL, 11)
+        pw, ph = 330, 420; gap = 52; n = len(th["faces"]); x0 = (Wt - (n * pw + (n - 1) * gap)) // 2
+        for k, u in enumerate(th["faces"]):
+            im = _cover(_asset_img(assets[u]), pw, ph, 0.5, th.get("facefy", 0.25)).convert("RGB")
+            im = Image.fromarray((np.array(im).astype(np.float32) * np.array([1.08, 1.0, 0.92])).clip(0, 255).astype(np.uint8))
+            card = Image.new("RGB", (pw + 24, ph + 24), WHT); card.paste(im, (12, 12))
+            sh = Image.new("RGBA", (card.width + 60, card.height + 60), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).rectangle([30, 36, 30 + card.width, 36 + card.height], fill=(0, 0, 0, 200)); sh = sh.filter(ImageFilter.GaussianBlur(14))
+            ang = (-3, 2, -2, 3)[k % 4]
+            c4 = card.convert("RGBA").rotate(ang, expand=True, resample=Image.BICUBIC)
+            x = x0 + k * (pw + gap) - 12; y = 215 + (0, 8, 0, 8)[k % 4]
+            bg.paste(sh, (x - 30, y - 30), sh); bg.paste(c4, (x, y), c4)
+            qf = font(F_MONT, 150, "Black"); ImageDraw.Draw(bg)
+            if th.get("marks", True):
+                _stroke_text(ImageDraw.Draw(bg), (x + pw // 2 - 40, y + ph - 120), "?", qf, RED, 9)
+    else:  # hero
+        fx = th.get("face_x", 40); pw, ph = th.get("pw", 520), 640
+        im = _cover(_asset_img(assets[th["face"]]), pw, ph, 0.5, th.get("facefy", 0.2))
+        card = Image.new("RGB", (pw + 24, ph + 24), WHT); card.paste(im, (12, 12))
+        sh = Image.new("RGBA", (card.width + 60, card.height + 60), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle([30, 36, 30 + card.width, 36 + card.height], fill=(0, 0, 0, 200)); sh = sh.filter(ImageFilter.GaussianBlur(14))
+        c4 = card.convert("RGBA").rotate(-2, expand=True, resample=Image.BICUBIC)
+        bg.paste(sh, (fx - 30, 30 - 30 + 10), sh); bg.paste(c4, (fx, 20), c4)
+        d = ImageDraw.Draw(bg)
+        fnt = font(F_MONT, th.get("size", 150), "Black")
+        y = th.get("ty", 150)
+        for k, l in enumerate(th["text"].upper().split("|")):
+            _stroke_text(d, (fx + pw + 70, y), l, fnt, WHT if k == 0 else YEL, 11); y += int(th.get("size", 150) * 1.08)
+    bg.save(path)
 
 
 def make_thumb(asset, text, path, col):
