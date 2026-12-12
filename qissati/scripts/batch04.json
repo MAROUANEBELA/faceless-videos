@@ -1,0 +1,118 @@
+[
+ {
+  "id": "q022-visio-jedda",
+  "caption": "La visio avec Jedda… et 5 minutes de silence 💔\n\nSa petite-fille comprend l'arabe, mais n'ose pas répondre. Une histoire où ELLE est l'héroïne, en arabe et en français, change tout 💛\n\n19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfantbilingue #apprendrelarabe #parentsbilingues #MRE #diaspora #Maroc #قصص_اطفال",
+  "scenes": [
+   {
+    "kind": "hook",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar sitting on a sofa holding a tablet, on the screen a smiling elderly Moroccan grandmother in a white headscarf on a video call, the girl looks shy and speechless, cosy living room, warm light",
+    "lines": [
+     {
+      "size": 92,
+      "t": "La visio avec Jedda…<br><em>5 minutes de silence 💔</em>"
+     }
+    ],
+    "min": 2.6,
+    "say": "La visio avec Jedda… cinq minutes de silence.",
+    "top": 170
+   },
+   {
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar in bed at night holding an open picture book, amazed smile, warm lamp",
+    "lines": [
+     {
+      "ar": true,
+      "col": "bl",
+      "size": 92,
+      "t": "وإلا كانت هي البطلة؟"
+     },
+     {
+      "at": 0.4,
+      "col": "soft",
+      "size": 58,
+      "t": "Une histoire où elle est l'héroïne, en arabe et en français"
+     }
+    ],
+    "say": "Et si c'était elle, l'héroïne d'une histoire en arabe et en français ?",
+    "top": 200
+   },
+   {
+    "say": "Son prénom, son livre. Écrivez LIVRE.",
+    "min": 3.2,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج",
+     "main": "19 €",
+     "sub": "prêt en 48 h · 99 DH au Maroc"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q023-jedda-ne-comprend-pas",
+  "caption": "Jedda lui parle en arabe… elle hoche la tête sans comprendre 💔\n\nUn livre où votre enfant est le héros, en arabe + français : le premier pas vers sa grand-mère 💛\n\n19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfantbilingue #apprendrelarabe #parentsbilingues #MRE #diaspora #Maroc #قصص_اطفال",
+  "scenes": [
+   {
+    "kind": "hook",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging her Moroccan grandmother (warm elderly woman, white headscarf, soft beige djellaba, kind wrinkles) in a cosy Moroccan living room, the grandmother talks tenderly, the girl nods with a puzzled little smile",
+    "lines": [
+     {
+      "size": 92,
+      "t": "Jedda lui parle en arabe…<br><em>elle hoche la tête sans comprendre</em>"
+     }
+    ],
+    "min": 2.8,
+    "say": "Jedda lui parle en arabe… et elle hoche la tête sans comprendre.",
+    "top": 170
+   },
+   {
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar reading a picture book on the lap of her Moroccan grandmother (warm elderly woman, white headscarf, soft beige djellaba, kind wrinkles), both smiling, warm afternoon light",
+    "lines": [
+     {
+      "ar": true,
+      "col": "bl",
+      "size": 92,
+      "t": "قصة هي البطلة ديالها"
+     },
+     {
+      "at": 0.4,
+      "col": "soft",
+      "size": 58,
+      "t": "Le premier pas vers sa grand-mère, en arabe et en français"
+     }
+    ],
+    "say": "Une histoire dont elle est l'héroïne, pour parler enfin avec sa grand-mère.",
+    "top": 200
+   },
+   {
+    "say": "Son prénom, son livre. Écrivez LIVRE.",
+    "min": 3.2,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج",
+     "main": "19 €",
+     "sub": "prêt en 48 h · 99 DH au Maroc"
+    }
+   }
+  ]
+ }
+]
