@@ -15,23 +15,27 @@ def search(q):
             info = ydl.extract_info(f"ytsearch{N}:{q}", download=False)
         for e in (info or {}).get("entries", []) or []:
             if not e: continue
-            out.append({"id": e.get("id"), "title": e.get("title"), "channel": e.get("channel") or e.get("uploader"), "channel_follower_count": e.get("channel_follower_count"),
+            out.append({"id": e.get("id"), "title": e.get("title"), "channel": e.get("channel") or e.get("uploader"), "channel_id": e.get("channel_id"), "channel_follower_count": e.get("channel_follower_count"),
                         "view_count": e.get("view_count"), "duration": e.get("duration"), "upload_date": e.get("upload_date"), "like_count": e.get("like_count")})
     except Exception as ex:
         err = str(ex)[:200]
     return out, err
 
+subs_cache = {}
 enrich_fail = {"n": 0, "ok": 0}
-def enrich(v):
-    """best effort: full extraction for subs + upload date; skipped if it keeps failing"""
-    if enrich_fail["n"] >= 15 and enrich_fail["ok"] == 0: return
+def channel_subs(cid):
+    """subscriber count via the channel tab (browse API, no player request, so no bot check)"""
+    if cid in subs_cache: return subs_cache[cid]
+    val = None
     try:
-        with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True, "ignoreerrors": False}) as ydl:
-            e = ydl.extract_info("https://www.youtube.com/watch?v=" + v["id"], download=False)
-        v["channel_follower_count"] = e.get("channel_follower_count"); v["upload_date"] = e.get("upload_date"); v["like_count"] = e.get("like_count")
-        enrich_fail["ok"] += 1
-    except Exception:
-        enrich_fail["n"] += 1
+        with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True, "extract_flat": True, "playlistend": 1, "ignoreerrors": True}) as ydl:
+            e = ydl.extract_info(f"https://www.youtube.com/channel/{cid}/videos", download=False)
+        val = (e or {}).get("channel_follower_count")
+    except Exception as ex:
+        if enrich_fail["n"] < 3: print("channel err", cid, str(ex)[:150], flush=True)
+    enrich_fail["ok" if val is not None else "n"] += 1
+    subs_cache[cid] = val
+    return val
 
 def autocomplete(q):
     try:
@@ -77,11 +81,14 @@ with cf.ThreadPoolExecutor(max_workers=6) as ex:
     for r in ex.map(run, jobs):
         results.append(r); print(r["kind"], r["query"], r["error"], r["metrics"].get("n"), flush=True)
 
-cand = [v for r in results for v in r["videos"] if (v.get("duration") or 0) >= 240 and (v.get("view_count") or 0) >= 50000]
-print("enriching", len(cand), flush=True)
+cids = sorted({v["channel_id"] for r in results for v in r["videos"] if v.get("channel_id") and (v.get("duration") or 0) >= 240})
+print("channels to look up", len(cids), flush=True)
 with cf.ThreadPoolExecutor(max_workers=8) as ex:
-    list(ex.map(enrich, cand))
-print("enrich ok/fail", enrich_fail, flush=True)
+    list(ex.map(channel_subs, cids))
+print("subs lookups ok/fail", enrich_fail, flush=True)
+for r in results:
+    for v in r["videos"]:
+        if v.get("channel_id") in subs_cache: v["channel_follower_count"] = subs_cache[v["channel_id"]]
 for r in results: r["metrics"] = metrics(r["videos"])
 import os
 os.makedirs("out_study", exist_ok=True)
