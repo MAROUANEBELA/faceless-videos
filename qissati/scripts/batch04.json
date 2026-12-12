@@ -1,11 +1,11 @@
 [
  {
-  "id": "q022-visio-jedda",
+  "id": "q022-visio-jedda-v2",
   "caption": "La visio avec Jedda… et 5 minutes de silence 💔\n\nSa petite-fille comprend l'arabe, mais n'ose pas répondre. Une histoire où ELLE est l'héroïne, en arabe et en français, change tout 💛\n\n19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfantbilingue #apprendrelarabe #parentsbilingues #MRE #diaspora #Maroc #قصص_اطفال",
   "scenes": [
    {
     "kind": "hook",
-    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar sitting on a sofa holding a tablet, on the screen a smiling elderly Moroccan grandmother in a white headscarf on a video call, the girl looks shy and speechless, cosy living room, warm light",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar, centered in the frame, whole head and shoulders in the middle of the picture, sitting on a sofa holding a tablet in front of her, on the tablet screen a smiling elderly Moroccan grandmother in a white headscarf on a video call, the girl looks shy and speechless, cosy living room, warm light",
     "lines": [
      {
       "size": 92,
@@ -17,23 +17,24 @@
     "top": 170
    },
    {
-    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar in bed at night holding an open picture book, amazed smile, warm lamp",
     "lines": [
      {
       "ar": true,
       "col": "bl",
       "size": 92,
-      "t": "وإلا كانت هي البطلة؟"
+      "t": "وإلا هضرات معاها بالعربية؟"
      },
      {
       "at": 0.4,
       "col": "soft",
       "size": 58,
-      "t": "Une histoire où elle est l'héroïne, en arabe et en français"
+      "t": "Et si elle pouvait enfin lui parler en arabe ?"
      }
     ],
-    "say": "Et si c'était elle, l'héroïne d'une histoire en arabe et en français ?",
-    "top": 200
+    "say": "Et si elle pouvait enfin lui parler en arabe ? Avec une histoire dont elle est l'héroïne.",
+    "top": 200,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "min": 3.2
    },
    {
     "say": "Son prénom, son livre. Écrivez LIVRE.",
@@ -58,7 +59,7 @@
   ]
  },
  {
-  "id": "q023-jedda-ne-comprend-pas",
+  "id": "q023-jedda-ne-comprend-pas-v2",
   "caption": "Jedda lui parle en arabe… elle hoche la tête sans comprendre 💔\n\nUn livre où votre enfant est le héros, en arabe + français : le premier pas vers sa grand-mère 💛\n\n19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfantbilingue #apprendrelarabe #parentsbilingues #MRE #diaspora #Maroc #قصص_اطفال",
   "scenes": [
    {
@@ -66,12 +67,12 @@
     "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging her Moroccan grandmother (warm elderly woman, white headscarf, soft beige djellaba, kind wrinkles) in a cosy Moroccan living room, the grandmother talks tenderly, the girl nods with a puzzled little smile",
     "lines": [
      {
-      "size": 92,
-      "t": "Jedda lui parle en arabe…<br><em>elle hoche la tête sans comprendre</em>"
+      "size": 88,
+      "t": "Jedda lui parle en arabe…<br><em>elle ne comprend pas 💔</em>"
      }
     ],
     "min": 2.8,
-    "say": "Jedda lui parle en arabe… et elle hoche la tête sans comprendre.",
+    "say": "Jedda lui parle en arabe… et elle ne comprend pas.",
     "top": 170
    },
    {
