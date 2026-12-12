@@ -13,8 +13,8 @@
    "text": "Who did it?",
    "faces": [
     2,
-    37,
-    42
+    42,
+    49
    ]
   },
   {
@@ -170,6 +170,14 @@
       "q": "Ptolemy I Soter",
       "pick": 0
      },
+     "on": "one of his generals"
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Alexandria Egypt ancient plan",
+      "pick": 3
+     },
      "on": "He wanted"
     }
    ],
@@ -188,6 +196,14 @@
    },
    "alt": [],
    "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Library of Alexandria",
+      "pick": 4
+     },
+     "on": "his son built"
+    },
     {
      "v": {
       "src": "commons",
@@ -313,6 +329,14 @@
     {
      "v": {
       "src": "commons",
+      "q": "Library of Alexandria",
+      "pick": 0
+     },
+     "on": "Ancient numbers"
+    },
+    {
+     "v": {
+      "src": "commons",
       "q": "Library of Celsus Ephesus",
       "pick": 1
      },
@@ -347,6 +371,14 @@
     }
    ],
    "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Serapeum Alexandria",
+      "pick": 3
+     },
+     "on": "Here's the thing"
+    },
     {
      "v": {
       "src": "commons",
@@ -455,6 +487,14 @@
        "pick": 0
       }
      ]
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Cleopatra Antony",
+      "pick": 4
+     },
+     "on": "though even"
     }
    ]
   },
@@ -553,6 +593,14 @@
     {
      "v": {
       "src": "commons",
+      "q": "Ptolemy VIII",
+      "pick": 4
+     },
+     "on": "In a hundred"
+    },
+    {
+     "v": {
+      "src": "commons",
       "q": "Seated Scribe Louvre",
       "pick": 0
      },
@@ -604,6 +652,14 @@
     {
      "v": {
       "src": "commons",
+      "q": "Alexandria ruins",
+      "pick": 0
+     },
+     "on": "devastated"
+    },
+    {
+     "v": {
+      "src": "commons",
       "q": "Diocletian bust",
       "pick": 1,
       "id": "dio"
@@ -631,8 +687,40 @@
     {
      "v": {
       "src": "commons",
+      "q": "Ptolemaic silver tetradrachm",
+      "pick": 0
+     },
+     "on": "Royal funding"
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Aurelian bust",
+      "pick": 4
+     },
+     "on": "Rulers changed"
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Seated Scribe Louvre",
+      "pick": 0
+     },
+     "on": "Scholars left"
+    },
+    {
+     "v": {
+      "src": "commons",
       "q": "Pompey's Pillar Alexandria",
       "pick": 3
+     },
+     "on": "War hit"
+    },
+    {
+     "v": {
+      "src": "video",
+      "q": "desert dunes wind",
+      "pick": 2
      },
      "on": "Many historians now"
     }
