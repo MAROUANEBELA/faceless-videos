@@ -1,6 +1,6 @@
 [
  {
-  "id": "q022-visio-jedda-v2",
+  "id": "q022-visio-jedda-v3",
   "caption": "La visio avec Jedda… et 5 minutes de silence 💔\n\nSa petite-fille comprend l'arabe, mais n'ose pas répondre. Une histoire où ELLE est l'héroïne, en arabe et en français, change tout 💛\n\n19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfantbilingue #apprendrelarabe #parentsbilingues #MRE #diaspora #Maroc #قصص_اطفال",
   "scenes": [
    {
@@ -8,8 +8,8 @@
     "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar, centered in the frame, whole head and shoulders in the middle of the picture, sitting on a sofa holding a tablet in front of her, on the tablet screen a smiling elderly Moroccan grandmother in a white headscarf on a video call, the girl looks shy and speechless, cosy living room, warm light",
     "lines": [
      {
-      "size": 92,
-      "t": "La visio avec Jedda…<br><em>5 minutes de silence 💔</em>"
+      "size": 90,
+      "t": "La visio avec Jedda…<br><em>5 minutes de silence</em>"
      }
     ],
     "min": 2.6,
@@ -22,13 +22,13 @@
       "ar": true,
       "col": "bl",
       "size": 92,
-      "t": "وإلا هضرات معاها بالعربية؟"
+      "t": "وإلا هضرات بالعربية؟"
      },
      {
       "at": 0.4,
       "col": "soft",
-      "size": 58,
-      "t": "Et si elle pouvait enfin lui parler en arabe ?"
+      "size": 56,
+      "t": "Et si elle lui parlait enfin en arabe ?"
      }
     ],
     "say": "Et si elle pouvait enfin lui parler en arabe ? Avec une histoire dont elle est l'héroïne.",
@@ -59,7 +59,7 @@
   ]
  },
  {
-  "id": "q023-jedda-ne-comprend-pas-v2",
+  "id": "q023-jedda-ne-comprend-pas-v3",
   "caption": "Jedda lui parle en arabe… elle hoche la tête sans comprendre 💔\n\nUn livre où votre enfant est le héros, en arabe + français : le premier pas vers sa grand-mère 💛\n\n19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfantbilingue #apprendrelarabe #parentsbilingues #MRE #diaspora #Maroc #قصص_اطفال",
   "scenes": [
    {
@@ -67,8 +67,8 @@
     "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar hugging her Moroccan grandmother (warm elderly woman, white headscarf, soft beige djellaba, kind wrinkles) in a cosy Moroccan living room, the grandmother talks tenderly, the girl nods with a puzzled little smile",
     "lines": [
      {
-      "size": 88,
-      "t": "Jedda lui parle en arabe…<br><em>elle ne comprend pas 💔</em>"
+      "size": 86,
+      "t": "Jedda parle arabe…<br><em>elle ne comprend pas</em>"
      }
     ],
     "min": 2.8,
