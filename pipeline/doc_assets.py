@@ -132,7 +132,7 @@ def pixabay_video_search(q, n=6, min_dur=4):
         if not f or not f.get("url") or h.get("duration", 0) < min_dur or (f.get("width") or 0) < 1200:
             continue
         out.append({"src": "video", "title": f"pixabay video {h['id']} by {h.get('user', '')}", "link": f["url"], "dur": h["duration"],
-                    "thumb": f"https://i.vimeocdn.com/video/{h['picture_id']}_640x360.jpg" if h.get("picture_id") else None,
+                    "thumb": None, "tiny": (v.get("tiny") or v.get("small") or {}).get("url"),
                     "page": h.get("pageURL"), "license": "Pixabay License", "artist": h.get("user", "")})
         if len(out) >= n:
             break
@@ -230,6 +230,17 @@ def resolve_shot(i, shot):
     return None, seen
 
 
+def video_frame(url):
+    import cv2, tempfile
+    with tempfile.NamedTemporaryFile(suffix=".mp4", delete=False) as f:
+        f.write(_get(url).content); name = f.name
+    cap = cv2.VideoCapture(name); cap.set(cv2.CAP_PROP_POS_FRAMES, 25)
+    ok, fr = cap.read(); cap.release(); os.unlink(name)
+    if not ok:
+        return None
+    return Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB))
+
+
 def shot_specs(shot):
     return [shot["v"]] + shot.get("alt", [])
 
@@ -258,7 +269,12 @@ def contact_sheets(doc_id, shots, seen_all, outdir, chosen_spec, per_sheet=6):
             for j, (spec, k, c, is_pick) in enumerate(allc[:6]):
                 x = 8 + j * (TW + 8)
                 try:
-                    if c.get("thumb"):
+                    if c.get("tiny") and not c.get("thumb"):
+                        c["thumb_img"] = video_frame(c["tiny"])
+                    if c.get("thumb_img") is not None:
+                        im = c["thumb_img"]; im.thumbnail((TW, TH))
+                        sheet.paste(im, (x + (TW - im.width) // 2, y + 28 + (TH - im.height) // 2))
+                    elif c.get("thumb"):
                         im = Image.open(io.BytesIO(_get(c["thumb"]).content)).convert("RGB"); im.thumbnail((TW, TH))
                         sheet.paste(im, (x + (TW - im.width) // 2, y + 28 + (TH - im.height) // 2))
                 except Exception:

@@ -46,10 +46,15 @@
    "say": "It is one of history's favorite tragedies. And according to the historians who study it, it is mostly wrong.",
    "v": {
     "src": "commons",
-    "q": "Library of Alexandria",
+    "q": "Ancient Library of Alexandria Corven",
     "pick": 0
    },
    "alt": [
+    {
+     "src": "commons",
+     "q": "Library of Alexandria",
+     "pick": 0
+    },
     {
      "src": "video",
      "q": "old library books"
@@ -102,19 +107,17 @@
    "src": "World History Encyclopedia",
    "v": {
     "src": "commons",
-    "q": "Ancient Alexandria reconstruction",
-    "pick": 0
+    "q": "Library of Alexandria",
+    "pick": 3
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Alexandria Ptolemaic period",
-     "pick": 0
+     "q": "Ptolemy II Philadelphus"
     },
     {
      "src": "commons",
-     "q": "Alexandria Hellenistic city painting",
-     "pick": 0
+     "q": "Alexandria Egypt ancient plan"
     }
    ]
   },
