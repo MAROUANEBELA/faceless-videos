@@ -321,7 +321,7 @@ def main(doc_path):
     for si, sh in enumerate(shots):
         units.append({"si": si, "cut": False, "at": None, "shot": sh})
         for c in sh.get("cuts", []):
-            units.append({"si": si, "cut": True, "at": c.get("at"), "xf": c.get("xf", 0.3),
+            units.append({"si": si, "cut": True, "at": c.get("at"), "on": c.get("on"), "xf": c.get("xf", 0.3),
                           "shot": {"v": c["v"], "alt": c.get("alt", []), "say": "(cut) " + sh["say"]}})
     ushots = [u["shot"] for u in units]
     print(f"== {did}: {len(shots)} shots, {len(units)} visuals")
@@ -416,6 +416,14 @@ def main(doc_path):
                 ustart[k] = starts[si]
             else:
                 at = units[k]["at"]
+                if units[k].get("on"):  # cut when the narrator reaches a phrase
+                    ws = vo[si][1]; norm = lambda x: "".join(ch for ch in x.lower() if ch.isalnum())
+                    ph = [norm(x) for x in units[k]["on"].split() if norm(x)]; toks = [norm(w[2]) for w in ws]
+                    hit = next((q for q in range(len(toks) - len(ph) + 1) if toks[q:q + len(ph)] == ph), None)
+                    if hit is not None:
+                        at = max(0.3, ws[hit][0] - 0.12) + (leads[si] - leads[si])
+                        ustart[k] = sp0 + at; continue
+                    print("WARN phrase not found:", units[k]["on"])
                 ustart[k] = sp0 + at if at is not None else sp0 + (end - sp0) * j / len(idxs)
     n_all = len(units) + (1 if outro else 0)
     vs, xfs = [], []
@@ -431,6 +439,8 @@ def main(doc_path):
     vend = [(vs[i + 1] + xfs[i + 1]) if i + 1 < n_all else total + 0.5 for i in range(n_all)]
     vdur = [vend[i] - vs[i] for i in range(n_all)]
     holds = [vs[i + 1] - vs[i] for i in range(len(units) - 1)] if len(units) > 1 else []
+    for i, h in enumerate(holds):
+        if h > 8: print(f"  long hold unit {i} (shot {units[i]['si']}): {h:.1f}s :: {units[i]['shot'].get('say', '')[:50]}")
     print(f"visual holds: n={len(units)} avg={sum(holds) / max(1, len(holds)):.1f}s max={max(holds or [0]):.1f}s min={min(holds or [0]):.1f}s over8={sum(h > 8 for h in holds)}")
     asset_for = lambda i: assets[min(i, len(assets) - 1)] if i < len(assets) else assets[-1]
     cache = {}

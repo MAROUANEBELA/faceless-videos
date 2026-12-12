@@ -65,7 +65,7 @@
       "pick": 0,
       "tone": "sepia"
      },
-     "at": 3.7
+     "on": "The problem"
     }
    ],
    "pause": 0.25
@@ -87,6 +87,7 @@
       "pick": 4,
       "id": "aurelian"
      },
+     "on": "A Roman emperor",
      "xf": 0.12
     },
     {
@@ -96,6 +97,7 @@
       "pick": 0,
       "id": "serapeum"
      },
+     "on": "A bishop",
      "xf": 0.12
     },
     {
@@ -105,6 +107,7 @@
       "pick": 0,
       "id": "manuscript"
      },
+     "on": "A caliph",
      "xf": 0.12
     }
    ],
@@ -131,7 +134,7 @@
       "q": "papyrus scroll",
       "pick": 1
      },
-     "at": 3.6
+     "on": "If the popular story"
     }
    ],
    "pause": 0.25
@@ -167,7 +170,7 @@
       "q": "Ptolemy I Soter",
       "pick": 0
      },
-     "at": 6.2
+     "on": "He wanted"
     }
    ],
    "chapter": {
@@ -191,7 +194,7 @@
       "q": "Apollo and the Muses painting",
       "pick": 4
      },
-     "at": 8.2,
+     "on": "It's where we get",
      "alt": [
       {
        "src": "commons",
@@ -218,7 +221,7 @@
       "q": "Eratosthenes",
       "pick": 0
      },
-     "at": 4.4
+     "on": "Eratosthenes, one"
     }
    ],
    "tag": "Eratosthenes · c. 240 BC"
@@ -238,7 +241,7 @@
       "q": "ancient Greek merchant ship",
       "pick": 2
      },
-     "at": 5.0,
+     "on": "Ancient writers say",
      "alt": [
       {
        "src": "commons",
@@ -253,7 +256,7 @@
       "q": "Egyptian scribe papyrus",
       "pick": 5
      },
-     "at": 10.6,
+     "on": "Any scroll found",
      "alt": [
       {
        "src": "commons",
@@ -268,24 +271,18 @@
    "say": "Ptolemy the Third reportedly borrowed Athens' official copies of the great tragedies, put down a huge deposit of fifteen talents of silver, and then kept the originals.",
    "v": {
     "src": "commons",
-    "q": "Theatre of Dionysus Athens",
-    "pick": 1
+    "q": "Ptolemy III Euergetes",
+    "pick": 2
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Ptolemy III Euergetes",
-     "pick": 2
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
-      "q": "Ptolemy III Euergetes",
-      "pick": 2
+      "q": "Theatre of Dionysus Athens",
+      "pick": 1
      },
-     "at": 4.3
+     "on": "borrowed Athens"
     },
     {
      "v": {
@@ -293,7 +290,7 @@
       "q": "Ptolemaic silver tetradrachm",
       "pick": 0
      },
-     "at": 8.2,
+     "on": "put down",
      "alt": [
       {
        "src": "commons",
@@ -319,7 +316,7 @@
       "q": "Library of Celsus Ephesus",
       "pick": 1
      },
-     "at": 7.0,
+     "on": "nothing like it",
      "alt": [
       {
        "src": "commons",
@@ -356,7 +353,7 @@
       "q": "Burning of the Library of Alexandria",
       "pick": 0
      },
-     "at": 5.5,
+     "on": "a murder mystery",
      "alt": [
       {
        "src": "commons",
@@ -387,7 +384,7 @@
       "q": "Pharos Alexandria",
       "pick": 3
      },
-     "at": 5.6
+     "on": "set fire"
     }
    ],
    "tag": "Alexandria · 48 BC"
@@ -413,7 +410,7 @@
       "q": "papyrus scrolls stored",
       "pick": 1
      },
-     "at": 5.2,
+     "on": "But many",
      "alt": [
       {
        "src": "commons",
@@ -450,7 +447,7 @@
       "q": "Pergamon library",
       "pick": 0
      },
-     "at": 4.4,
+     "on": "Mark Antony",
      "alt": [
       {
        "src": "commons",
@@ -465,30 +462,29 @@
    "say": "Suspect number two: Bishop Theophilus, three ninety-one A.D. Religious riots destroyed the Serapeum, a temple that held a smaller daughter library. But there's no evidence the main library still existed by then.",
    "v": {
     "src": "commons",
-    "q": "Serapeum Alexandria",
+    "q": "Alexandrian World Chronicle Theophilus",
     "pick": 0
    },
-   "alt": [],
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Theophilus of Alexandria Serapeum",
+     "pick": 0
+    },
+    {
+     "src": "commons",
+     "q": "Destruction of the Serapeum",
+     "pick": 0
+    }
+   ],
    "cuts": [
     {
      "v": {
       "src": "commons",
-      "q": "Alexandrian World Chronicle Theophilus",
+      "q": "Serapeum Alexandria",
       "pick": 0
      },
-     "at": 5.4,
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Theophilus of Alexandria Serapeum",
-       "pick": 0
-      },
-      {
-       "src": "commons",
-       "q": "Destruction of the Serapeum",
-       "pick": 0
-      }
-     ]
+     "on": "Religious riots"
     },
     {
      "v": {
@@ -496,7 +492,7 @@
       "q": "Pompey's Pillar Alexandria",
       "pick": 2
      },
-     "at": 10.8
+     "on": "But there's no evidence"
     }
    ],
    "tag": "Alexandria · 391 AD"
@@ -522,7 +518,7 @@
       "q": "Arab conquest of Egypt",
       "pick": 4
      },
-     "at": 6.0,
+     "on": "in six forty-two",
      "alt": [
       {
        "src": "commons",
@@ -537,7 +533,7 @@
       "q": "Roman bath ruins",
       "pick": 0
      },
-     "at": 11.0
+     "on": "to heat"
     }
    ],
    "tag": "Alexandria · 642 AD",
@@ -560,7 +556,7 @@
       "q": "Seated Scribe Louvre",
       "pick": 0
      },
-     "at": 9.4,
+     "on": "and many fled",
      "alt": [
       {
        "src": "commons",
@@ -592,7 +588,7 @@
       "q": "Alexandria ruins",
       "pick": 3
      },
-     "at": 4.4
+     "on": "When the scholars"
     }
    ]
   },
@@ -612,7 +608,7 @@
       "pick": 1,
       "id": "dio"
      },
-     "at": 8.6
+     "on": "In two ninety-seven"
     }
    ],
    "tag": "Alexandria · 272 AD"
@@ -638,7 +634,7 @@
       "q": "Pompey's Pillar Alexandria",
       "pick": 3
      },
-     "at": 8.0
+     "on": "Many historians now"
     }
    ],
    "chapter": {
@@ -662,7 +658,7 @@
       "q": "papyrus plant",
       "pick": 0
      },
-     "at": 5.2
+     "on": "Without money"
     }
    ]
   },
@@ -682,7 +678,7 @@
       "pick": 0,
       "file": "File:Head of Ptolemy VIII.jpg"
      },
-     "at": 6.4
+     "on": "one expelled"
     }
    ]
   },
@@ -701,7 +697,7 @@
       "q": "Bibliotheca Alexandrina interior reading room",
       "pick": 0
      },
-     "at": 6.2,
+     "on": "If you like",
      "alt": [
       {
        "src": "commons",
