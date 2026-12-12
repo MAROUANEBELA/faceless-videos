@@ -13,8 +13,8 @@
    "text": "Who did it?",
    "faces": [
     2,
-    38,
-    43
+    37,
+    42
    ]
   },
   {
@@ -188,25 +188,10 @@
     {
      "v": {
       "src": "commons",
-      "q": "Alexandria Egypt ancient plan",
-      "pick": 0
-     },
-     "at": 5.2,
-     "alt": [
-      {
-       "src": "commons",
-       "q": "ancient Alexandria map",
-       "pick": 0
-      }
-     ]
-    },
-    {
-     "v": {
-      "src": "commons",
       "q": "Apollo and the Muses painting",
-      "pick": 0
+      "pick": 4
      },
-     "at": 9.8,
+     "at": 8.2,
      "alt": [
       {
        "src": "commons",
@@ -251,7 +236,7 @@
      "v": {
       "src": "commons",
       "q": "ancient Greek merchant ship",
-      "pick": 0
+      "pick": 2
      },
      "at": 5.0,
      "alt": [
@@ -265,14 +250,14 @@
     {
      "v": {
       "src": "commons",
-      "q": "scribe copying manuscript",
+      "q": "Egyptian scribe papyrus",
       "pick": 0
      },
      "at": 10.6,
      "alt": [
       {
        "src": "commons",
-       "q": "Seated Scribe",
+       "q": "The Scribe at Work",
        "pick": 0
       }
      ]
@@ -331,14 +316,14 @@
     {
      "v": {
       "src": "commons",
-      "q": "ancient library scrolls shelves",
+      "q": "Library of Celsus Ephesus",
       "pick": 0
      },
      "at": 7.0,
      "alt": [
       {
        "src": "commons",
-       "q": "Library Celsus Ephesus",
+       "q": "ancient library",
        "pick": 0
       }
      ]
@@ -355,7 +340,7 @@
    "v": {
     "src": "commons",
     "q": "Alexandria Kom el-Dikka Roman theatre",
-    "pick": 0
+    "pick": 1
    },
    "alt": [
     {
@@ -411,14 +396,14 @@
    "say": "The philosopher Seneca says forty thousand scrolls burned. But many historians think those were books stored in warehouses near the docks, not the library itself.",
    "v": {
     "src": "commons",
-    "q": "ancient Alexandria harbor port",
-    "pick": 0
+    "q": "Pharos Alexandria",
+    "pick": 1
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Pharos Alexandria",
-     "pick": 2
+     "q": "ancient Alexandria harbor port",
+     "pick": 0
     }
    ],
    "cuts": [
@@ -426,7 +411,7 @@
      "v": {
       "src": "commons",
       "q": "papyrus scrolls stored",
-      "pick": 0
+      "pick": 1
      },
      "at": 5.2,
      "alt": [
@@ -488,14 +473,19 @@
     {
      "v": {
       "src": "commons",
-      "q": "Theophilus of Alexandria",
+      "q": "Alexandrian World Chronicle Theophilus",
       "pick": 0
      },
      "at": 5.4,
      "alt": [
       {
        "src": "commons",
-       "q": "Coptic Pope Theophilus",
+       "q": "Theophilus of Alexandria Serapeum",
+       "pick": 0
+      },
+      {
+       "src": "commons",
+       "q": "Destruction of the Serapeum",
        "pick": 0
       }
      ]
@@ -504,7 +494,7 @@
      "v": {
       "src": "commons",
       "q": "Pompey's Pillar Alexandria",
-      "pick": 0
+      "pick": 2
      },
      "at": 10.8
     }
@@ -530,7 +520,7 @@
      "v": {
       "src": "commons",
       "q": "Arab conquest of Egypt",
-      "pick": 0
+      "pick": 4
      },
      "at": 6.0,
      "alt": [
@@ -557,9 +547,10 @@
    "say": "So who did the real damage? The quietest suspect of all. In a hundred and forty-five B.C., Ptolemy the Eighth expelled Alexandria's foreign scholars, and many fled. Many historians see this as the most probable start of the decline.",
    "v": {
     "src": "commons",
-    "q": "Ptolemy VIII",
-    "pick": 2,
-    "id": "ptolemy8"
+    "q": "Head of Ptolemy VIII",
+    "pick": 0,
+    "id": "ptolemy8",
+    "file": "File:Head of Ptolemy VIII.jpg"
    },
    "alt": [],
    "cuts": [
@@ -590,7 +581,7 @@
    "say": "Think about what that means. A library is not a building. It is people. When the scholars left, the heart left with them.",
    "v": {
     "src": "commons",
-    "q": "ancient scholars manuscript Alexandria",
+    "q": "Euclid of Alexandria",
     "pick": 0
    },
    "alt": [
@@ -605,7 +596,7 @@
      "v": {
       "src": "commons",
       "q": "Alexandria ruins",
-      "pick": 2
+      "pick": 3
      },
      "at": 4.4
     }
@@ -624,7 +615,7 @@
      "v": {
       "src": "commons",
       "q": "Diocletian bust",
-      "pick": 0,
+      "pick": 1,
       "id": "dio"
      },
      "at": 8.6
@@ -650,17 +641,10 @@
     {
      "v": {
       "src": "commons",
-      "q": "Catacombs of Kom el Shoqafa",
-      "pick": 0
+      "q": "Pompey's Pillar Alexandria",
+      "pick": 3
      },
-     "at": 8.0,
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Alexandria Egypt ruins",
-       "pick": 3
-      }
-     ]
+     "at": 8.0
     }
    ],
    "chapter": {
@@ -673,8 +657,8 @@
    "say": "Papyrus scrolls only survive if someone keeps recopying them. Without money and scholars, a library doesn't have to burn. It simply fades.",
    "v": {
     "src": "commons",
-    "q": "papyrus close up",
-    "pick": 0
+    "q": "papyrus scroll",
+    "pick": 3
    },
    "alt": [],
    "cuts": [
@@ -693,23 +677,18 @@
    "v": {
     "src": "video",
     "q": "candle burning dark",
-    "pick": 0
+    "pick": 1
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Roman oil lamp",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
-      "q": "Roman oil lamp",
-      "pick": 0
+      "q": "Head of Ptolemy VIII",
+      "pick": 0,
+      "file": "File:Head of Ptolemy VIII.jpg"
      },
-     "at": 6.2
+     "at": 6.4
     }
    ]
   },
