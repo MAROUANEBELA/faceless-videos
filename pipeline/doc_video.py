@@ -465,7 +465,7 @@ def main(doc_path):
             credits.append(f"- {a['title'].replace('File:', '')} — {a.get('artist', '') or 'unknown author'} ({a.get('license', '')}) {a.get('page', '')}")
     seen = set(); credits = [c for c in credits if not (c in seen or seen.add(c))]
     desc = [doc.get("title",""), "", doc.get("description", ""), "", "CHAPTERS"] + [f"{sec(s)} {n}" for s, n in chap] + ["", "SOURCES"] + [f"- {s}" for s in doc.get("sources", [])] + \
-           ["", "IMAGE CREDITS (Wikimedia Commons)"] + credits + ["", "Stock footage: Pexels (Pexels License).", doc.get("disclosure", "Narration is a synthetic voice. Script written and fact-checked by the channel; every claim is sourced above.")]
+           ["", "IMAGE CREDITS (Wikimedia Commons)"] + credits + ["", doc.get("disclosure", "Narration is a synthetic voice. Script written and fact-checked by the channel; every claim is sourced above.")]
     (out / f"{did}.txt").write_text("\n".join(desc))
     th = doc.get("thumb")
     if th:
