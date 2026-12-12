@@ -34,9 +34,19 @@ def _strip(s):
 
 
 # ---------------------------------------------------------------- Commons
-def commons_search(q, n=6):
+def commons_search(q, n=6, cat=None):
+    res = _commons_search(q, n, cat)
+    words = q.split()
+    while not res and len(words) > 2:
+        words = words[:-1]
+        res = _commons_search(" ".join(words), n, cat)
+    return res
+
+
+def _commons_search(q, n=6, cat=None):
+    search = f"{q} filetype:bitmap" + (f' incategory:"{cat}"' if cat else "")
     r = _get("https://commons.wikimedia.org/w/api.php", params={
-        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:bitmap",
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": search,
         "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
         "iiurlwidth": 640, "iiextmetadatafilter": "LicenseShortName|Artist|Credit|ObjectName|Copyrighted"})
     pages = (r.json().get("query") or {}).get("pages") or {}
@@ -75,12 +85,14 @@ def commons_full(title, width=2400):
 # ---------------------------------------------------------------- Pexels
 def pexels_video_search(q, n=6, min_dur=4):
     if not PEXELS:
-        return []
+        print("  PEXELS key missing"); return []
     r = _get("https://api.pexels.com/videos/search", headers={"Authorization": PEXELS},
-             params={"query": q, "per_page": 15, "orientation": "landscape", "size": "large"})
+             params={"query": q, "per_page": 15, "orientation": "landscape"})
+    vids = r.json().get("videos", [])
+    print(f"  pexels video '{q}': {len(vids)} results")
     out = []
-    for v in r.json().get("videos", []):
-        files = [f for f in v.get("video_files", []) if f.get("file_type") == "video/mp4" and 1200 <= (f.get("width") or 0) <= 1930]
+    for v in vids:
+        files = [f for f in v.get("video_files", []) if f.get("file_type") == "video/mp4" and 1200 <= (f.get("width") or 0) <= 2000]
         if not files or v.get("duration", 0) < min_dur:
             continue
         f = sorted(files, key=lambda f: -(f["width"]))[0]
@@ -129,7 +141,7 @@ def candidates(spec):
             if spec.get("file"):
                 f = commons_full(spec["file"], 640)
                 return [{"src": "commons", "title": spec["file"], "thumb": f["url"], "license": f["license"], "artist": f["artist"], "page": f["page"], "w": 0, "h": 0}]
-            return commons_search(q)
+            return commons_search(q, cat=spec.get('cat'))
         if s == "video":
             return pexels_video_search(q)
         if s == "photo":
@@ -188,7 +200,11 @@ def resolve_shot(i, shot):
     return None, seen
 
 
-def contact_sheets(doc_id, shots, seen_all, outdir, per_sheet=6):
+def shot_specs(shot):
+    return [shot["v"]] + shot.get("alt", [])
+
+
+def contact_sheets(doc_id, shots, seen_all, outdir, chosen_spec, per_sheet=6):
     """Visual review: each row = one shot, candidates numbered; chosen one outlined."""
     TW, TH = 330, 186
     paths = []
@@ -204,21 +220,25 @@ def contact_sheets(doc_id, shots, seen_all, outdir, per_sheet=6):
         for r, i in enumerate(rows):
             y = 8 + r * (TH + 70)
             shot = shots[i]
-            d.text((8, y), f"#{i}  {shot['v'].get('src')}:{shot['v'].get('q', shot['v'].get('file', ''))[:60]}   | say: {shot['say'][:70]}", font=fontb, fill=(255, 190, 70))
-            spec, cs = seen_all[i][0] if seen_all[i] else (None, [])
-            for k, c in enumerate(cs[:6]):
-                x = 8 + k * (TW + 8)
+            d.text((8, y), f"#{i}  A={shot['v'].get('src')}:{shot['v'].get('q', '')[:40]}  | {'  '.join('BCD'[n] + '=' + a.get('src') + ':' + a.get('q', '')[:25] for n, a in enumerate(shot.get('alt', [])))}   | {shot['say'][:50]}", font=fontb, fill=(255, 190, 70))
+            allc = []
+            for spec, cs in (seen_all[i] or []):
+                for k, c in enumerate(cs[:(3 if len(seen_all[i]) > 1 else 6)]):
+                    allc.append((spec, k, c, k == min(spec.get("pick", 0), len(cs) - 1) and spec is chosen_spec[i]))
+            for j, (spec, k, c, is_pick) in enumerate(allc[:6]):
+                x = 8 + j * (TW + 8)
                 try:
                     if c.get("thumb"):
                         im = Image.open(io.BytesIO(_get(c["thumb"]).content)).convert("RGB"); im.thumbnail((TW, TH))
                         sheet.paste(im, (x + (TW - im.width) // 2, y + 28 + (TH - im.height) // 2))
                 except Exception:
                     d.text((x + 10, y + 100), "thumb failed", font=font, fill=(200, 80, 80))
-                col = (80, 220, 120) if k == min(spec.get("pick", 0), len(cs) - 1) else (200, 200, 200)
-                d.rectangle([x, y + 28, x + TW, y + 28 + TH], outline=col, width=3 if col[0] == 80 else 1)
-                d.text((x + 6, y + 30), str(k), font=fontb, fill=col)
-                d.text((x, y + 28 + TH + 4), (c["title"].replace("File:", "")[:44]), font=font, fill=(210, 210, 210))
-                d.text((x, y + 28 + TH + 24), (c.get("license", "") + " | " + c.get("artist", ""))[:46], font=font, fill=(140, 140, 150))
+                col = (80, 220, 120) if is_pick else (200, 200, 200)
+                d.rectangle([x, y + 28, x + TW, y + 28 + TH], outline=col, width=4 if is_pick else 1)
+                lab = f"{'ABCD'[min(3, shot_specs(shot).index(spec) if spec in shot_specs(shot) else 0)]}{k}"
+                d.text((x + 6, y + 30), lab, font=fontb, fill=col)
+                d.text((x, y + 28 + TH + 4), (c["title"].replace("File:", "")[:32]), font=font, fill=(210, 210, 210))
+                d.text((x, y + 28 + TH + 24), (c.get("license", "")[:14] + " | " + c.get("artist", ""))[:34], font=font, fill=(140, 140, 150))
         p = pathlib.Path(outdir) / f"{doc_id}_sheet{s0 // per_sheet + 1}.jpg"
         sheet.save(p, quality=82); paths.append(str(p))
     return paths

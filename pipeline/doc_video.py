@@ -195,9 +195,12 @@ class Still:
         h, w = im.shape[:2]
         if max(h, w) > 2800:
             k = 2800 / max(h, w); im = cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA); h, w = im.shape[:2]
+        if w / h < 1.45:  # portrait / squarish: frame it on a blurred, darkened copy of itself
+            im = self.framed(im); h, w = im.shape[:2]; idx = 0 if idx % 2 == 0 else 2
         self.im, self.w, self.h = im, w, h
         self.s0 = max(W / w, H / h)
         self.kind = idx % 4
+        if getattr(self, 'is_framed', False): pass
         tall = (h * self.s0) / H > 1.5
         wide = (w * self.s0) / W > 1.5
         rng = np.random.default_rng(idx * 7 + 1)
@@ -207,6 +210,24 @@ class Still:
             self.kind = 11
         self.sign = 1 if idx % 2 == 0 else -1
         self.ox, self.oy = rng.uniform(-0.12, 0.12), rng.uniform(-0.1, 0.1)
+
+    @staticmethod
+    def framed(im):
+        h, w = im.shape[:2]
+        s = max(W / w, H / h)
+        bg = cv2.resize(im, (int(w * s) + 2, int(h * s) + 2), interpolation=cv2.INTER_AREA)
+        y0, x0 = (bg.shape[0] - H) // 2, (bg.shape[1] - W) // 2
+        bg = bg[y0:y0 + H, x0:x0 + W]
+        bg = cv2.GaussianBlur(bg, (0, 0), 38); bg = (bg * 0.38).astype(np.uint8)
+        fh = int(H * 0.86); fw = int(w * fh / h)
+        if fw > W * 0.8:
+            fw = int(W * 0.8); fh = int(h * fw / w)
+        fg = cv2.resize(im, (fw, fh), interpolation=cv2.INTER_AREA)
+        x, y = (W - fw) // 2, (H - fh) // 2
+        sh = np.zeros((H, W), np.float32); sh[y:y + fh, x:x + fw] = 1; sh = cv2.GaussianBlur(sh, (0, 0), 22)
+        bg = (bg * (1 - 0.55 * sh[:, :, None])).astype(np.uint8)
+        bg[y:y + fh, x:x + fw] = fg
+        return bg
 
     def frame(self, lt, dur):
         p = smooth(min(1.0, max(0.0, lt / max(dur, 0.1))))
@@ -313,7 +334,7 @@ def main(doc_path):
             nxt = next((x for x in assets if x), None); assets[i] = dict(nxt, reused=True) if nxt else None
     if not OFFLINE:
         try:
-            sheets = A.contact_sheets(did, shots, seen_all, out)
+            sheets = A.contact_sheets(did, shots, seen_all, out, [(a or {}).get("spec") for a in assets])
             print("sheets:", sheets)
         except Exception as e:
             print("contact sheet failed", e)
