@@ -428,11 +428,11 @@ def main(doc_path):
     shade[:260] *= (1 - 0.28 * (1 - np.linspace(0, 1, 260) ** 1.0))[:, None, None]
     shade8 = (shade * 255).astype(np.uint8)
 
-    grade = doc.get("grade", "eq=contrast=1.06:saturation=0.9:gamma=0.97,colorbalance=rs=.03:bs=-.04:rm=.03:bm=-.03:rh=.05:bh=-.05,vignette=PI/4.6,noise=alls=6:allf=t")
+    grade = doc.get("grade", "eq=contrast=1.06:saturation=0.9:gamma=0.97,colorbalance=rs=.03:bs=-.04:rm=.03:bm=-.03:rh=.05:bh=-.05,vignette=PI/4.6,noise=alls=3:allf=t")
     vid = work / "video_raw.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-i", mixwav, "-vf", grade + ",format=yuv420p", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000",
-                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
                            "-movflags", "+faststart", str(work / "final.mp4.tmp.mp4")], stdin=subprocess.PIPE)
     nframes = int(total * FPS)
     starts_v = np.array(vs)

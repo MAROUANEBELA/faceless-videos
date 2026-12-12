@@ -1,5 +1,5 @@
 """Narration (Edge neural TTS per shot), procedural ambient score, SFX, ducking + mix."""
-import os, sys, subprocess, pathlib, asyncio
+import os, sys, time, subprocess, pathlib, asyncio
 import numpy as np
 from scipy.signal import butter, sosfilt, oaconvolve
 from scipy.ndimage import uniform_filter1d
@@ -26,11 +26,12 @@ def narrate(shots, voice, rate, workdir):
         mp3 = str(pathlib.Path(workdir) / f"vo{i:03d}.mp3")
         words = []
         ok = False
-        for attempt in range(3):
+        voices = [voice] * 6 + ["en-US-AndrewNeural"] * 2
+        for attempt, vname in enumerate(voices):
             words = []
             try:
                 async def go():
-                    c = edge_tts.Communicate(sh["say"], voice, rate=rate, boundary="WordBoundary")
+                    c = edge_tts.Communicate(sh["say"], vname, rate=rate, boundary="WordBoundary")
                     with open(mp3, "wb") as f:
                         async for ch in c.stream():
                             if ch["type"] == "audio":
@@ -40,9 +41,13 @@ def narrate(shots, voice, rate, workdir):
                                 words.append([s, s + ch["duration"] / 1e7, ch["text"]])
                 asyncio.run(go())
                 if os.path.getsize(mp3) > 2000:
-                    ok = True; break
+                    ok = True
+                    if vname != voice: print("shot", i, "used fallback voice", vname)
+                    break
             except Exception as e:
-                print("tts retry", i, type(e).__name__, e)
+                print("tts retry", i, attempt, type(e).__name__)
+                time.sleep(2.5 * (attempt + 1))
+        time.sleep(0.6)
         if ok:
             x = load_audio(mp3)
             # trim leading/trailing near-silence but keep a natural breath
@@ -57,6 +62,14 @@ def narrate(shots, voice, rate, workdir):
             n = max(1, len(sh["say"].split()))
             x = np.zeros(int(n * 0.38 * SR), dtype=np.float32)
         dur = len(x) / SR
+        toks = sh["say"].split()
+        if words and len(words) == len(toks):
+            words = [[a, b, t] for (a, b, _), t in zip(words, toks)]
+        elif words:
+            t0, t1 = words[0][0], words[-1][1]; L = sum(len(t) + 1 for t in toks); c = 0; nw = []
+            for t in toks:
+                nw.append([t0 + (t1 - t0) * c / L, t0 + (t1 - t0) * (c + len(t)) / L, t]); c += len(t) + 1
+            words = nw
         if not words:  # proportional timing by characters
             ws = sh["say"].split(); L = sum(len(w) + 1 for w in ws); c = 0; words = []
             for w in ws:
