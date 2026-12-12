@@ -8,17 +8,30 @@ cfg = json.load(open("study/queries.json"))
 today = datetime.date.today()
 
 def search(q):
-    opts = {"quiet": True, "no_warnings": True, "skip_download": True, "ignoreerrors": True, "extractor_args": {"youtube": {"player_client": ["web"]}}}
+    opts = {"quiet": True, "no_warnings": True, "skip_download": True, "ignoreerrors": True, "extract_flat": "in_playlist"}
     out, err = [], None
     try:
         with yt_dlp.YoutubeDL(opts) as ydl:
             info = ydl.extract_info(f"ytsearch{N}:{q}", download=False)
         for e in (info or {}).get("entries", []) or []:
             if not e: continue
-            out.append({k: e.get(k) for k in ("id", "title", "channel", "channel_follower_count", "view_count", "duration", "upload_date", "like_count")})
+            out.append({"id": e.get("id"), "title": e.get("title"), "channel": e.get("channel") or e.get("uploader"), "channel_follower_count": e.get("channel_follower_count"),
+                        "view_count": e.get("view_count"), "duration": e.get("duration"), "upload_date": e.get("upload_date"), "like_count": e.get("like_count")})
     except Exception as ex:
         err = str(ex)[:200]
     return out, err
+
+enrich_fail = {"n": 0, "ok": 0}
+def enrich(v):
+    """best effort: full extraction for subs + upload date; skipped if it keeps failing"""
+    if enrich_fail["n"] >= 15 and enrich_fail["ok"] == 0: return
+    try:
+        with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True, "ignoreerrors": False}) as ydl:
+            e = ydl.extract_info("https://www.youtube.com/watch?v=" + v["id"], download=False)
+        v["channel_follower_count"] = e.get("channel_follower_count"); v["upload_date"] = e.get("upload_date"); v["like_count"] = e.get("like_count")
+        enrich_fail["ok"] += 1
+    except Exception:
+        enrich_fail["n"] += 1
 
 def autocomplete(q):
     try:
@@ -64,6 +77,12 @@ with cf.ThreadPoolExecutor(max_workers=6) as ex:
     for r in ex.map(run, jobs):
         results.append(r); print(r["kind"], r["query"], r["error"], r["metrics"].get("n"), flush=True)
 
+cand = [v for r in results for v in r["videos"] if (v.get("duration") or 0) >= 240 and (v.get("view_count") or 0) >= 50000]
+print("enriching", len(cand), flush=True)
+with cf.ThreadPoolExecutor(max_workers=8) as ex:
+    list(ex.map(enrich, cand))
+print("enrich ok/fail", enrich_fail, flush=True)
+for r in results: r["metrics"] = metrics(r["videos"])
 import os
 os.makedirs("out_study", exist_ok=True)
 json.dump(results, open("out_study/study.json", "w"), ensure_ascii=False, indent=1)

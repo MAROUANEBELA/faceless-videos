@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q yt-dlp
+      - run: pip install -q -U --pre "yt-dlp[default]"
       - name: Run study
         run: python study/niche_study.py 2>&1 | tee study_run.log
       - name: Publish to the "study" release
