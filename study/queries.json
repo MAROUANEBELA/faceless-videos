@@ -1,224 +1,54 @@
 {
- "niches": {
-  "history_myths": [
-   "history myths debunked",
-   "what really happened in history",
-   "common history misconceptions"
+ "niches": {},
+ "topics": {
+  "history": [
+   "bronze age collapse explained",
+   "what really happened to the Maya civilization",
+   "who really built Stonehenge",
+   "the real story of the Trojan War",
+   "why did the Mongol Empire collapse",
+   "the truth about Cleopatra",
+   "what happened to the Library of Alexandria",
+   "what happened to the lost colony of Roanoke",
+   "last day of Pompeii what happened",
+   "how the Black Death really spread",
+   "Gobekli Tepe explained",
+   "how were ancient Egyptian mummies made"
   ],
-  "ancient_mysteries": [
-   "ancient mysteries explained",
-   "unsolved historical mysteries",
-   "lost civilizations what happened"
+  "geography": [
+   "why is Russia so big",
+   "why is Japan so rich",
+   "how did Singapore become rich",
+   "why does Switzerland have four languages",
+   "why is Greenland so big on maps",
+   "why is Afghanistan so hard to conquer",
+   "why is Turkey strategically important",
+   "why does India have so many languages",
+   "why does the Panama Canal matter",
+   "why is Egypt only along the Nile"
   ],
-  "dark_history": [
-   "dark history of famous event",
-   "disturbing history facts",
-   "history untold true story"
+  "physics": [
+   "why can't we go faster than light",
+   "how does a black hole work",
+   "what is entropy explained",
+   "double slit experiment explained",
+   "why is the sky blue explained",
+   "what is dark matter",
+   "time dilation explained",
+   "Schrodinger's cat explained",
+   "what is quantum entanglement"
   ],
-  "military_history": [
-   "battle that changed history explained",
-   "military history documentary",
-   "how the war was won explained"
-  ],
-  "biographies": [
-   "life of famous historical figure documentary",
-   "rise and fall of emperor",
-   "untold story of famous person"
-  ],
-  "mythology_folklore": [
-   "greek mythology explained",
-   "norse mythology stories",
-   "myths and legends origins"
-  ],
-  "science_myths": [
-   "science myths debunked",
-   "common science misconceptions explained",
-   "things you were taught wrong science"
-  ],
-  "space_astronomy": [
-   "space facts explained",
-   "universe mysteries documentary",
-   "black holes explained"
-  ],
-  "physics_explained": [
-   "physics explained simply",
-   "how does it work physics",
-   "quantum mechanics explained"
-  ],
-  "engineering_explained": [
-   "how does electricity work explained",
-   "engineering explained how it works",
-   "electrical engineering concepts explained"
-  ],
-  "how_things_work_tech": [
-   "how technology works explained",
-   "how does the internet work",
-   "how computer chips are made"
-  ],
-  "ai_tools": [
-   "best ai tools",
-   "ai tools tutorial step by step",
-   "how to use chatgpt tutorial"
-  ],
-  "software_tutorials": [
-   "tutorial for beginners screen recording",
-   "how to use excel tutorial",
-   "python tutorial for beginners"
-  ],
-  "geography_countries": [
-   "countries comparison explained",
-   "geography now country explained",
-   "why is this country so rich or poor"
-  ],
-  "economics_explained": [
-   "economics explained simply",
-   "how does inflation work",
-   "why economies collapse"
-  ],
-  "business_case_studies": [
-   "how company went bankrupt",
-   "business case study rise and fall",
-   "how brand became huge"
-  ],
-  "personal_finance": [
-   "personal finance for beginners",
-   "how to save money tips",
-   "investing explained for beginners"
-  ],
-  "true_crime": [
-   "true crime documentary case",
-   "unsolved murder mystery case",
-   "cold case solved story"
-  ],
-  "psychology_facts": [
-   "psychology facts about human behavior",
-   "dark psychology explained",
-   "cognitive biases explained"
-  ],
-  "philosophy_stoicism": [
-   "stoicism explained",
-   "philosophy for life explained",
-   "marcus aurelius lessons"
-  ],
-  "self_improvement": [
-   "self improvement habits",
-   "how to be productive",
-   "how to build discipline"
-  ],
-  "health_facts": [
-   "health myths debunked",
-   "nutrition facts explained",
-   "sleep science explained"
-  ],
-  "nature_animals": [
-   "animal facts documentary",
-   "strange animals explained",
-   "deep sea creatures documentary"
-  ],
-  "disasters_engineering_failures": [
-   "engineering disaster explained",
-   "what went wrong disaster documentary",
-   "plane crash investigation explained"
-  ],
-  "megaprojects_architecture": [
-   "megaprojects explained",
-   "biggest construction projects documentary",
-   "how skyscrapers are built"
-  ],
-  "cars_vehicles": [
-   "history of car brand documentary",
-   "how engines work explained",
-   "why this car failed"
-  ],
-  "gaming_lore": [
-   "video game lore explained",
-   "game story explained",
-   "history of gaming company"
-  ],
-  "movie_tv_explained": [
-   "movie ending explained",
-   "tv series explained recap",
-   "film analysis video essay"
-  ],
-  "top10_lists": [
-   "top 10 facts you didn't know",
-   "top 10 mysteries",
-   "top 10 scariest"
-  ],
-  "book_summaries": [
-   "book summary animated",
-   "book summary lessons",
-   "best books explained"
-  ],
-  "language_learning": [
-   "learn english vocabulary",
-   "english speaking practice",
-   "learn language fast"
-  ],
-  "islamic_religion_stories": [
-   "stories of the prophets",
-   "islamic history explained",
-   "life of companions documentary"
-  ],
-  "motivation": [
-   "motivational video",
-   "motivation speech success",
-   "never give up motivation"
-  ],
-  "cooking_recipes": [
-   "easy recipes",
-   "street food recipe",
-   "cooking tutorial"
-  ],
-  "diy_electronics": [
-   "diy electronics project",
-   "arduino project tutorial",
-   "homemade gadget build"
-  ],
-  "travel_guides": [
-   "travel guide to country",
-   "things to do in city travel guide",
-   "hidden gems travel"
-  ],
-  "sports_facts": [
-   "football history documentary",
-   "greatest sports moments explained",
-   "sports stats explained"
-  ],
-  "product_reviews_tech": [
-   "best budget phone review",
-   "laptop comparison",
-   "tech gadgets worth buying"
-  ],
-  "relaxing_ambient": [
-   "relaxing sleep music",
-   "rain sounds for sleeping",
-   "study music ambient"
-  ],
-  "conspiracy_debunks": [
-   "conspiracy theories debunked",
-   "mandela effect explained",
-   "moon landing hoax debunked"
-  ],
-  "kids_stories": [
-   "bedtime stories for kids",
-   "kids story animated",
-   "fairy tales for children"
+  "engineering": [
+   "how does the electric grid work",
+   "how do transformers work",
+   "why do power grids blackout",
+   "how does a nuclear power plant work",
+   "how do solar panels work",
+   "how do batteries work explained",
+   "how does an electric motor work",
+   "how do semiconductors work",
+   "how does 5G work",
+   "how does a lightning rod work"
   ]
- },
- "topics": [
-  "did Nero really fiddle while Rome burned",
-  "did Marie Antoinette really say let them eat cake",
-  "were the pyramids built by slaves",
-  "were the dark ages really dark",
-  "did medieval people think the earth was flat",
-  "was Napoleon actually short",
-  "were Salem witches burned",
-  "did Caligula make his horse a consul",
-  "tutankhamun curse real",
-  "why did the Roman Empire really fall",
-  "did Vikings wear horned helmets",
-  "what happened to the lost colony of Roanoke",
-  "who destroyed the library of alexandria"
- ]
+ }
 }

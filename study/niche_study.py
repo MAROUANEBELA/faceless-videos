@@ -69,7 +69,8 @@ def metrics(vids):
 jobs = []
 for niche, qs in cfg["niches"].items():
     for q in qs: jobs.append(("niche", niche, q))
-for t in cfg["topics"]: jobs.append(("topic", "topic", t))
+for g, ts in cfg["topics"].items():
+    for t in ts: jobs.append(("topic", g, t))
 
 results = []
 def run(j):
@@ -83,8 +84,13 @@ with cf.ThreadPoolExecutor(max_workers=6) as ex:
 
 cids = sorted({v["channel_id"] for r in results for v in r["videos"] if v.get("channel_id") and (v.get("duration") or 0) >= 240})
 print("channels to look up", len(cids), flush=True)
-with cf.ThreadPoolExecutor(max_workers=8) as ex:
+with cf.ThreadPoolExecutor(max_workers=4) as ex:
     list(ex.map(channel_subs, cids))
+retry = [c for c in cids if subs_cache.get(c) is None]
+print("retrying", len(retry), flush=True)
+for c in retry: subs_cache.pop(c, None)
+with cf.ThreadPoolExecutor(max_workers=2) as ex:
+    list(ex.map(channel_subs, retry))
 print("subs lookups ok/fail", enrich_fail, flush=True)
 for r in results:
     for v in r["videos"]:
@@ -108,11 +114,11 @@ for niche in cfg["niches"]:
     sw20 = [v for v in vs if v.get("channel_follower_count") is not None and v["channel_follower_count"] < 20000 and v["view_count"] >= 50000]
     rows.append((len(sw20)/len(vs), f"| {niche} | {len(vs)} | {int(statistics.median(views))} | {sum(x>=100000 for x in views)/len(views):.2f} | {len(sw)} | {len(sw20)/len(vs):.2f} |"))
 md += [r[1] for r in sorted(rows, key=lambda x: -x[0])]
-md += ["", "## Topic level", "| topic | n | median views | share >=100k | 5M+ videos | small wins | older than 2y | autocomplete hits |", "|---|---|---|---|---|---|---|---|"]
-for r in results:
-    if r["kind"] != "topic": continue
-    m = r["metrics"]
-    if not m.get("n"): md.append(f"| {r['query']} | 0 | err {r['error']} | | | | | |"); continue
-    md.append(f"| {r['query']} | {m['n']} | {m['median_views']} | {m['share_ge_100k']} | {m['n_ge_5M']} | {m['small_channel_wins']} | {m['share_older_2y']} | {len([a for a in r['autocomplete'] if not a.startswith('ERR')])} |")
+md += ["", "## Topic level (sorted by median views)", "| group | topic | n | median views | share >=100k | 5M+ videos | small wins | autocomplete | best small-channel example |", "|---|---|---|---|---|---|---|---|---|"]
+trs = [r for r in results if r["kind"] == "topic" and r["metrics"].get("n")]
+for r in sorted(trs, key=lambda r: -r["metrics"]["median_views"]):
+    m = r["metrics"]; ex_ = m["small_examples"][0] if m["small_examples"] else None
+    exs = f"{ex_['views']} views, {ex_['subs']} subs ({ex_['ch']})" if ex_ else "-"
+    md.append(f"| {r['group']} | {r['query']} | {m['n']} | {m['median_views']} | {m['share_ge_100k']} | {m['n_ge_5M']} | {m['small_channel_wins']} | {len([a for a in r['autocomplete'] if not a.startswith('ERR')])} | {exs} |")
 open("out_study/report.md", "w").write("\n".join(md))
 print("\n".join(md))
