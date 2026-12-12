@@ -3,7 +3,7 @@ Outputs out_study/study.json and out_study/report.md"""
 import json, statistics, sys, time, subprocess, urllib.parse, urllib.request, datetime, concurrent.futures as cf
 import yt_dlp
 
-N = 20
+N = 15
 cfg = json.load(open("study/queries.json"))
 today = datetime.date.today()
 
@@ -60,7 +60,7 @@ def run(j):
     vids, err = search(q)
     return {"kind": kind, "group": grp, "query": q, "error": err, "metrics": metrics(vids), "videos": vids, "autocomplete": autocomplete(q)}
 
-with cf.ThreadPoolExecutor(max_workers=3) as ex:
+with cf.ThreadPoolExecutor(max_workers=6) as ex:
     for r in ex.map(run, jobs):
         results.append(r); print(r["kind"], r["query"], r["error"], r["metrics"].get("n"), flush=True)
 
@@ -73,13 +73,15 @@ md = ["# Briefwolf demand study", f"date: {today}", ""]
 md.append("## Niche level (all long-form results of the niche queries pooled)")
 md.append("| niche | videos | median views | share >=100k | small-channel wins (<50k subs, >=50k views) | share of results from <20k-sub channels with >=50k views |")
 md.append("|---|---|---|---|---|---|")
+rows = []
 for niche in cfg["niches"]:
     vs = [v for r in results if r["group"] == niche for v in r["videos"] if (v.get("duration") or 0) >= 240 and v.get("view_count") is not None]
-    if not vs: md.append(f"| {niche} | 0 | - | - | - | - |"); continue
+    if not vs: rows.append((-1, f"| {niche} | 0 | - | - | - | - |")); continue
     views = [v["view_count"] for v in vs]
     sw = [v for v in vs if v.get("channel_follower_count") is not None and v["channel_follower_count"] < 50000 and v["view_count"] >= 50000]
     sw20 = [v for v in vs if v.get("channel_follower_count") is not None and v["channel_follower_count"] < 20000 and v["view_count"] >= 50000]
-    md.append(f"| {niche} | {len(vs)} | {int(statistics.median(views))} | {sum(x>=100000 for x in views)/len(views):.2f} | {len(sw)} | {len(sw20)/len(vs):.2f} |")
+    rows.append((len(sw20)/len(vs), f"| {niche} | {len(vs)} | {int(statistics.median(views))} | {sum(x>=100000 for x in views)/len(views):.2f} | {len(sw)} | {len(sw20)/len(vs):.2f} |"))
+md += [r[1] for r in sorted(rows, key=lambda x: -x[0])]
 md += ["", "## Topic level", "| topic | n | median views | share >=100k | 5M+ videos | small wins | older than 2y | autocomplete hits |", "|---|---|---|---|---|---|---|---|"]
 for r in results:
     if r["kind"] != "topic": continue
