@@ -7,8 +7,13 @@
  "rate": "-3%",
  "captions": true,
  "thumb": {
-  "shot": 1,
-  "text": "NOT ONE|FIRE"
+  "shot": 0,
+  "text": "NOT ONE|FIRE",
+  "col": [
+   255,
+   205,
+   60
+  ]
  },
  "description": "The story says the greatest library of the ancient world burned in a single night. Historians say the truth is stranger: a slow decline with a long list of suspects. We follow the evidence from the library's founding under the Ptolemies to the legends that grew up around its end.",
  "sources": [
