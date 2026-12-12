@@ -522,6 +522,11 @@ def make_thumb2(assets, th, path):
     Wt, Ht = 1280, 720
     bg = _cover(_asset_img(assets[th["bg"]]), Wt, Ht, 0.5, th.get("bgfy", 0.4)).filter(ImageFilter.GaussianBlur(th.get("blur", 3)))
     bg = Image.fromarray((np.array(bg).astype(np.float32) * th.get("dark", 0.42)).astype(np.uint8))
+    if th.get("glow", True):  # warm firelight from below: gives the dark archive picture some heat
+        yy = np.linspace(0, 1, Ht)[:, None, None]; xx = np.linspace(-1, 1, Wt)[None, :, None]
+        m = np.clip((yy - 0.35) / 0.65, 0, 1) ** 1.6 * np.clip(1.15 - 0.55 * np.abs(xx), 0, 1)
+        arr = np.array(bg).astype(np.float32) + m * np.array([255, 105, 25], np.float32) * 0.55
+        bg = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
     d = ImageDraw.Draw(bg)
     YEL, WHT, RED = (255, 205, 60), (255, 255, 255), (232, 52, 44)
     lay = th.get("layout", "lineup")
@@ -552,10 +557,12 @@ def make_thumb2(assets, th, path):
         c4 = card.convert("RGBA").rotate(-2, expand=True, resample=Image.BICUBIC)
         bg.paste(sh, (fx - 30, 30 - 30 + 10), sh); bg.paste(c4, (fx, 20), c4)
         d = ImageDraw.Draw(bg)
-        fnt = font(F_MONT, th.get("size", 150), "Black")
-        y = th.get("ty", 150)
-        for k, l in enumerate(th["text"].upper().split("|")):
-            _stroke_text(d, (fx + pw + 70, y), l, fnt, WHT if k == 0 else YEL, 11); y += int(th.get("size", 150) * 1.08)
+        tx = fx + pw + 64; room = Wt - tx - 34; lines = th["text"].upper().split("|"); sz = th.get("size", 150)
+        while sz > 60 and max(d.textbbox((0, 0), l, font=font(F_MONT, sz, "Black"))[2] for l in lines) + 24 > room:
+            sz -= 4
+        fnt = font(F_MONT, sz, "Black"); y = th.get("ty", 150)
+        for k, l in enumerate(lines):
+            _stroke_text(d, (tx, y), l, fnt, WHT if k == 0 else YEL, 10); y += int(sz * 1.1)
     bg.save(path)
 
 

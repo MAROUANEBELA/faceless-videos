@@ -1,7 +1,7 @@
 {
  "id": "alexandria-02",
  "active": true,
- "render": false,
+ "render": true,
  "title": "Who Really Destroyed the Library of Alexandria?",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "-3%",
@@ -251,7 +251,7 @@
      "v": {
       "src": "commons",
       "q": "Egyptian scribe papyrus",
-      "pick": 0
+      "pick": 5
      },
      "at": 10.6,
      "alt": [
@@ -317,7 +317,7 @@
      "v": {
       "src": "commons",
       "q": "Library of Celsus Ephesus",
-      "pick": 0
+      "pick": 1
      },
      "at": 7.0,
      "alt": [
@@ -581,16 +581,10 @@
    "say": "Think about what that means. A library is not a building. It is people. When the scholars left, the heart left with them.",
    "v": {
     "src": "commons",
-    "q": "Euclid of Alexandria",
-    "pick": 0
+    "q": "School of Athens Raphael",
+    "pick": 5
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "School of Athens Raphael",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
