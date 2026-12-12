@@ -32,13 +32,10 @@
    "say": "You've heard the story. The greatest library of the ancient world, burned to the ground in a single night. And with it, the knowledge of a whole civilization.",
    "v": {
     "src": "commons",
-    "q": "Library of Alexandria"
+    "q": "Library of Alexandria",
+    "pick": 2
    },
    "alt": [
-    {
-     "src": "commons",
-     "q": "Alexandria library fire"
-    },
     {
      "src": "video",
      "q": "fire flames dark"
@@ -49,13 +46,10 @@
    "say": "It is one of history's favorite tragedies. And according to the historians who study it, it is mostly wrong.",
    "v": {
     "src": "commons",
-    "q": "Library of Alexandria engraving"
+    "q": "Library of Alexandria",
+    "pick": 0
    },
    "alt": [
-    {
-     "src": "commons",
-     "q": "Bibliotheca Alexandrina ancient"
-    },
     {
      "src": "video",
      "q": "old library books"
@@ -71,7 +65,8 @@
    "alt": [
     {
      "src": "commons",
-     "q": "papyrus scroll"
+     "q": "papyrus scroll",
+     "pick": 1
     },
     {
      "src": "photo",
@@ -88,47 +83,38 @@
    "tag": "Egypt · c. 300 BC",
    "v": {
     "src": "commons",
-    "q": "Diadochi map"
+    "q": "Diadochi map",
+    "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Ptolemaic Kingdom map"
-    },
-    {
-     "src": "commons",
-     "q": "Alexandria ancient map"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "He wanted his new capital, Alexandria, to become the intellectual center of the Greek world.",
    "v": {
     "src": "commons",
-    "q": "Ptolemy I Soter"
+    "q": "Ptolemy I Soter",
+    "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Ptolemaic portrait"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "According to ancient sources, Ptolemy the First proposed the library, and his son built it as part of a research institute called the Mouseion, the house of the Muses. It's where we get the word museum.",
    "src": "World History Encyclopedia",
    "v": {
     "src": "commons",
-    "q": "Mouseion Alexandria"
+    "q": "Ancient Alexandria reconstruction",
+    "pick": 0
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Alexandria Hellenistic"
+     "q": "Alexandria Ptolemaic period",
+     "pick": 0
     },
     {
      "src": "commons",
-     "q": "Alexandria Egypt ancient"
+     "q": "Alexandria Hellenistic city painting",
+     "pick": 0
     }
    ]
   },
@@ -137,50 +123,32 @@
    "tag": "Eratosthenes · c. 240 BC",
    "v": {
     "src": "commons",
-    "q": "Eratosthenes"
+    "q": "Eratosthenes",
+    "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Eratosthenes statue"
-    },
-    {
-     "src": "commons",
-     "q": "ancient Greek scholar"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "And how do you fill a library? The Ptolemies were ruthless about it. Ancient writers say ships entering the harbor were searched for books. Any scroll found was seized and copied, and the owner got the copy back.",
    "v": {
     "src": "commons",
-    "q": "Pharos Alexandria"
+    "q": "Pharos Alexandria",
+    "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Alexandria harbour ancient"
-    },
-    {
-     "src": "video",
-     "q": "ancient ship sailing"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "Ptolemy the Third reportedly borrowed Athens' official copies of the great tragedies, put down a huge deposit of fifteen talents of silver, and then kept the originals.",
    "v": {
     "src": "commons",
-    "q": "Ptolemy III Euergetes"
+    "q": "Theatre of Dionysus Athens",
+    "pick": 1
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Greek tragedy theatre"
-    },
-    {
-     "src": "commons",
-     "q": "Theatre of Dionysus Athens"
+     "q": "Ptolemy III Euergetes",
+     "pick": 2
     }
    ]
   },
@@ -198,7 +166,8 @@
    "alt": [
     {
      "src": "commons",
-     "q": "papyrus roll"
+     "q": "papyrus roll",
+     "pick": 1
     },
     {
      "src": "video",
@@ -211,18 +180,10 @@
    "src": "World History Encyclopedia",
    "v": {
     "src": "commons",
-    "q": "Callimachus"
+    "q": "Callimachus",
+    "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "papyrus fragment Greek"
-    },
-    {
-     "src": "photo",
-     "q": "ancient papyrus"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "So what happened? Here's the thing: there is no single moment. Historian Roger Bagnall calls it \"a murder mystery with a number of suspects.\" Let's meet them.",
@@ -238,11 +199,8 @@
    "alt": [
     {
      "src": "commons",
-     "q": "Alexandria ruins"
-    },
-    {
-     "src": "video",
-     "q": "mystery fog ruins"
+     "q": "Alexandria ruins",
+     "pick": 0
     }
    ]
   },
@@ -251,18 +209,10 @@
    "tag": "Alexandria · 48 BC",
    "v": {
     "src": "commons",
-    "q": "Julius Caesar bust"
+    "q": "Julius Caesar bust",
+    "pick": 4
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Caesar Alexandria 48 BC"
-    },
-    {
-     "src": "commons",
-     "q": "Julius Caesar portrait"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "The philosopher Seneca says forty thousand scrolls burned. But many historians think those were books stored in warehouses near the docks, not the library itself.",
@@ -273,16 +223,18 @@
    },
    "v": {
     "src": "video",
-    "q": "burning ship"
+    "q": "burning ship fire sea"
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Alexandria fire ships"
+     "q": "Alexandrian War Caesar",
+     "pick": 0
     },
     {
-     "src": "video",
-     "q": "fire flames"
+     "src": "commons",
+     "q": "Roman trireme ship",
+     "pick": 0
     }
    ]
   },
@@ -290,16 +242,14 @@
    "say": "And the library clearly carried on. Mark Antony supposedly gave Cleopatra two hundred thousand scrolls from Pergamon to make up for it, though even that story is disputed.",
    "v": {
     "src": "commons",
-    "q": "Cleopatra Antony"
+    "q": "Meeting of Antony and Cleopatra Alma-Tadema",
+    "pick": 0
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Cleopatra VII"
-    },
-    {
-     "src": "commons",
-     "q": "Mark Antony"
+     "q": "Cleopatra Antony",
+     "pick": 2
     }
    ]
   },
@@ -309,33 +259,22 @@
    "src": "World History Encyclopedia",
    "v": {
     "src": "commons",
-    "q": "Ptolemy VIII"
+    "q": "Ptolemy VIII",
+    "pick": 2
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Ptolemaic king"
-    },
-    {
-     "src": "commons",
-     "q": "Ptolemy VIII Physcon"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "Think about what that means. A library is not a building. It is people. When the scholars left, the heart left with them.",
    "v": {
-    "src": "video",
-    "q": "empty library hall"
+    "src": "commons",
+    "q": "School of Athens Raphael",
+    "pick": 0
    },
    "alt": [
     {
-     "src": "photo",
-     "q": "empty library"
-    },
-    {
      "src": "video",
-     "q": "reading room old"
+     "q": "empty library hall"
     }
    ]
   },
@@ -348,16 +287,14 @@
    "tag": "Alexandria · 272 AD",
    "v": {
     "src": "commons",
-    "q": "Aurelian bust"
+    "q": "Aurelian bust",
+    "pick": 4
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Diocletian bust"
-    },
-    {
-     "src": "commons",
-     "q": "Palmyrene Empire"
+     "q": "Diocletian bust",
+     "pick": 0
     }
    ]
   },
@@ -366,35 +303,24 @@
    "tag": "Alexandria · 391 AD",
    "v": {
     "src": "commons",
-    "q": "Serapeum Alexandria"
+    "q": "Serapeum Alexandria",
+    "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Pompey's Pillar"
-    },
-    {
-     "src": "commons",
-     "q": "Serapis statue"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "And then there's the most famous accusation of all: that in six forty-two, the Caliph Umar ordered the last books burned to heat the city's bathhouses. That story first appears about six hundred years later. Historians consider it a legend.",
    "tag": "Alexandria · 642 AD",
    "src": "World History Encyclopedia",
    "v": {
-    "src": "video",
-    "q": "old manuscript pages"
+    "src": "commons",
+    "q": "Arabic manuscript",
+    "pick": 0
    },
    "alt": [
     {
-     "src": "commons",
-     "q": "Arabic manuscript"
-    },
-    {
-     "src": "commons",
-     "q": "Alexandria medieval"
+     "src": "video",
+     "q": "old manuscript pages"
     }
    ]
   },
@@ -412,11 +338,8 @@
    "alt": [
     {
      "src": "commons",
-     "q": "Alexandria ruins"
-    },
-    {
-     "src": "video",
-     "q": "dust ruins"
+     "q": "Alexandria Egypt desert ruins",
+     "pick": 0
     }
    ]
   },
@@ -424,18 +347,10 @@
    "say": "Papyrus scrolls only survive if someone keeps recopying them. Without money and scholars, a library doesn't have to burn. It simply fades.",
    "v": {
     "src": "commons",
-    "q": "papyrus close up"
+    "q": "papyrus close up",
+    "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "papyrus text"
-    },
-    {
-     "src": "video",
-     "q": "dust particles light"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "The real lesson isn't one night of fire. It's how easily a society can let its knowledge slip away, one budget cut and one expelled scholar at a time.",
@@ -445,8 +360,9 @@
    },
    "alt": [
     {
-     "src": "video",
-     "q": "candle flame"
+     "src": "commons",
+     "q": "Roman oil lamp",
+     "pick": 0
     },
     {
      "src": "photo",
@@ -458,18 +374,10 @@
    "say": "In two thousand and two, Egypt opened the Bibliotheca Alexandrina near the old site, a new library for a new age. If you like history that checks its sources, subscribe. There's more myth versus evidence on the way.",
    "v": {
     "src": "commons",
-    "q": "Bibliotheca Alexandrina"
+    "q": "Bibliotheca Alexandrina",
+    "pick": 2
    },
-   "alt": [
-    {
-     "src": "video",
-     "q": "modern library interior"
-    },
-    {
-     "src": "commons",
-     "q": "Bibliotheca Alexandrina interior"
-    }
-   ],
+   "alt": [],
    "pause": 1.2
   }
  ]

@@ -6,6 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 UA = {"User-Agent": "BriefwolfDocBot/1.0 (educational video research; https://github.com/MAROUANEBELA/faceless-videos)"}
 PEXELS = os.environ.get("PEXELS_API_KEY", "")
+PIXABAY = os.environ.get("PIXABAY_API_KEY", "")
 CF_ACC = os.environ.get("CF_ACCOUNT_ID", "")
 CF_TOK = os.environ.get("CF_API_TOKEN", "")
 CACHE = pathlib.Path(os.environ.get("DOC_CACHE", "cache")); CACHE.mkdir(parents=True, exist_ok=True)
@@ -117,6 +118,35 @@ def pexels_photo_search(q, n=6):
     return out
 
 
+
+def pixabay_video_search(q, n=6, min_dur=4):
+    if not PIXABAY:
+        print("  PIXABAY key missing"); return []
+    r = _get("https://pixabay.com/api/videos/", params={"key": PIXABAY, "q": q, "per_page": 20, "safesearch": "true"})
+    hits = r.json().get("hits", [])
+    print(f"  pixabay video '{q}': {len(hits)} results")
+    out = []
+    for h in hits:
+        v = h.get("videos", {})
+        f = v.get("large") if (v.get("large") or {}).get("url") else v.get("medium")
+        if not f or not f.get("url") or h.get("duration", 0) < min_dur or (f.get("width") or 0) < 1200:
+            continue
+        out.append({"src": "video", "title": f"pixabay video {h['id']} by {h.get('user', '')}", "link": f["url"], "dur": h["duration"],
+                    "thumb": f"https://i.vimeocdn.com/video/{h['picture_id']}_640x360.jpg" if h.get("picture_id") else None,
+                    "page": h.get("pageURL"), "license": "Pixabay License", "artist": h.get("user", "")})
+        if len(out) >= n:
+            break
+    return out
+
+
+def pixabay_photo_search(q, n=6):
+    if not PIXABAY:
+        return []
+    r = _get("https://pixabay.com/api/", params={"key": PIXABAY, "q": q, "image_type": "photo", "orientation": "horizontal", "min_width": 1600, "per_page": 20, "safesearch": "true"})
+    return [{"src": "photo", "title": f"pixabay photo {h['id']} by {h.get('user', '')}", "link": h["largeImageURL"], "thumb": h.get("webformatURL"),
+             "page": h.get("pageURL"), "license": "Pixabay License", "artist": h.get("user", "")} for h in r.json().get("hits", [])[:n]]
+
+
 def flux(prompt, out):
     import base64
     if not (CF_ACC and CF_TOK):
@@ -143,9 +173,9 @@ def candidates(spec):
                 return [{"src": "commons", "title": spec["file"], "thumb": f["url"], "license": f["license"], "artist": f["artist"], "page": f["page"], "w": 0, "h": 0}]
             return commons_search(q, cat=spec.get('cat'))
         if s == "video":
-            return pexels_video_search(q)
+            return pexels_video_search(q) or pixabay_video_search(q)
         if s == "photo":
-            return pexels_photo_search(q)
+            return pexels_photo_search(q) or pixabay_photo_search(q)
         if s == "flux":
             return [{"src": "flux", "title": "AI illustration", "prompt": q, "thumb": None, "license": "AI-generated", "artist": "", "page": ""}]
     except Exception as e:
