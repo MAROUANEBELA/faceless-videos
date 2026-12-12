@@ -1,7 +1,7 @@
 {
  "id": "alexandria-01",
  "active": true,
- "render": false,
+ "render": true,
  "title": "Who Really Destroyed the Library of Alexandria?",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "-3%",
@@ -47,35 +47,23 @@
    "v": {
     "src": "commons",
     "q": "Ancient Library of Alexandria Corven",
-    "pick": 0
+    "pick": 0,
+    "tone": "sepia"
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Library of Alexandria",
-     "pick": 0
-    },
-    {
-     "src": "video",
-     "q": "old library books"
-    }
-   ]
+   "alt": []
   },
   {
    "say": "So in the next few minutes, we'll look at how the library was built, what it really held, and who actually has fingerprints on the murder weapon.",
    "v": {
-    "src": "video",
-    "q": "papyrus scrolls"
+    "src": "commons",
+    "q": "papyrus scroll",
+    "pick": 1
    },
    "alt": [
     {
-     "src": "commons",
-     "q": "papyrus scroll",
-     "pick": 1
-    },
-    {
-     "src": "photo",
-     "q": "ancient scroll"
+     "src": "video",
+     "q": "papyrus scrolls",
+     "pick": 0
     }
    ]
   },
@@ -163,18 +151,15 @@
     "at": 1.2
    },
    "v": {
-    "src": "video",
-    "q": "library shelves books"
+    "src": "commons",
+    "q": "papyrus roll",
+    "pick": 1
    },
    "alt": [
     {
-     "src": "commons",
-     "q": "papyrus roll",
-     "pick": 1
-    },
-    {
      "src": "video",
-     "q": "old books dust"
+     "q": "library shelves books",
+     "pick": 0
     }
    ]
   },
@@ -196,13 +181,14 @@
    },
    "src": "National Geographic",
    "v": {
-    "src": "video",
-    "q": "ancient ruins fog"
+    "src": "commons",
+    "q": "Alexandria ruins",
+    "pick": 0
    },
    "alt": [
     {
-     "src": "commons",
-     "q": "Alexandria ruins",
+     "src": "video",
+     "q": "ancient ruins fog",
      "pick": 0
     }
    ]
@@ -226,17 +212,13 @@
    },
    "v": {
     "src": "video",
-    "q": "burning ship fire sea"
+    "q": "burning ship fire sea",
+    "pick": 2
    },
    "alt": [
     {
      "src": "commons",
      "q": "Alexandrian War Caesar",
-     "pick": 0
-    },
-    {
-     "src": "commons",
-     "q": "Roman trireme ship",
      "pick": 0
     }
    ]
@@ -336,7 +318,8 @@
    "src": "National Geographic",
    "v": {
     "src": "video",
-    "q": "desert dunes wind"
+    "q": "desert dunes wind",
+    "pick": 0
    },
    "alt": [
     {
@@ -359,17 +342,14 @@
    "say": "The real lesson isn't one night of fire. It's how easily a society can let its knowledge slip away, one budget cut and one expelled scholar at a time.",
    "v": {
     "src": "video",
-    "q": "candle burning dark"
+    "q": "candle burning dark",
+    "pick": 1
    },
    "alt": [
     {
      "src": "commons",
      "q": "Roman oil lamp",
      "pick": 0
-    },
-    {
-     "src": "photo",
-     "q": "candle dark"
     }
    ]
   },

@@ -190,8 +190,13 @@ def smooth(p):
 
 
 class Still:
-    def __init__(self, path, idx, vertical_pan=True):
+    def __init__(self, path, idx, tone=None):
         im = cv2.imread(path, cv2.IMREAD_COLOR)
+        if tone == "sepia":
+            g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32) / 255.0
+            g = np.clip((g - 0.04) * 1.15, 0, 1)
+            im = np.stack([g * 0.62 + 0.10, g * 0.80 + 0.07, g * 0.98 + 0.03], -1)  # BGR
+            im = (np.clip(im, 0, 1) * 255).astype(np.uint8)
         h, w = im.shape[:2]
         if max(h, w) > 2800:
             k = 2800 / max(h, w); im = cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA); h, w = im.shape[:2]
@@ -410,7 +415,7 @@ def main(doc_path):
             if i >= len(shots):  # outro background: reuse last shot's asset with different motion
                 cache[i] = Still(a["path"], i + 3) if a["kind"] == "still" else Clip(a["path"], i)
             else:
-                cache[i] = Still(a["path"], i) if a["kind"] == "still" else Clip(a["path"], i)
+                cache[i] = Still(a["path"], i, (a.get("spec") or {}).get("tone")) if a["kind"] == "still" else Clip(a["path"], i)
             for k in [k for k in cache if k < i - 2]:
                 if hasattr(cache[k], "close"): cache[k].close()
                 del cache[k]
