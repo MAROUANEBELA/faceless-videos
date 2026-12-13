@@ -43,7 +43,7 @@
    "v": {
     "src": "commons",
     "q": "Tikal Temple I",
-    "pick": 0,
+    "pick": 2,
     "id": "tikal"
    },
    "alt": [
@@ -58,16 +58,9 @@
      "v": {
       "src": "commons",
       "q": "Maya woman Guatemala",
-      "pick": 0
+      "pick": 5
      },
-     "on": "Millions of Maya",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Maya people Guatemala highlands",
-       "pick": 0
-      }
-     ]
+     "on": "Millions of Maya"
     }
    ],
    "pause": 0.3
@@ -75,23 +68,17 @@
   {
    "say": "The textbook story says a great civilization mysteriously fell, and its cities were swallowed by the jungle. The evidence tells a more interesting story.",
    "v": {
-    "src": "video",
-    "q": "jungle mist temple",
+    "src": "commons",
+    "q": "Tikal sunrise",
     "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Tikal Temple IV",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
       "q": "Tikal Temple IV",
-      "pick": 1,
+      "pick": 2,
       "id": "temple4"
      },
      "on": "The evidence"
@@ -119,31 +106,18 @@
    "say": "The Classic Maya built cities across the lowlands of what is now Guatemala, Mexico, Belize and Honduras. Great kingdoms formed around cities like Tikal and Calakmul.",
    "v": {
     "src": "commons",
-    "q": "Maya civilization map classic period",
+    "q": "Tikal Temple II",
     "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Maya area map",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
-      "q": "Tikal Temple II",
+      "q": "Calakmul Structure I",
       "pick": 0
      },
-     "on": "Tikal and Calakmul",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Tikal Great Plaza",
-       "pick": 0
-      }
-     ]
+     "on": "Tikal and Calakmul"
     }
    ],
    "chapter": {
@@ -253,31 +227,14 @@
    "say": "So what happened? Historians have proposed more than eighty explanations. Three come up again and again: war, overcrowding, and drought.",
    "v": {
     "src": "commons",
-    "q": "Tikal aerial view",
-    "pick": 0
+    "q": "Tikal Great Plaza",
+    "pick": 2
    },
    "alt": [
     {
      "src": "commons",
      "q": "Tikal",
      "pick": 1
-    }
-   ],
-   "cuts": [
-    {
-     "v": {
-      "src": "commons",
-      "q": "Bonampak mural",
-      "pick": 0
-     },
-     "on": "war",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Maya warriors mural",
-       "pick": 0
-      }
-     ]
     }
    ],
    "chapter": {
@@ -290,16 +247,10 @@
    "say": "War first. Fighting between kingdoms intensified. Cities built fortifications, and warfare shifted toward capturing territory.",
    "v": {
     "src": "commons",
-    "q": "Bonampak murals battle",
-    "pick": 0
+    "q": "Dos Pilas",
+    "pick": 1
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Maya warfare painting",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
@@ -307,14 +258,7 @@
       "q": "Dos Pilas",
       "pick": 0
      },
-     "on": "Cities built fortifications",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Maya fortification Becan",
-       "pick": 0
-      }
-     ]
+     "on": "Cities built fortifications"
     }
    ]
   },
@@ -371,7 +315,7 @@
    "v": {
     "src": "commons",
     "q": "stalagmite cave",
-    "pick": 0
+    "pick": 2
    },
    "alt": [
     {
@@ -385,16 +329,9 @@
      "v": {
       "src": "commons",
       "q": "Yucatan cenote cave",
-      "pick": 0
+      "pick": 1
      },
-     "on": "a cave in Yucatan",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "cenote Yucatan",
-       "pick": 0
-      }
-     ]
+     "on": "a cave in Yucatan"
     }
    ],
    "chapter": {
@@ -409,7 +346,7 @@
    "v": {
     "src": "commons",
     "q": "Yucatan dry forest",
-    "pick": 0
+    "pick": 2
    },
    "alt": [
     {
@@ -492,7 +429,7 @@
     {
      "v": {
       "src": "commons",
-      "q": "Calakmul Structure I",
+      "q": "Calakmul jade mask",
       "pick": 0
      },
      "on": "Historians generally settle"
@@ -541,31 +478,18 @@
    "say": "People stayed, too. A twenty twenty-four lidar survey around Mayapan found that rural populations barely changed, even as the cities rose and fell.",
    "v": {
     "src": "commons",
-    "q": "lidar Maya ruins",
-    "pick": 0
+    "q": "Mayapan ruins",
+    "pick": 3
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Maya lidar map",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
-      "q": "Maya village Yucatan",
-      "pick": 0
+      "q": "Maya woman Guatemala",
+      "pick": 4
      },
-     "on": "rural populations",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Maya house Yucatan",
-       "pick": 0
-      }
-     ]
+     "on": "rural populations"
     }
    ],
    "tag": "Mayapan · 2024 survey",
@@ -575,31 +499,18 @@
    "say": "Independent Maya kingdoms survived until sixteen ninety-seven, when the Spanish conquered Nojpeten. And today, millions of Maya people still speak Maya languages.",
    "v": {
     "src": "commons",
-    "q": "Maya woman Guatemala",
-    "pick": 1
+    "q": "Flores Peten Itza lake",
+    "pick": 0
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Maya market Guatemala",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
-      "q": "Flores Peten Itza lake",
-      "pick": 0
+      "q": "Maya woman Guatemala",
+      "pick": 5
      },
-     "on": "when the Spanish",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Lake Peten Itza",
-       "pick": 0
-      }
-     ]
+     "on": "And today"
     }
    ]
   },
@@ -607,22 +518,16 @@
    "say": "So the Maya did not vanish. Their old order of kings and monuments ended in the south. The people, the language and the culture carried on.",
    "v": {
     "src": "commons",
-    "q": "Tikal sunrise",
-    "pick": 0
+    "q": "Tikal Temple I",
+    "pick": 5
    },
-   "alt": [
-    {
-     "src": "video",
-     "q": "jungle mist temple",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
       "q": "Maya people Guatemala highlands",
-      "pick": 1
+      "pick": 0
      },
      "on": "The people"
     }
@@ -632,8 +537,8 @@
    "say": "If you like history that checks its sources, subscribe. There's more myth versus evidence on the way.",
    "v": {
     "src": "commons",
-    "q": "Library of Alexandria",
-    "pick": 3
+    "q": "Tikal Temple II",
+    "pick": 0
    },
    "alt": [],
    "pause": 1.2
