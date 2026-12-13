@@ -1,0 +1,120 @@
+[
+ {
+  "id": "q024-je-taime-jedda-v1",
+  "caption": "Elle ne sait pas dire « je t'aime » à Jedda… en arabe 💔\n\nUne histoire où ELLE est l'héroïne, en arabe et en français, pour que les mots viennent enfin 💛\n\n19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfantbilingue #apprendrelarabe #parentsbilingues #MRE #diaspora #Maroc #قصص_اطفال",
+  "scenes": [
+   {
+    "kind": "hook",
+    "image_prompt": "a 5-year-old Moroccan girl with medium brown skin, dark curly hair in two puffy pigtails tied with small yellow ribbons, orange knee-length dress with a white round collar, centered in the frame, whole head and shoulders in the middle of the picture, standing close to her smiling elderly Moroccan grandmother in a white headscarf in a cosy kitchen, the girl looks up shyly with hands behind her back, warm light, soft watercolor children's book illustration",
+    "lines": [
+     {
+      "size": 88,
+      "t": "Elle ne sait pas dire<br><em>« je t'aime » à Jedda</em>"
+     }
+    ],
+    "min": 2.8,
+    "say": "Elle ne sait pas dire, je t'aime, à sa Jedda… en arabe.",
+    "top": 170
+   },
+   {
+    "lines": [
+     {
+      "ar": true,
+      "col": "bl",
+      "size": 92,
+      "t": "كنبغيك يا جدتي"
+     },
+     {
+      "at": 0.4,
+      "col": "soft",
+      "size": 56,
+      "t": "Et si elle savait le lui dire ?"
+     }
+    ],
+    "say": "Et si elle savait enfin le lui dire ? Avec une histoire dont elle est l'héroïne.",
+    "top": 200,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "min": 3.2
+   },
+   {
+    "say": "Son prénom, son livre. Écrivez LIVRE.",
+    "min": 3.2,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج",
+     "main": "19 €",
+     "sub": "prêt en 48 h · 99 DH au Maroc"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q025-jedda-pleure-prenom-v1",
+  "caption": "Jedda a pleuré en lisant son prénom sur la couverture 🥹\n\nUn livre illustré, en arabe et en français, où votre enfant est le héros 💛\n\n19 € · prêt en 48 h\nÉcrivez LIVRE en message 📩\n\n#livrepersonnalise #enfantbilingue #apprendrelarabe #parentsbilingues #MRE #diaspora #Maroc #قصص_اطفال",
+  "scenes": [
+   {
+    "kind": "hook",
+    "image_prompt": "an elderly Moroccan grandmother in a white headscarf and round glasses, centered in the frame, face and shoulders in the middle of the picture, smiling with happy tears holding an open illustrated children's book, a 5-year-old Moroccan girl with dark curly pigtails and yellow ribbons leaning against her, cosy living room, warm light, soft watercolor children's book illustration",
+    "lines": [
+     {
+      "size": 88,
+      "t": "Jedda a pleuré<br><em>en lisant son prénom</em>"
+     }
+    ],
+    "min": 2.8,
+    "say": "Jedda a pleuré en lisant son prénom.",
+    "top": 170
+   },
+   {
+    "lines": [
+     {
+      "ar": true,
+      "col": "bl",
+      "size": 92,
+      "t": "قصة هي البطلة ديالها"
+     },
+     {
+      "at": 0.4,
+      "col": "soft",
+      "size": 56,
+      "t": "Un livre en arabe + français"
+     }
+    ],
+    "say": "Un livre en arabe et en français, où elle est l'héroïne.",
+    "top": 200,
+    "image_file": "assets/qissati/lina_tea.jpg",
+    "min": 3.2
+   },
+   {
+    "say": "Son prénom, son livre. Écrivez LIVRE.",
+    "min": 3.2,
+    "image_file": "assets/qissati/lina_sheet.jpg",
+    "pos": "center 20%",
+    "nocap": true,
+    "top": 150,
+    "lines": [
+     {
+      "t": "Son prénom,<br><em>son livre</em>",
+      "size": 96
+     }
+    ],
+    "price": {
+     "cta": "Écrivez «&nbsp;LIVRE&nbsp;» en message",
+     "cta_ar": "صيفط <span dir=\"ltr\">«&nbsp;LIVRE&nbsp;»</span> فالميساج",
+     "main": "19 €",
+     "sub": "prêt en 48 h · 99 DH au Maroc"
+    }
+   }
+  ]
+ }
+]
