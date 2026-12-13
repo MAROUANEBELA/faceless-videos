@@ -210,7 +210,7 @@ class Diagram:
             if b.get("sub"):
                 self.label(b["sub"], self.bar_x[i], 834, 26, GREY, "SemiBold", 0.0)
         if self.spec.get("note"):
-            self.label(self.spec["note"], 960, 884, 30, AMBER, "ExtraBold", self.spec.get("note_at", 5.0))
+            self.label(self.spec["note"], 960, 150, 40, AMBER, "ExtraBold", self.spec.get("note_at", 5.0))
         self.vol_lab = {}
 
     def _build_timeline(self):

@@ -185,12 +185,7 @@
      "pick": 0
     }
    ],
-   "pause": 0.4,
-   "stat": {
-    "big": "2",
-    "small": "electrodes that both store lithium",
-    "at": 2.0
-   }
+   "pause": 0.4
   },
   {
    "say": "When you use your phone, the anode releases lithium ions. They swim through the electrolyte, across the separator, and settle into the cathode.",
