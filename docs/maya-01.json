@@ -1,0 +1,643 @@
+{
+ "id": "maya-01",
+ "active": true,
+ "render": false,
+ "title": "The Maya Didn't Vanish: So What Collapsed?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "-3%",
+ "captions": true,
+ "thumbs": [
+  {
+   "layout": "hero",
+   "bg": 3,
+   "face": 0,
+   "text": "MAYA|VANISHED?"
+  },
+  {
+   "layout": "hero",
+   "bg": 0,
+   "face": 3,
+   "text": "THE MAYA|MYTH"
+  }
+ ],
+ "description": "The Maya never vanished, so what actually collapsed? Here is what archaeology, a 2025 stalagmite rainfall record and historians say about the end of the great Classic Maya cities, and what did not end at all.",
+ "sources": [
+  "World History Encyclopedia, The Classic Maya Collapse https://www.worldhistory.org/article/759/the-classic-maya-collapse/",
+  "UCL, Mexican cave stalagmites reveal droughts during the Maya collapse https://www.ucl.ac.uk/news/2025/aug/mexican-cave-stalagmites-reveal-droughts-during-maya-collapse",
+  "National Geographic, Why the idea that the Maya civilization collapsed is wrong https://www.nationalgeographic.com/history/article/maya-civilization-rural-collapse-controversy",
+  "Wikipedia, Classic Maya collapse https://en.wikipedia.org/wiki/Classic_Maya_collapse"
+ ],
+ "outro": {
+  "title": "Sources",
+  "lines": [
+   "World History Encyclopedia",
+   "UCL",
+   "National Geographic",
+   "",
+   "Image credits in the description"
+  ]
+ },
+ "shots": [
+  {
+   "say": "The Maya never vanished. Millions of Maya people live in Guatemala and southern Mexico today. So what exactly collapsed?",
+   "v": {
+    "src": "commons",
+    "q": "Tikal Temple I",
+    "pick": 0,
+    "id": "tikal"
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Tikal",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Maya woman Guatemala",
+      "pick": 0
+     },
+     "on": "Millions of Maya",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Maya people Guatemala highlands",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "The textbook story says a great civilization mysteriously fell, and its cities were swallowed by the jungle. The evidence tells a more interesting story.",
+   "v": {
+    "src": "video",
+    "q": "jungle mist temple",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Tikal Temple IV",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Tikal Temple IV",
+      "pick": 1,
+      "id": "temple4"
+     },
+     "on": "The evidence"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Here is what actually ended, what probably caused it, and what didn't end at all.",
+   "v": {
+    "src": "commons",
+    "q": "Calakmul Structure II",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Calakmul",
+     "pick": 0
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "The Classic Maya built cities across the lowlands of what is now Guatemala, Mexico, Belize and Honduras. Great kingdoms formed around cities like Tikal and Calakmul.",
+   "v": {
+    "src": "commons",
+    "q": "Maya civilization map classic period",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Maya area map",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Tikal Temple II",
+      "pick": 0
+     },
+     "on": "Tikal and Calakmul",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Tikal Great Plaza",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 1,
+    "title": "What Collapsed"
+   },
+   "tag": "Maya lowlands · AD 250–900"
+  },
+  {
+   "say": "Their kings recorded their reigns on dated stone monuments, carved in the Maya calendar.",
+   "v": {
+    "src": "commons",
+    "q": "Maya stela Quirigua",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Maya stela",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Maya Long Count inscription",
+      "pick": 0
+     },
+     "on": "carved in the Maya calendar",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Maya glyphs",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Around the year nine hundred, those dated monuments stopped. And few new buildings had gone up in the central region since eight thirty.",
+   "v": {
+    "src": "commons",
+    "q": "Maya ruins overgrown jungle",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Tikal temple jungle",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Maya stela Copan",
+      "pick": 0
+     },
+     "on": "And few new buildings",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Copan ruins",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "tag": "Southern lowlands · c. AD 900",
+   "src": "World History Encyclopedia"
+  },
+  {
+   "say": "That is the collapse: kings, palaces and monument building ended in the southern lowlands. But it took roughly a hundred and fifty years, from about seven sixty to nine ten. Historians call it a process, not an event.",
+   "v": {
+    "src": "commons",
+    "q": "Palenque palace",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Palenque",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Copan Honduras ruins",
+      "pick": 0
+     },
+     "on": "But it took roughly"
+    }
+   ],
+   "pause": 0.35,
+   "stat": {
+    "big": "150",
+    "small": "years of gradual decline, c. AD 760–910",
+    "at": 2.2
+   }
+  },
+  {
+   "say": "So what happened? Historians have proposed more than eighty explanations. Three come up again and again: war, overcrowding, and drought.",
+   "v": {
+    "src": "commons",
+    "q": "Tikal aerial view",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Tikal",
+     "pick": 1
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Bonampak mural",
+      "pick": 0
+     },
+     "on": "war",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Maya warriors mural",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 2,
+    "title": "The Suspects"
+   },
+   "src": "World History Encyclopedia"
+  },
+  {
+   "say": "War first. Fighting between kingdoms intensified. Cities built fortifications, and warfare shifted toward capturing territory.",
+   "v": {
+    "src": "commons",
+    "q": "Bonampak murals battle",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Maya warfare painting",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Dos Pilas",
+      "pick": 0
+     },
+     "on": "Cities built fortifications",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Maya fortification Becan",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then overcrowding. Maya cities held more people than we once believed, and builders had already switched from sapodilla to a different timber, possibly a sign of strain.",
+   "v": {
+    "src": "commons",
+    "q": "Tikal Great Plaza",
+    "pick": 1
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Tikal Temple I",
+     "pick": 1
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "sapodilla wood lintel Tikal",
+      "pick": 0
+     },
+     "on": "builders had already",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Maya wooden lintel",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "What about foreign invaders? The evidence is thin, and few cities show signs of deliberate destruction.",
+   "v": {
+    "src": "commons",
+    "q": "Seibal ruins",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Maya ruins Guatemala",
+     "pick": 0
+    }
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "Then came the stalagmites. In twenty twenty-five, researchers led by Daniel James at University College London reported a rainfall record from a cave in Yucatan, written in annual layers of stone.",
+   "v": {
+    "src": "commons",
+    "q": "stalagmite cave",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "cave stalagmites",
+     "pick": 1
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Yucatan cenote cave",
+      "pick": 0
+     },
+     "on": "a cave in Yucatan",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "cenote Yucatan",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 3,
+    "title": "Rain in the Rock"
+   },
+   "tag": "Science Advances · 2025",
+   "src": "UCL"
+  },
+  {
+   "say": "It covers the years eight seventy-one to ten twenty-one. In that window, it shows eight droughts lasting at least three years each. The longest ran thirteen years in a row.",
+   "v": {
+    "src": "commons",
+    "q": "Yucatan dry forest",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Yucatan landscape",
+     "pick": 0
+    }
+   ],
+   "stat": {
+    "big": "13",
+    "small": "consecutive drought years in the longest episode, AD 871–1021",
+    "at": 2.6
+   }
+  },
+  {
+   "say": "At Chichen Itza, dated inscriptions stopped completely during the most severe droughts. That doesn't prove people left. The researchers suggest they simply had more urgent worries, like whether the crops would grow.",
+   "v": {
+    "src": "commons",
+    "q": "Chichen Itza El Castillo",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Chichen Itza",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Chichen Itza Great Ball Court",
+      "pick": 0
+     },
+     "on": "That doesn't prove",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Chichen Itza Temple of the Warriors",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "tag": "Chichen Itza",
+   "src": "UCL"
+  },
+  {
+   "say": "So drought looks like a serious contributor. But not the whole story.",
+   "v": {
+    "src": "commons",
+    "q": "Chichen Itza Caracol",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Chichen Itza",
+     "pick": 1
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "The best reading is a perfect storm: rivalry between kings, crowded cities, and drought, hitting different places in different ways. Historians generally settle on those three, acting together, and few cities show evidence of all three.",
+   "v": {
+    "src": "commons",
+    "q": "Tikal Temple IV",
+    "pick": 2
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Tikal",
+     "pick": 2
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Calakmul Structure I",
+      "pick": 0
+     },
+     "on": "Historians generally settle"
+    }
+   ],
+   "chapter": {
+    "n": 4,
+    "title": "The Verdict"
+   },
+   "src": "World History Encyclopedia"
+  },
+  {
+   "say": "And the story isn't the same everywhere. In the northern lowlands, cities carried on and prospered. Chichen Itza didn't fall until about ten fifty, and a later city, Mayapan, rose after it.",
+   "v": {
+    "src": "commons",
+    "q": "Mayapan ruins",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Mayapan Castillo",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Uxmal Pyramid of the Magician",
+      "pick": 0
+     },
+     "on": "Chichen Itza didn't fall",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Uxmal",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "src": "National Geographic"
+  },
+  {
+   "say": "People stayed, too. A twenty twenty-four lidar survey around Mayapan found that rural populations barely changed, even as the cities rose and fell.",
+   "v": {
+    "src": "commons",
+    "q": "lidar Maya ruins",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Maya lidar map",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Maya village Yucatan",
+      "pick": 0
+     },
+     "on": "rural populations",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Maya house Yucatan",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "tag": "Mayapan · 2024 survey",
+   "src": "National Geographic"
+  },
+  {
+   "say": "Independent Maya kingdoms survived until sixteen ninety-seven, when the Spanish conquered Nojpeten. And today, millions of Maya people still speak Maya languages.",
+   "v": {
+    "src": "commons",
+    "q": "Maya woman Guatemala",
+    "pick": 1
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Maya market Guatemala",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Flores Peten Itza lake",
+      "pick": 0
+     },
+     "on": "when the Spanish",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Lake Peten Itza",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So the Maya did not vanish. Their old order of kings and monuments ended in the south. The people, the language and the culture carried on.",
+   "v": {
+    "src": "commons",
+    "q": "Tikal sunrise",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "video",
+     "q": "jungle mist temple",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Maya people Guatemala highlands",
+      "pick": 1
+     },
+     "on": "The people"
+    }
+   ]
+  },
+  {
+   "say": "If you like history that checks its sources, subscribe. There's more myth versus evidence on the way.",
+   "v": {
+    "src": "commons",
+    "q": "Library of Alexandria",
+    "pick": 3
+   },
+   "alt": [],
+   "pause": 1.2
+  }
+ ],
+ "disclosure": "Disclosure: the narration is an AI-generated voice, and the script was drafted with AI assistance and checked against the sources above. Images are historical works and photographs from Wikimedia Commons (credits above); atmospheric footage is from Pixabay."
+}
