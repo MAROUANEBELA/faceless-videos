@@ -160,7 +160,7 @@
    ]
   },
   {
-   "say": "Around the year nine hundred, those dated monuments stopped. And few new buildings had gone up in the central region since eight thirty.",
+   "say": "Around nine hundred and ten, those dated monuments stopped. And few new buildings had gone up in the central region since eight thirty.",
    "v": {
     "src": "commons",
     "q": "Maya ruins overgrown jungle",
@@ -190,7 +190,7 @@
      ]
     }
    ],
-   "tag": "Southern lowlands · c. AD 900",
+   "tag": "Southern lowlands · c. AD 910",
    "src": "World History Encyclopedia"
   },
   {
@@ -225,7 +225,7 @@
    }
   },
   {
-   "say": "So what happened? Historians have proposed more than eighty explanations. Three come up again and again: war, overcrowding, and drought.",
+   "say": "So what happened? Scholars have proposed dozens of explanations, with some counts above eighty. Three come up again and again: war, overcrowding, and drought.",
    "v": {
     "src": "commons",
     "q": "Tikal Great Plaza",
@@ -414,7 +414,7 @@
    "pause": 0.4
   },
   {
-   "say": "The best reading is a perfect storm: rivalry between kings, crowded cities, and drought, hitting different places in different ways. Historians generally settle on those three, acting together, and few cities show evidence of all three.",
+   "say": "The best reading is a perfect storm: rivalry between kings, crowded cities, and drought, hitting different places in different ways. Many historians settle on those three acting together, though the mix varied from city to city.",
    "v": {
     "src": "commons",
     "q": "Tikal Temple IV",
@@ -434,7 +434,7 @@
       "q": "Calakmul jade mask",
       "pick": 0
      },
-     "on": "Historians generally settle"
+     "on": "Many historians settle"
     }
    ],
    "chapter": {
@@ -444,7 +444,7 @@
    "src": "World History Encyclopedia"
   },
   {
-   "say": "And the story isn't the same everywhere. In the northern lowlands, cities carried on and prospered. Chichen Itza didn't fall until about ten fifty, and a later city, Mayapan, rose after it.",
+   "say": "And the story isn't the same everywhere. In the northern lowlands, many cities carried on, and some, like Chichen Itza, flourished. Chichen Itza didn't fall until about ten fifty, and a later city, Mayapan, rose after it.",
    "v": {
     "src": "commons",
     "q": "Mayapan ruins",
@@ -498,7 +498,7 @@
    "src": "National Geographic"
   },
   {
-   "say": "Independent Maya kingdoms survived until sixteen ninety-seven, when the Spanish conquered Nojpeten. And today, millions of Maya people still speak Maya languages.",
+   "say": "The last independent Maya kingdom, the Itza, survived until sixteen ninety-seven, when the Spanish conquered Nojpeten. And today, millions of Maya people still speak Maya languages.",
    "v": {
     "src": "commons",
     "q": "Flores Peten Itza lake",
