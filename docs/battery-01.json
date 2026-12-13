@@ -1,12 +1,31 @@
 {
  "id": "battery-01",
  "active": true,
- "render": false,
+ "render": true,
  "title": "How Does a Lithium-Ion Battery Work?",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "-3%",
  "captions": true,
- "thumbs": [],
+ "thumbs": [
+  {
+   "layout": "hero",
+   "bg": 9,
+   "face": 2,
+   "text": "INSIDE|YOUR BATTERY",
+   "glow": false,
+   "dark": 0.55,
+   "blur": 2
+  },
+  {
+   "layout": "hero",
+   "bg": 3,
+   "face": 13,
+   "text": "HOW IT|WORKS",
+   "glow": false,
+   "dark": 0.55,
+   "blur": 2
+  }
+ ],
  "description": "How does a lithium-ion battery actually work? Animated diagrams show what is inside a cell, how lithium ions and electrons move when you use it and when you charge it, and the story of the three scientists who won the 2019 Nobel Prize in Chemistry for building it.",
  "sources": [
   "U.S. Department of Energy, How Does a Lithium-Ion Battery Work? https://www.energy.gov/eere/articles/how-does-lithium-ion-battery-work",
@@ -30,7 +49,7 @@
    "v": {
     "src": "commons",
     "q": "smartphone battery",
-    "pick": 0
+    "pick": 3
    },
    "alt": [
     {
@@ -57,7 +76,8 @@
    "v": {
     "src": "commons",
     "q": "lithium-ion battery cell",
-    "pick": 0
+    "pick": 0,
+    "id": "cells"
    },
    "alt": [
     {
@@ -71,6 +91,7 @@
      "v": {
       "src": "diagram",
       "kind": "cell",
+      "id": "cell",
       "title": "Inside a lithium-ion cell"
      },
      "on": "It holds lithium"
@@ -83,7 +104,7 @@
    "v": {
     "src": "commons",
     "q": "laptop battery",
-    "pick": 0
+    "pick": 2
    },
    "alt": [
     {
@@ -99,6 +120,7 @@
    "v": {
     "src": "diagram",
     "kind": "cell",
+    "id": "cell",
     "title": "Inside a lithium-ion cell"
    },
    "alt": [],
@@ -176,6 +198,7 @@
    "v": {
     "src": "diagram",
     "kind": "discharge",
+    "id": "dis",
     "title": "Using the battery",
     "sub": "lithium ions move to the cathode"
    },
@@ -192,6 +215,7 @@
    "v": {
     "src": "diagram",
     "kind": "discharge",
+    "id": "dis",
     "title": "Using the battery",
     "sub": "lithium ions move to the cathode"
    },
@@ -240,7 +264,8 @@
      "v": {
       "src": "commons",
       "q": "electric car charging",
-      "pick": 0
+      "pick": 0,
+      "id": "ev"
      },
      "on": "hundreds of times",
      "alt": [
@@ -439,6 +464,7 @@
    "v": {
     "src": "diagram",
     "kind": "discharge",
+    "id": "dis",
     "title": "Using the battery",
     "sub": "lithium ions move to the cathode"
    },
@@ -464,6 +490,7 @@
    "v": {
     "src": "diagram",
     "kind": "cell",
+    "id": "cell",
     "title": "Inside a lithium-ion cell"
    },
    "alt": [],
@@ -474,13 +501,13 @@
    "v": {
     "src": "commons",
     "q": "lithium-ion battery cell",
-    "pick": 1
+    "pick": 0
    },
    "alt": [
     {
      "src": "commons",
      "q": "laptop battery",
-     "pick": 1
+     "pick": 2
     }
    ],
    "pause": 1.2
