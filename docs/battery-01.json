@@ -149,7 +149,7 @@
    "src": "U.S. Dept. of Energy"
   },
   {
-   "say": "Outside the cell, two current collectors connect the electrodes to the circuit. In a phone, that circuit is the phone.",
+   "say": "Inside the cell, two metal current collectors, one on each electrode, carry electrons to and from the outside circuit. In a phone, that circuit is the phone.",
    "v": {
     "src": "diagram",
     "kind": "cell",
@@ -285,7 +285,7 @@
    }
   },
   {
-   "say": "The idea took decades. In the nineteen seventies, Stanley Whittingham built a battery with a titanium disulfide cathode and a lithium metal anode. It gave just over two volts. But lithium metal is so reactive that the battery was too explosive to be practical.",
+   "say": "The idea took decades. In the nineteen seventies, Stanley Whittingham built a battery with a titanium disulfide cathode and a lithium-based anode. It gave just over two volts. But the metallic lithium was so reactive that the battery was too explosive to be practical.",
    "v": {
     "src": "diagram",
     "kind": "timeline",
