@@ -1,0 +1,751 @@
+{
+ "id": "trojan-01",
+ "active": true,
+ "render": false,
+ "title": "Did the Trojan War Really Happen?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "-3%",
+ "captions": true,
+ "thumbs": [
+  {
+   "layout": "hero",
+   "bg": 2,
+   "face": 0,
+   "text": "DID IT|HAPPEN?"
+  },
+  {
+   "layout": "hero",
+   "bg": 0,
+   "face": 2,
+   "text": "REAL|OR MYTH?"
+  }
+ ],
+ "description": "Did the Trojan War really happen? Troy was a real city, but the Trojan Horse is not in the Iliad. Here is what archaeology, Hittite records and the ancient poems actually say, and where the evidence runs out.",
+ "sources": [
+  "Archaeology Magazine, Was There a Trojan War? https://archaeology.org/issues/online/features/was-there-a-trojan-war/",
+  "Troy and the Trojan War: Archaeology, History and the Epic Traditions (Mycenaean Greece and the Homeric Tradition, eCampusOntario) https://ecampusontario.pressbooks.pub/mycenaeangreeceandhomerictradition/chapter/troy-and-the-trojan-war-archaeology-history-and-the-epic-traditions/",
+  "Wikipedia, Historicity of the Iliad / Troy VII / Trojan Horse"
+ ],
+ "outro": {
+  "title": "Sources",
+  "lines": [
+   "Archaeology Magazine",
+   "Was There a Trojan War?",
+   "",
+   "eCampusOntario",
+   "Troy and the Trojan War",
+   "",
+   "Image credits in the description"
+  ]
+ },
+ "shots": [
+  {
+   "say": "The Trojan Horse isn't in the Iliad. In fact, the great poem about the Trojan War ends before the war does.",
+   "v": {
+    "src": "commons",
+    "q": "Procession of the Trojan Horse in Troy Tiepolo",
+    "pick": 0,
+    "id": "horse"
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Trojan Horse painting",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Iliad manuscript Ambrosian",
+      "pick": 0
+     },
+     "on": "the great poem"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "So where did the horse come from? And was there ever a real Trojan War at all?",
+   "v": {
+    "src": "commons",
+    "q": "Hisarlik Troy ruins walls",
+    "pick": 0,
+    "id": "walls"
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Troy archaeological site",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Troy VI wall",
+      "pick": 0
+     },
+     "on": "And was there"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Archaeologists have been digging at Troy for a hundred and fifty years. What they found is more complicated than the legend.",
+   "v": {
+    "src": "commons",
+    "q": "Heinrich Schliemann",
+    "pick": 0,
+    "id": "schliemann"
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Schliemann excavation Troy",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Troy excavations Hisarlik",
+      "pick": 0
+     },
+     "on": "What they found"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "say": "Here is what the evidence actually says, and where it runs out.",
+   "v": {
+    "src": "video",
+    "q": "ancient ruins fog",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Troy ruins",
+     "pick": 1
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "Let's start with the easy part. Troy was real. Its ruins sit on a hill called Hisarlik, in northwestern Turkey.",
+   "v": {
+    "src": "commons",
+    "q": "Troy archaeological site Hisarlik",
+    "pick": 1
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Troy ruins",
+     "pick": 2
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Dardanelles map",
+      "pick": 0
+     },
+     "on": "in northwestern Turkey",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Troad map",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 1,
+    "title": "A Real City"
+   },
+   "tag": "Hisarlik · Turkey"
+  },
+  {
+   "say": "In the eighteen seventies, the German businessman Heinrich Schliemann dug into the hill, convinced he had found Homer's city.",
+   "v": {
+    "src": "commons",
+    "q": "Heinrich Schliemann",
+    "pick": 1
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Schliemann Troy excavation 1870s",
+      "pick": 0
+     },
+     "on": "dug into the hill",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Troy Schliemann trench",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "tag": "Troy · 1870s",
+   "src": "Archaeology Magazine"
+  },
+  {
+   "say": "He did find a city. But the layer he celebrated turned out to be about a thousand years too early to match the age of the Mycenaean palaces.",
+   "v": {
+    "src": "commons",
+    "q": "Priam's Treasure Schliemann",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Sophia Schliemann Jewels of Helen",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Troy II wall",
+      "pick": 0
+     },
+     "on": "But the layer",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Troy ruins",
+       "pick": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Later excavations, led by Manfred Korfmann until two thousand and five, found something bigger: a large lower town around the citadel, defended by a ditch.",
+   "v": {
+    "src": "commons",
+    "q": "Troy excavation Korfmann",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Troy VI wall",
+     "pick": 1
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Troy VII lower town",
+      "pick": 0
+     },
+     "on": "a large lower town",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Troy ruins",
+       "pick": 4
+      }
+     ]
+    }
+   ],
+   "tag": "Troy · 1987–2005",
+   "src": "Archaeology Magazine"
+  },
+  {
+   "say": "Troy was rebuilt many times. Around thirteen hundred B.C., one version of the city was wrecked, probably by an earthquake. No fire. No victims in the rubble.",
+   "v": {
+    "src": "commons",
+    "q": "Troy VI wall",
+    "pick": 2
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Troy ruins",
+     "pick": 5
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "collapsed masonry earthquake ruins",
+      "pick": 0
+     },
+     "on": "probably by an earthquake"
+    }
+   ],
+   "chapter": {
+    "n": 2,
+    "title": "The Burned City"
+   },
+   "tag": "Troy VI · c. 1300 BC"
+  },
+  {
+   "say": "But the next city, called Troy Seven A, ended differently. Around twelve hundred to eleven eighty B.C., it burned. Archaeologists found skeletons, and heaps of sling stones.",
+   "v": {
+    "src": "video",
+    "q": "fire flames dark",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Troy VIIa",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "sling stones ancient",
+      "pick": 0
+     },
+     "on": "Archaeologists found",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Troy VII destruction layer",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "tag": "Troy VIIa · c. 1190 BC",
+   "src": "Archaeology Magazine"
+  },
+  {
+   "say": "That looks like a city that lost a war. But nothing in the ruins tells us who attacked, or why.",
+   "v": {
+    "src": "commons",
+    "q": "Troy ruins",
+    "pick": 6
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Troy walls",
+     "pick": 1
+    }
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "The best evidence comes from outside Greece. In the Hittite archives, in what is now Turkey, scribes wrote about a kingdom called Wilusa. Most scholars link that name to Ilios, Homer's other name for Troy.",
+   "v": {
+    "src": "commons",
+    "q": "Hattusa Lion Gate",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Hattusa",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Hittite cuneiform tablet",
+      "pick": 0
+     },
+     "on": "scribes wrote",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "cuneiform tablet",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 3,
+    "title": "The Hittite Files"
+   },
+   "tag": "Hattusa · Hittite Empire"
+  },
+  {
+   "say": "Around twelve eighty B.C., the Hittite king Muwatalli the Second signed a treaty with Wilusa's king, Alaksandu. Troy was a real kingdom, with a real name.",
+   "v": {
+    "src": "commons",
+    "q": "Muwatalli II relief",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Hittite king relief",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Hittite treaty tablet",
+      "pick": 0
+     },
+     "on": "signed a treaty",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Treaty of Kadesh tablet",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "tag": "Hittite treaty · c. 1280 BC",
+   "src": "Wikipedia"
+  },
+  {
+   "say": "The Hittites also name a people called the Ahhiyawa, living across the sea. Many scholars think that means Mycenaean Greeks, Homer's Achaeans.",
+   "v": {
+    "src": "commons",
+    "q": "Mycenaean Lion Gate",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Mask of Agamemnon",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Mask of Agamemnon",
+      "pick": 0
+     },
+     "on": "Many scholars"
+    },
+    {
+     "v": {
+      "src": "commons",
+      "q": "Mycenaean warrior vase",
+      "pick": 0
+     },
+     "on": "Homer's Achaeans",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Warrior Vase Mycenae",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In one letter, a Hittite king complains to the king of Ahhiyawa about a quarrel over Wilusa, and about a troublemaking warlord named Piyamaradu.",
+   "v": {
+    "src": "commons",
+    "q": "Hittite cuneiform tablet",
+    "pick": 1
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Hittite letter tablet",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Hittite warrior relief",
+      "pick": 0
+     },
+     "on": "a troublemaking warlord",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Hittite soldiers relief",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But read those letters closely, and the quarrel stays on paper. Scholars see a diplomatic dispute, not an invasion. There's no Greek army camped at Troy in them, and no ten-year siege.",
+   "v": {
+    "src": "commons",
+    "q": "Hittite cuneiform tablet",
+    "pick": 2
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "cuneiform clay tablet letter",
+     "pick": 0
+    }
+   ],
+   "stat": {
+    "big": "0",
+    "small": "Greek armies in the Hittite letters about Wilusa",
+    "at": 1.2
+   }
+  },
+  {
+   "say": "Now, the horse. It does appear in the Odyssey, where the craftsman Epeius builds it with Athena's help.",
+   "v": {
+    "src": "commons",
+    "q": "Trojan Horse Tiepolo",
+    "pick": 1
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Trojan Horse painting",
+     "pick": 1
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Odysseus Trojan Horse vase",
+      "pick": 0
+     },
+     "on": "the craftsman Epeius",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Trojan Horse Mykonos vase",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "chapter": {
+    "n": 4,
+    "title": "The Horse"
+   },
+   "tag": "The Odyssey · c. 700 BC",
+   "src": "Wikipedia"
+  },
+  {
+   "say": "The most famous telling comes from the Roman poet Virgil, around nineteen B.C., more than a thousand years after Troy Seven A burned.",
+   "v": {
+    "src": "commons",
+    "q": "Virgil Aeneid manuscript",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Vergilius Vaticanus",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Virgil mosaic",
+      "pick": 0
+     },
+     "on": "Roman poet Virgil",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Virgil bust",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "tag": "Virgil · c. 19 BC"
+  },
+  {
+   "say": "Archaeologists have never found a trace of a giant wooden horse. So some scholars suspect a different origin. A siege engine, since ancient armies often gave their machines animal names.",
+   "v": {
+    "src": "commons",
+    "q": "Assyrian siege engine relief",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Assyrian battering ram relief",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Assyrian siege engine relief",
+      "pick": 1
+     },
+     "on": "A siege engine",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Assyrian siege Lachish relief",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Or a ship, because Homer himself calls ships sea horses. Or even an earthquake, with the horse as a symbol of Poseidon. We can't be sure which, if any, is right.",
+   "v": {
+    "src": "commons",
+    "q": "ancient Greek ship vase",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Greek trireme painting",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Poseidon statue",
+      "pick": 0
+     },
+     "on": "Or even an earthquake",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Poseidon",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So what's the verdict? Troy was a real city, and around twelve hundred B.C. it was probably destroyed by war.",
+   "v": {
+    "src": "commons",
+    "q": "Troy ruins",
+    "pick": 7
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Hisarlik Troy ruins walls",
+     "pick": 1
+    }
+   ],
+   "chapter": {
+    "n": 5,
+    "title": "The Verdict"
+   }
+  },
+  {
+   "say": "But Homer composed his poems centuries later, at the end of a long oral tradition. Details like Helen, a thousand ships, and a ten-year siege can't be confirmed.",
+   "v": {
+    "src": "commons",
+    "q": "Homer bust",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Homer",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Helen of Troy painting",
+      "pick": 0
+     },
+     "on": "Details like Helen",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "Helen of Troy",
+       "pick": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "As the excavator Manfred Korfmann put it, several armed conflicts around twelve hundred B.C. are more likely than not. Whether they became one single war, nobody knows.",
+   "v": {
+    "src": "commons",
+    "q": "Troy excavation Korfmann",
+    "pick": 1
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Troy ruins",
+     "pick": 8
+    }
+   ]
+  },
+  {
+   "say": "So the myth isn't pure fantasy, and it isn't a record either. It's a memory, stretched across centuries.",
+   "v": {
+    "src": "video",
+    "q": "candle burning dark",
+    "pick": 1
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "Troy ruins",
+      "pick": 9
+     },
+     "on": "a memory"
+    }
+   ]
+  },
+  {
+   "say": "If you like history that checks its sources, subscribe. Next time: what really happened to the Maya cities?",
+   "v": {
+    "src": "commons",
+    "q": "Maya temple Tikal",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "Tikal",
+     "pick": 0
+    }
+   ],
+   "pause": 1.2
+  }
+ ],
+ "disclosure": "Disclosure: the narration is an AI-generated voice, and the script was drafted with AI assistance and checked against the sources above. Images are historical works from Wikimedia Commons (credits above); atmospheric footage is from Pixabay."
+}
