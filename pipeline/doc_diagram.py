@@ -277,9 +277,11 @@ class Diagram:
 
     def _draw_cell(self, img, lt):
         dots, glow = self._layers()
-        for (x, y) in self.stored_a:
+        for j, (x, y) in enumerate(self.stored_a):
+            x += 3.0 * math.sin(lt * 1.6 + j * 1.3); y += 2.0 * math.cos(lt * 1.3 + j)
+            pulse = 0.75 + 0.25 * math.sin(lt * 2.2 + j)
             self._dot(dots, x, y, 9, AMBER)
-            self._dot(glow, x, y, 15, AMBER, 0.8)
+            self._dot(glow, x, y, 15, AMBER, 0.8 * pulse)
         self._composite(img, dots, glow)
 
     def _layers(self):
@@ -361,6 +363,12 @@ class Diagram:
             col = tuple(b.get("col", AMBER))
             cv2.rectangle(img, (x - 110, base_y - h), (x + 110, base_y), col, -1)
             cv2.rectangle(img, (x - 110, base_y - h), (x + 110, base_y), (255, 255, 255), 2, cv2.LINE_AA)
+            sx = int(((lt * 160) % 520) - 200)  # slow light sweep across the bar
+            sh = img[base_y - h:base_y, x - 110:x + 110].astype(np.int16)
+            if sh.size:
+                cols = np.arange(x - 110, x + 110)
+                band = np.clip(1 - np.abs(cols - (x - 110 + sx)) / 60.0, 0, 1)[None, :, None] * 45
+                img[base_y - h:base_y, x - 110:x + 110] = np.clip(sh + band, 0, 255).astype(np.uint8)
             val = f"{b['v'] * g:.1f} V" if g < 0.999 else f"{b['v']:g} V"
             key = (i, val)
             if key not in self.vol_lab:
@@ -373,6 +381,8 @@ class Diagram:
             f = ease((lt - self.tl_at[i]) / 0.5)
             if f > 0:
                 cv2.circle(img, (x, self.tl_y), int(11 * f), AMBER, -1, cv2.LINE_AA)
+                r = 22 + 5 * math.sin(lt * 2.6 + i)
+                cv2.circle(img, (x, self.tl_y), int(r), AMBER, 2, cv2.LINE_AA)
 
     # ------------------------------------------------------------------ preview
     def preview(self, path):

@@ -1,0 +1,490 @@
+{
+ "id": "battery-01",
+ "active": true,
+ "render": false,
+ "title": "How Does a Lithium-Ion Battery Work?",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "-3%",
+ "captions": true,
+ "thumbs": [],
+ "description": "How does a lithium-ion battery actually work? Animated diagrams show what is inside a cell, how lithium ions and electrons move when you use it and when you charge it, and the story of the three scientists who won the 2019 Nobel Prize in Chemistry for building it.",
+ "sources": [
+  "U.S. Department of Energy, How Does a Lithium-Ion Battery Work? https://www.energy.gov/eere/articles/how-does-lithium-ion-battery-work",
+  "The Nobel Prize in Chemistry 2019, Press release https://www.nobelprize.org/prizes/chemistry/2019/press-release/",
+  "Argonne National Laboratory, Science 101: Batteries https://www.anl.gov/science-101/batteries",
+  "Wikipedia, Lithium-ion battery https://en.wikipedia.org/wiki/Lithium-ion_battery"
+ ],
+ "outro": {
+  "title": "Sources",
+  "lines": [
+   "U.S. Department of Energy",
+   "Nobel Prize committee",
+   "Argonne National Laboratory",
+   "",
+   "Image credits in the description"
+  ]
+ },
+ "shots": [
+  {
+   "say": "Right now, lithium ions are moving back and forth inside the battery in your pocket. Here is how a lithium-ion battery really works.",
+   "v": {
+    "src": "commons",
+    "q": "smartphone battery",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "mobile phone",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "diagram",
+      "kind": "discharge",
+      "title": "Inside your phone's battery",
+      "sub": "lithium ions shuttle between two electrodes"
+     },
+     "on": "lithium ions are moving"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "A battery doesn't hold electricity the way a bucket holds water. It holds lithium, and it moves that lithium from one side to the other.",
+   "v": {
+    "src": "commons",
+    "q": "lithium-ion battery cell",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "lithium ion battery",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "diagram",
+      "kind": "cell",
+      "title": "Inside a lithium-ion cell"
+     },
+     "on": "It holds lithium"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "In the next few minutes: what is inside a cell, what happens when you use it, what happens when you charge it, and who figured it out.",
+   "v": {
+    "src": "commons",
+    "q": "laptop battery",
+    "pick": 0
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "battery pack",
+     "pick": 0
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "A lithium-ion cell has two electrodes. The anode is usually graphite, a form of carbon. The cathode is typically a metal oxide, such as lithium cobalt oxide.",
+   "v": {
+    "src": "diagram",
+    "kind": "cell",
+    "title": "Inside a lithium-ion cell"
+   },
+   "alt": [],
+   "chapter": {
+    "n": 1,
+    "title": "Inside the Cell"
+   },
+   "tag": "Anode and cathode",
+   "src": "U.S. Dept. of Energy"
+  },
+  {
+   "say": "Between them sits the electrolyte, a liquid that lets lithium ions travel across, and a thin separator that stops electrons from taking a shortcut through the cell.",
+   "v": {
+    "src": "diagram",
+    "kind": "cell",
+    "title": "Inside a lithium-ion cell",
+    "reveal": [
+     0.2,
+     0.4,
+     0.8,
+     3.6,
+     7.0
+    ]
+   },
+   "alt": [],
+   "src": "U.S. Dept. of Energy"
+  },
+  {
+   "say": "Outside the cell, two current collectors connect the electrodes to the circuit. In a phone, that circuit is the phone.",
+   "v": {
+    "src": "diagram",
+    "kind": "cell",
+    "title": "Inside a lithium-ion cell",
+    "reveal": [
+     0.2,
+     0.4,
+     0.6,
+     0.8,
+     2.0
+    ]
+   },
+   "alt": [],
+   "pause": 0.35
+  },
+  {
+   "say": "Both electrodes are built to store lithium. That is all this battery really does: it moves lithium from one shelf to the other, and back.",
+   "v": {
+    "src": "diagram",
+    "kind": "cell",
+    "title": "Two shelves for lithium",
+    "reveal": [
+     0.2,
+     0.4,
+     0.6,
+     0.8,
+     1.0
+    ]
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "lithium battery electrodes",
+     "pick": 0
+    }
+   ],
+   "pause": 0.4,
+   "stat": {
+    "big": "2",
+    "small": "electrodes that both store lithium",
+    "at": 2.0
+   }
+  },
+  {
+   "say": "When you use your phone, the anode releases lithium ions. They swim through the electrolyte, across the separator, and settle into the cathode.",
+   "v": {
+    "src": "diagram",
+    "kind": "discharge",
+    "title": "Using the battery",
+    "sub": "lithium ions move to the cathode"
+   },
+   "alt": [],
+   "chapter": {
+    "n": 2,
+    "title": "Using It"
+   },
+   "tag": "Discharging",
+   "src": "U.S. Dept. of Energy · Argonne"
+  },
+  {
+   "say": "The electrons can't follow, because the separator blocks them. So they take the long way round, through the outside circuit. That flow of electrons is the electricity that lights your screen.",
+   "v": {
+    "src": "diagram",
+    "kind": "discharge",
+    "title": "Using the battery",
+    "sub": "lithium ions move to the cathode"
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "smartphone screen",
+     "pick": 0
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "Charging runs the whole thing in reverse. The charger pushes electrons back into the anode, and lithium ions follow them through the electrolyte, back to where they started.",
+   "v": {
+    "src": "diagram",
+    "kind": "charge",
+    "title": "Charging the battery",
+    "sub": "lithium ions move back to the anode"
+   },
+   "alt": [],
+   "chapter": {
+    "n": 3,
+    "title": "Charging It"
+   },
+   "tag": "Charging",
+   "src": "U.S. Dept. of Energy"
+  },
+  {
+   "say": "Then it can do it all again. A good cell repeats this cycle hundreds of times before its performance fades.",
+   "v": {
+    "src": "diagram",
+    "kind": "charge",
+    "title": "Charging the battery",
+    "sub": "lithium ions move back to the anode"
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "electric car charging",
+     "pick": 0
+    }
+   ],
+   "cuts": [
+    {
+     "v": {
+      "src": "commons",
+      "q": "electric car charging",
+      "pick": 0
+     },
+     "on": "hundreds of times",
+     "alt": [
+      {
+       "src": "commons",
+       "q": "electric vehicle charging station",
+       "pick": 0
+      }
+     ]
+    }
+   ],
+   "pause": 0.35,
+   "stat": {
+    "big": "100s",
+    "small": "of charge cycles before performance fades",
+    "at": 2.0
+   }
+  },
+  {
+   "say": "The idea took decades. In the nineteen seventies, Stanley Whittingham built a battery with a titanium disulfide cathode and a lithium metal anode. It gave just over two volts. But lithium metal is so reactive that the battery was too explosive to be practical.",
+   "v": {
+    "src": "diagram",
+    "kind": "timeline",
+    "title": "Who built it",
+    "nodes": [
+     [
+      "1970s",
+      "Whittingham",
+      "Lithium metal and titanium disulfide: just over 2 volts, but too reactive"
+     ],
+     [
+      "1980",
+      "Goodenough",
+      "Cobalt oxide cathode: up to 4 volts"
+     ],
+     [
+      "1985",
+      "Yoshino",
+      "Carbon anode: the first commercially viable cell"
+     ],
+     [
+      "1991",
+      "On sale",
+      "Lithium-ion batteries reach the market"
+     ],
+     [
+      "2019",
+      "Nobel Prize",
+      "Chemistry, shared by all three"
+     ]
+    ],
+    "at": [
+     0.5,
+     90,
+     90,
+     90,
+     90
+    ]
+   },
+   "alt": [],
+   "chapter": {
+    "n": 4,
+    "title": "Who Built It"
+   },
+   "tag": "1970s",
+   "src": "Nobel Prize committee"
+  },
+  {
+   "say": "In nineteen eighty, John Goodenough showed that a cobalt oxide cathode, with lithium ions slotted into it, could give up to four volts. Nearly double the voltage.",
+   "v": {
+    "src": "diagram",
+    "kind": "volts",
+    "title": "Voltage per cell",
+    "bars": [
+     {
+      "label": "Titanium disulfide",
+      "sub": "1970s",
+      "v": 2,
+      "col": [
+       220,
+       120,
+       70
+      ]
+     },
+     {
+      "label": "Cobalt oxide",
+      "sub": "1980",
+      "v": 4,
+      "col": [
+       255,
+       184,
+       64
+      ]
+     }
+    ],
+    "note": "Nearly double",
+    "note_at": 4.4,
+    "grow_at": 0.5,
+    "stagger": 1.4
+   },
+   "alt": [],
+   "src": "Nobel Prize committee"
+  },
+  {
+   "say": "Then in nineteen eighty-five, Akira Yoshino swapped the dangerous lithium metal for petroleum coke, a carbon material. That gave the world its first commercially viable lithium-ion battery.",
+   "v": {
+    "src": "diagram",
+    "kind": "timeline",
+    "title": "Who built it",
+    "nodes": [
+     [
+      "1970s",
+      "Whittingham",
+      "Lithium metal and titanium disulfide: just over 2 volts, but too reactive"
+     ],
+     [
+      "1980",
+      "Goodenough",
+      "Cobalt oxide cathode: up to 4 volts"
+     ],
+     [
+      "1985",
+      "Yoshino",
+      "Carbon anode: the first commercially viable cell"
+     ],
+     [
+      "1991",
+      "On sale",
+      "Lithium-ion batteries reach the market"
+     ],
+     [
+      "2019",
+      "Nobel Prize",
+      "Chemistry, shared by all three"
+     ]
+    ],
+    "at": [
+     -9,
+     -9,
+     0.4,
+     90,
+     90
+    ]
+   },
+   "alt": [],
+   "tag": "1985",
+   "src": "Nobel Prize committee"
+  },
+  {
+   "say": "Lithium-ion batteries reached the market in nineteen ninety-one. And in twenty nineteen, Whittingham, Goodenough and Yoshino shared the Nobel Prize in Chemistry.",
+   "v": {
+    "src": "diagram",
+    "kind": "timeline",
+    "title": "Who built it",
+    "nodes": [
+     [
+      "1970s",
+      "Whittingham",
+      "Lithium metal and titanium disulfide: just over 2 volts, but too reactive"
+     ],
+     [
+      "1980",
+      "Goodenough",
+      "Cobalt oxide cathode: up to 4 volts"
+     ],
+     [
+      "1985",
+      "Yoshino",
+      "Carbon anode: the first commercially viable cell"
+     ],
+     [
+      "1991",
+      "On sale",
+      "Lithium-ion batteries reach the market"
+     ],
+     [
+      "2019",
+      "Nobel Prize",
+      "Chemistry, shared by all three"
+     ]
+    ],
+    "at": [
+     -9,
+     -9,
+     -9,
+     0.4,
+     3.2
+    ]
+   },
+   "alt": [],
+   "tag": "Nobel Prize · 2019",
+   "src": "Nobel Prize committee"
+  },
+  {
+   "say": "So here is the short version. Lithium ions shuttle between two electrodes, inside the cell. Electrons are forced around the outside, and that is your power. Charging just pushes everything back.",
+   "v": {
+    "src": "diagram",
+    "kind": "discharge",
+    "title": "Using the battery",
+    "sub": "lithium ions move to the cathode"
+   },
+   "alt": [],
+   "cuts": [
+    {
+     "v": {
+      "src": "diagram",
+      "kind": "charge",
+      "title": "Charging the battery",
+      "sub": "lithium ions move back to the anode"
+     },
+     "on": "Charging just pushes"
+    }
+   ],
+   "chapter": {
+    "n": 5,
+    "title": "The Short Version"
+   }
+  },
+  {
+   "say": "A battery isn't magic. It is a controlled trade of lithium between two materials, repeated again and again.",
+   "v": {
+    "src": "diagram",
+    "kind": "cell",
+    "title": "Inside a lithium-ion cell"
+   },
+   "alt": [],
+   "pause": 0.45
+  },
+  {
+   "say": "If you like science that checks its sources, subscribe. There's more where this came from.",
+   "v": {
+    "src": "commons",
+    "q": "lithium-ion battery cell",
+    "pick": 1
+   },
+   "alt": [
+    {
+     "src": "commons",
+     "q": "laptop battery",
+     "pick": 1
+    }
+   ],
+   "pause": 1.2
+  }
+ ],
+ "disclosure": "Disclosure: the narration is an AI-generated voice, and the script was drafted with AI assistance and checked against the sources above. Diagrams are original animations made for this video; photographs are from Wikimedia Commons (credits above)."
+}
