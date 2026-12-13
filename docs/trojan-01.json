@@ -124,9 +124,8 @@
    "say": "Here is what the evidence actually says, and where it runs out.",
    "v": {
     "src": "commons",
-    "q": "Troy archeological site",
-    "pick": 3,
-    "file": "File:Troy archeological site (8708438).jpg"
+    "q": "Troy excavations Hisarlik",
+    "pick": 3
    },
    "alt": [
     {
@@ -141,9 +140,8 @@
    "say": "Let's start with the easy part. Troy was real. Its ruins sit on a hill called Hisarlik, in northwestern Turkey.",
    "v": {
     "src": "commons",
-    "q": "Troy archeological site",
-    "pick": 2,
-    "file": "File:Troy archeological site (8708437).jpg"
+    "q": "Troy excavations Hisarlik",
+    "pick": 2
    },
    "alt": [
     {
@@ -179,25 +177,20 @@
    "say": "In the eighteen seventies, the German businessman Heinrich Schliemann dug into the hill, convinced he had found Homer's city.",
    "v": {
     "src": "commons",
-    "q": "Heinrich Schliemann",
-    "pick": 1
+    "q": "Troy and its remains plan",
+    "pick": 0,
+    "file": "File:Troy and its remains plan ilium huge.jpg"
    },
    "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
-      "q": "Troy and its remains Schliemann plan",
-      "pick": 0
+      "q": "Heinrich Schliemann",
+      "pick": 0,
+      "file": "File:Heinrich Schliemann Kohn BNF Gallica.jpg"
      },
-     "on": "dug into the hill",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Ilios city and country of the Trojans Schliemann",
-       "pick": 0
-      }
-     ]
+     "on": "dug into the hill"
     }
    ],
    "tag": "Troy · 1870s",
@@ -255,9 +248,8 @@
     {
      "v": {
       "src": "commons",
-      "q": "Troy archeological site",
-      "pick": 2,
-      "file": "File:Troy archeological site (8709562).jpg"
+      "q": "Troy excavations Hisarlik",
+      "pick": 0
      },
      "on": "a large lower town"
     }
@@ -345,21 +337,11 @@
    "say": "The best evidence comes from outside Greece. In the Hittite archives, in what is now Turkey, scribes wrote about a kingdom called Wilusa. Most scholars link that name to Ilios, Homer's other name for Troy.",
    "v": {
     "src": "commons",
-    "q": "Hattusa Lions Gate Bogazkale",
-    "pick": 0
+    "q": "Hittite Kingdom",
+    "pick": 0,
+    "file": "File:Hittite Kingdom.png"
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Hittite Empire map",
-     "pick": 0
-    },
-    {
-     "src": "commons",
-     "q": "Hattusha Hittite capital ruins",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
@@ -387,16 +369,11 @@
    "say": "Around twelve eighty B.C., the Hittite king Muwatalli the Second signed a treaty with Wilusa's king, Alaksandu. Troy was a real kingdom, with a real name.",
    "v": {
     "src": "commons",
-    "q": "Hittite Empire map 1300 BC",
-    "pick": 0
+    "q": "Konigstor plan Hattusa",
+    "pick": 0,
+    "file": "File:Königstor Plan nach Puchstein.jpg"
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Hittite Empire",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
@@ -447,31 +424,19 @@
    "say": "In one letter, a Hittite king complains to the king of Ahhiyawa about a quarrel over Wilusa, and about a troublemaking warlord named Piyamaradu.",
    "v": {
     "src": "commons",
-    "q": "Hittite cuneiform tablet",
-    "pick": 1
+    "q": "archaeology of the cuneiform inscriptions tablet",
+    "pick": 0,
+    "file": "File:The archæology of the cuneiform inscriptions (1908) (14596536490).jpg"
    },
-   "alt": [
-    {
-     "src": "commons",
-     "q": "Hittite letter tablet",
-     "pick": 0
-    }
-   ],
+   "alt": [],
    "cuts": [
     {
      "v": {
       "src": "commons",
-      "q": "Hattusa King's Gate relief warrior",
+      "q": "Hittite cuneiform tablet",
       "pick": 0
      },
-     "on": "a troublemaking warlord",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Hittite relief Alaca Hoyuk",
-       "pick": 0
-      }
-     ]
+     "on": "a troublemaking warlord"
     }
    ]
   },
@@ -673,9 +638,8 @@
    "say": "As the excavator Manfred Korfmann put it, several armed conflicts around twelve hundred B.C. are more likely than not. Whether they became one single war, nobody knows.",
    "v": {
     "src": "commons",
-    "q": "Troy archeological site",
-    "pick": 4,
-    "file": "File:Troy archeological site (8708438).jpg"
+    "q": "Troy excavations Hisarlik",
+    "pick": 3
    },
    "alt": [
     {
