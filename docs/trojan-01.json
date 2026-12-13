@@ -123,9 +123,10 @@
   {
    "say": "Here is what the evidence actually says, and where it runs out.",
    "v": {
-    "src": "video",
-    "q": "ancient ruins fog",
-    "pick": 0
+    "src": "commons",
+    "q": "Troy archeological site",
+    "pick": 3,
+    "file": "File:Troy archeological site (8708438).jpg"
    },
    "alt": [
     {
@@ -140,8 +141,9 @@
    "say": "Let's start with the easy part. Troy was real. Its ruins sit on a hill called Hisarlik, in northwestern Turkey.",
    "v": {
     "src": "commons",
-    "q": "Troy archaeological site Hisarlik",
-    "pick": 1
+    "q": "Troy archeological site",
+    "pick": 2,
+    "file": "File:Troy archeological site (8708437).jpg"
    },
    "alt": [
     {
@@ -185,14 +187,14 @@
     {
      "v": {
       "src": "commons",
-      "q": "Schliemann Troy excavation 1870s",
+      "q": "Troy and its remains Schliemann plan",
       "pick": 0
      },
      "on": "dug into the hill",
      "alt": [
       {
        "src": "commons",
-       "q": "Troy Schliemann trench",
+       "q": "Ilios city and country of the Trojans Schliemann",
        "pick": 0
       }
      ]
@@ -205,7 +207,7 @@
    "say": "He did find a city. But the layer he celebrated turned out to be about a thousand years too early to match the age of the Mycenaean palaces.",
    "v": {
     "src": "commons",
-    "q": "Priam's Treasure Schliemann",
+    "q": "Sophia Schliemann wearing Treasure of Priam",
     "pick": 0
    },
    "alt": [
@@ -219,8 +221,9 @@
     {
      "v": {
       "src": "commons",
-      "q": "Troy II wall",
-      "pick": 0
+      "q": "Troy II",
+      "pick": 0,
+      "file": "File:Troy II.jpg"
      },
      "on": "But the layer",
      "alt": [
@@ -237,8 +240,9 @@
    "say": "Later excavations, led by Manfred Korfmann until two thousand and five, found something bigger: a large lower town around the citadel, defended by a ditch.",
    "v": {
     "src": "commons",
-    "q": "Troy excavation Korfmann",
-    "pick": 0
+    "q": "Mycenaean Troy plan",
+    "pick": 0,
+    "file": "File:Mycenaean Troy p040-Plan III.jpg"
    },
    "alt": [
     {
@@ -251,17 +255,11 @@
     {
      "v": {
       "src": "commons",
-      "q": "Troy VII lower town",
-      "pick": 0
+      "q": "Troy archeological site",
+      "pick": 2,
+      "file": "File:Troy archeological site (8709562).jpg"
      },
-     "on": "a large lower town",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Troy ruins",
-       "pick": 4
-      }
-     ]
+     "on": "a large lower town"
     }
    ],
    "tag": "Troy · 1987–2005",
@@ -271,8 +269,9 @@
    "say": "Troy was rebuilt many times. Around thirteen hundred B.C., one version of the city was wrecked, probably by an earthquake. No fire. No victims in the rubble.",
    "v": {
     "src": "commons",
-    "q": "Troy VI wall",
-    "pick": 2
+    "q": "Troy Walls",
+    "pick": 0,
+    "file": "File:Troy Walls.jpg"
    },
    "alt": [
     {
@@ -285,8 +284,9 @@
     {
      "v": {
       "src": "commons",
-      "q": "collapsed masonry earthquake ruins",
-      "pick": 0
+      "q": "Troy VI wall",
+      "pick": 0,
+      "file": "File:Troy VI House VI M southwest wall (1991).jpg"
      },
      "on": "probably by an earthquake"
     }
@@ -300,14 +300,14 @@
   {
    "say": "But the next city, called Troy Seven A, ended differently. Around twelve hundred to eleven eighty B.C., it burned. Archaeologists found skeletons, and heaps of sling stones.",
    "v": {
-    "src": "video",
-    "q": "fire flames dark",
+    "src": "commons",
+    "q": "Elsheimer Burning of Troy",
     "pick": 0
    },
    "alt": [
     {
-     "src": "commons",
-     "q": "Troy VIIa",
+     "src": "video",
+     "q": "fire flames dark",
      "pick": 0
     }
    ],
@@ -315,17 +315,10 @@
     {
      "v": {
       "src": "commons",
-      "q": "sling stones ancient",
+      "q": "Fall of Troy Giorgio Ghisi engraving",
       "pick": 0
      },
-     "on": "Archaeologists found",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Troy VII destruction layer",
-       "pick": 0
-      }
-     ]
+     "on": "Archaeologists found"
     }
    ],
    "tag": "Troy VIIa · c. 1190 BC",
@@ -335,8 +328,9 @@
    "say": "That looks like a city that lost a war. But nothing in the ruins tells us who attacked, or why.",
    "v": {
     "src": "commons",
-    "q": "Troy ruins",
-    "pick": 6
+    "q": "Troy Ramp",
+    "pick": 0,
+    "file": "File:Troy Ramp.jpg"
    },
    "alt": [
     {
@@ -351,13 +345,18 @@
    "say": "The best evidence comes from outside Greece. In the Hittite archives, in what is now Turkey, scribes wrote about a kingdom called Wilusa. Most scholars link that name to Ilios, Homer's other name for Troy.",
    "v": {
     "src": "commons",
-    "q": "Hattusa Lion Gate",
+    "q": "Hattusa Lions Gate Bogazkale",
     "pick": 0
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Hattusa",
+     "q": "Hittite Empire map",
+     "pick": 0
+    },
+    {
+     "src": "commons",
+     "q": "Hattusha Hittite capital ruins",
      "pick": 0
     }
    ],
@@ -388,13 +387,13 @@
    "say": "Around twelve eighty B.C., the Hittite king Muwatalli the Second signed a treaty with Wilusa's king, Alaksandu. Troy was a real kingdom, with a real name.",
    "v": {
     "src": "commons",
-    "q": "Muwatalli II relief",
+    "q": "Hittite Empire map 1300 BC",
     "pick": 0
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Hittite king relief",
+     "q": "Hittite Empire",
      "pick": 0
     }
    ],
@@ -402,17 +401,10 @@
     {
      "v": {
       "src": "commons",
-      "q": "Hittite treaty tablet",
-      "pick": 0
+      "q": "Hittite cuneiform tablet",
+      "pick": 1
      },
-     "on": "signed a treaty",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Treaty of Kadesh tablet",
-       "pick": 0
-      }
-     ]
+     "on": "signed a treaty"
     }
    ],
    "tag": "Hittite treaty · c. 1280 BC",
@@ -444,17 +436,10 @@
     {
      "v": {
       "src": "commons",
-      "q": "Mycenaean warrior vase",
+      "q": "Mycenaean Age map",
       "pick": 0
      },
-     "on": "Homer's Achaeans",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Warrior Vase Mycenae",
-       "pick": 0
-      }
-     ]
+     "on": "Homer's Achaeans"
     }
    ]
   },
@@ -476,14 +461,14 @@
     {
      "v": {
       "src": "commons",
-      "q": "Hittite warrior relief",
+      "q": "Hattusa King's Gate relief warrior",
       "pick": 0
      },
      "on": "a troublemaking warlord",
      "alt": [
       {
        "src": "commons",
-       "q": "Hittite soldiers relief",
+       "q": "Hittite relief Alaca Hoyuk",
        "pick": 0
       }
      ]
@@ -528,17 +513,10 @@
     {
      "v": {
       "src": "commons",
-      "q": "Odysseus Trojan Horse vase",
+      "q": "Tiepolo Construction du cheval de Troie",
       "pick": 0
      },
-     "on": "the craftsman Epeius",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Trojan Horse Mykonos vase",
-       "pick": 0
-      }
-     ]
+     "on": "the craftsman Epeius"
     }
    ],
    "chapter": {
@@ -552,13 +530,13 @@
    "say": "The most famous telling comes from the Roman poet Virgil, around nineteen B.C., more than a thousand years after Troy Seven A burned.",
    "v": {
     "src": "commons",
-    "q": "Virgil Aeneid manuscript",
+    "q": "Virgil mosaic in the Bardo National Museum",
     "pick": 0
    },
    "alt": [
     {
      "src": "commons",
-     "q": "Vergilius Vaticanus",
+     "q": "Virgil mosaic",
      "pick": 0
     }
    ],
@@ -566,17 +544,10 @@
     {
      "v": {
       "src": "commons",
-      "q": "Virgil mosaic",
+      "q": "Vergilius Vaticanus",
       "pick": 0
      },
-     "on": "Roman poet Virgil",
-     "alt": [
-      {
-       "src": "commons",
-       "q": "Virgil bust",
-       "pick": 0
-      }
-     ]
+     "on": "around nineteen"
     }
    ],
    "tag": "Virgil · c. 19 BC"
@@ -649,8 +620,9 @@
    "say": "So what's the verdict? Troy was a real city, and around twelve hundred B.C. it was probably destroyed by war.",
    "v": {
     "src": "commons",
-    "q": "Troy ruins",
-    "pick": 7
+    "q": "Legendary walls of Troy",
+    "pick": 0,
+    "file": "File:Legendary walls of Troy (8708672267).jpg"
    },
    "alt": [
     {
@@ -668,8 +640,9 @@
    "say": "But Homer composed his poems centuries later, at the end of a long oral tradition. Details like Helen, a thousand ships, and a ten-year siege can't be confirmed.",
    "v": {
     "src": "commons",
-    "q": "Homer bust",
-    "pick": 0
+    "q": "Bust Homer British Museum",
+    "pick": 0,
+    "file": "File:Bust Homer BM 1825.jpg"
    },
    "alt": [
     {
@@ -700,8 +673,9 @@
    "say": "As the excavator Manfred Korfmann put it, several armed conflicts around twelve hundred B.C. are more likely than not. Whether they became one single war, nobody knows.",
    "v": {
     "src": "commons",
-    "q": "Troy excavation Korfmann",
-    "pick": 1
+    "q": "Troy archeological site",
+    "pick": 4,
+    "file": "File:Troy archeological site (8708438).jpg"
    },
    "alt": [
     {
@@ -723,8 +697,8 @@
     {
      "v": {
       "src": "commons",
-      "q": "Troy ruins",
-      "pick": 9
+      "q": "East Gate Complex of Troy VI",
+      "pick": 0
      },
      "on": "a memory"
     }
