@@ -19,7 +19,7 @@
   {
    "layout": "hero",
    "bg": 3,
-   "face": 13,
+   "face": 0,
    "text": "HOW IT|WORKS",
    "glow": false,
    "dark": 0.55,
@@ -48,13 +48,15 @@
    "say": "Right now, lithium ions are moving back and forth inside the battery in your pocket. Here is how a lithium-ion battery really works.",
    "v": {
     "src": "commons",
-    "q": "smartphone battery",
-    "pick": 3
+    "q": "Worn-out Lithium-ion battery",
+    "pick": 0,
+    "id": "phone",
+    "file": "File:Worn-out Lithium-ion battery 001.jpg"
    },
    "alt": [
     {
      "src": "commons",
-     "q": "mobile phone",
+     "q": "smartphone battery",
      "pick": 0
     }
    ],
@@ -104,7 +106,7 @@
    "v": {
     "src": "commons",
     "q": "laptop battery",
-    "pick": 2
+    "pick": 1
    },
    "alt": [
     {
@@ -127,9 +129,7 @@
    "chapter": {
     "n": 1,
     "title": "Inside the Cell"
-   },
-   "tag": "Anode and cathode",
-   "src": "U.S. Dept. of Energy"
+   }
   },
   {
    "say": "Between them sits the electrolyte, a liquid that lets lithium ions travel across, and a thin separator that stops electrons from taking a shortcut through the cell.",
@@ -145,8 +145,7 @@
      7.0
     ]
    },
-   "alt": [],
-   "src": "U.S. Dept. of Energy"
+   "alt": []
   },
   {
    "say": "Inside the cell, two metal current collectors, one on each electrode, carry electrons to and from the outside circuit. In a phone, that circuit is the phone.",
@@ -206,9 +205,7 @@
    "chapter": {
     "n": 2,
     "title": "Using It"
-   },
-   "tag": "Discharging",
-   "src": "U.S. Dept. of Energy · Argonne"
+   }
   },
   {
    "say": "The electrons can't follow, because the separator blocks them. So they take the long way round, through the outside circuit. That flow of electrons is the electricity that lights your screen.",
@@ -240,9 +237,7 @@
    "chapter": {
     "n": 3,
     "title": "Charging It"
-   },
-   "tag": "Charging",
-   "src": "U.S. Dept. of Energy"
+   }
   },
   {
    "say": "Then it can do it all again. A good cell repeats this cycle hundreds of times before its performance fades.",
@@ -329,9 +324,7 @@
    "chapter": {
     "n": 4,
     "title": "Who Built It"
-   },
-   "tag": "1970s",
-   "src": "Nobel Prize committee"
+   }
   },
   {
    "say": "In nineteen eighty, John Goodenough showed that a cobalt oxide cathode, with lithium ions slotted into it, could give up to four volts. Nearly double the voltage.",
@@ -362,12 +355,11 @@
      }
     ],
     "note": "Nearly double",
-    "note_at": 4.4,
-    "grow_at": 0.5,
-    "stagger": 1.4
+    "note_at": 8.6,
+    "grow_at": 0.8,
+    "stagger": 5.5
    },
-   "alt": [],
-   "src": "Nobel Prize committee"
+   "alt": []
   },
   {
    "say": "Then in nineteen eighty-five, Akira Yoshino swapped the dangerous lithium metal for petroleum coke, a carbon material. That gave the world its first commercially viable lithium-ion battery.",
@@ -410,9 +402,7 @@
      90
     ]
    },
-   "alt": [],
-   "tag": "1985",
-   "src": "Nobel Prize committee"
+   "alt": []
   },
   {
    "say": "Lithium-ion batteries reached the market in nineteen ninety-one. And in twenty nineteen, Whittingham, Goodenough and Yoshino shared the Nobel Prize in Chemistry.",
@@ -455,9 +445,7 @@
      3.2
     ]
    },
-   "alt": [],
-   "tag": "Nobel Prize · 2019",
-   "src": "Nobel Prize committee"
+   "alt": []
   },
   {
    "say": "So here is the short version. Lithium ions shuttle between two electrodes, inside the cell. Electrons are forced around the outside, and that is your power. Charging just pushes everything back.",
