@@ -24,7 +24,10 @@
  "sources": [
   "Archaeology Magazine, Was There a Trojan War? https://archaeology.org/issues/online/features/was-there-a-trojan-war/",
   "Troy and the Trojan War: Archaeology, History and the Epic Traditions (Mycenaean Greece and the Homeric Tradition, eCampusOntario) https://ecampusontario.pressbooks.pub/mycenaeangreeceandhomerictradition/chapter/troy-and-the-trojan-war-archaeology-history-and-the-epic-traditions/",
-  "Wikipedia, Historicity of the Iliad / Troy VII / Trojan Horse"
+  "Wikipedia, Historicity of the Iliad https://en.wikipedia.org/wiki/Historicity_of_the_Iliad",
+  "Wikipedia, Troy VII https://en.wikipedia.org/wiki/Troy_VII",
+  "Wikipedia, Trojan Horse https://en.wikipedia.org/wiki/Trojan_Horse",
+  "Wikipedia, Tawagalawa letter https://en.wikipedia.org/wiki/Tawagalawa_letter"
  ],
  "outro": {
   "title": "Sources",
@@ -230,7 +233,7 @@
    ]
   },
   {
-   "say": "Later excavations, led by Manfred Korfmann until two thousand and five, found something bigger: a large lower town around the citadel, defended by a ditch.",
+   "say": "Later excavations, led by Manfred Korfmann until two thousand and five, found evidence of a large lower town around the citadel, protected by a ditch. Some scholars dispute how big and how important it was.",
    "v": {
     "src": "commons",
     "q": "Mycenaean Troy plan",
@@ -366,7 +369,7 @@
    "tag": "Hattusa · Hittite Empire"
   },
   {
-   "say": "Around twelve eighty B.C., the Hittite king Muwatalli the Second signed a treaty with Wilusa's king, Alaksandu. Troy was a real kingdom, with a real name.",
+   "say": "Around twelve eighty B.C., the Hittite king Muwatalli the Second signed a treaty with Wilusa's king, Alaksandu. Troy was very probably a real kingdom, known to the Hittites as Wilusa.",
    "v": {
     "src": "commons",
     "q": "Konigstor plan Hattusa",
@@ -421,7 +424,7 @@
    ]
   },
   {
-   "say": "In one letter, a Hittite king complains to the king of Ahhiyawa about a quarrel over Wilusa, and about a troublemaking warlord named Piyamaradu.",
+   "say": "In one letter, a Hittite king, probably Hattusili the Third, tells the king of Ahhiyawa that their old hostility over Wilusa has been settled, and complains about the warlord Piyamaradu.",
    "v": {
     "src": "commons",
     "q": "archaeology of the cuneiform inscriptions tablet",
@@ -436,12 +439,12 @@
       "q": "Hittite cuneiform tablet",
       "pick": 0
      },
-     "on": "a troublemaking warlord"
+     "on": "complains about"
     }
    ]
   },
   {
-   "say": "But read those letters closely, and the quarrel stays on paper. Scholars see a diplomatic dispute, not an invasion. There's no Greek army camped at Troy in them, and no ten-year siege.",
+   "say": "But the letters don't say how serious that hostility was. It could have been a war of words, or a clash of arms. There's no Greek army camped at Troy in them, and no ten-year siege.",
    "v": {
     "src": "commons",
     "q": "Hittite cuneiform tablet",
@@ -635,7 +638,7 @@
    ]
   },
   {
-   "say": "As the excavator Manfred Korfmann put it, several armed conflicts around twelve hundred B.C. are more likely than not. Whether they became one single war, nobody knows.",
+   "say": "As the excavator Manfred Korfmann put it, it is more likely than not that there were several armed conflicts in and around Troy at the end of the Late Bronze Age. Whether they became one single war, nobody knows.",
    "v": {
     "src": "commons",
     "q": "Troy excavations Hisarlik",
