@@ -1,7 +1,7 @@
 {
  "id": "maya-01",
  "active": true,
- "render": false,
+ "render": true,
  "title": "The Maya Didn't Vanish: So What Collapsed?",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "-3%",
@@ -16,8 +16,8 @@
   {
    "layout": "hero",
    "bg": 0,
-   "face": 3,
-   "text": "THE MAYA|MYTH"
+   "face": 1,
+   "text": "STILL|HERE"
   }
  ],
  "description": "The Maya never vanished, so what actually collapsed? Here is what archaeology, a 2025 stalagmite rainfall record and historians say about the end of the great Classic Maya cities, and what did not end at all.",
@@ -58,7 +58,8 @@
      "v": {
       "src": "commons",
       "q": "Maya woman Guatemala",
-      "pick": 5
+      "pick": 5,
+      "id": "woman"
      },
      "on": "Millions of Maya"
     }
@@ -314,8 +315,9 @@
    "say": "Then came the stalagmites. In twenty twenty-five, researchers led by Daniel James at University College London reported a rainfall record from a cave in Yucatan, written in annual layers of stone.",
    "v": {
     "src": "commons",
-    "q": "stalagmite cave",
-    "pick": 2
+    "q": "Hanging stalagmite",
+    "pick": 0,
+    "file": "File:Hanging stalagmite.jpg"
    },
    "alt": [
     {
