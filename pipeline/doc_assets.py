@@ -1,6 +1,6 @@
 """Asset sourcing for documentary videos: Wikimedia Commons (public domain / CC0 / CC-BY only), Pexels video + photos,
 Cloudflare FLUX as last resort. Every pick is recorded with credit text so the description can attribute it."""
-import os, re, io, json, time, hashlib, pathlib, html
+import json, os, re, io, time, hashlib, pathlib, html
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
@@ -176,6 +176,10 @@ def candidates(spec):
             return pexels_video_search(q) or pixabay_video_search(q)
         if s == "photo":
             return pexels_photo_search(q) or pixabay_photo_search(q)
+        if s == "diagram":
+            import doc_diagram, cv2
+            fr = doc_diagram.Diagram(spec).frame(spec.get("preview", 9.0), 12.0)
+            return [{"src": "diagram", "title": "diagram:" + spec.get("kind", ""), "thumb": None, "thumb_img": Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)), "license": "original", "artist": "", "page": "", "spec": spec}]
         if s == "flux":
             return [{"src": "flux", "title": "AI illustration", "prompt": q, "thumb": None, "license": "AI-generated", "artist": "", "page": ""}]
     except Exception as e:
@@ -203,6 +207,11 @@ def fetch(c, key):
         if not p.exists():
             p.write_bytes(_get(c["link"]).content)
         return {"kind": "video", "path": str(p)}
+    if c["src"] == "diagram":
+        import doc_diagram
+        p = CACHE / f"{h}.png"
+        doc_diagram.Diagram(c["spec"]).preview(p)
+        return {"kind": "diagram", "path": str(p)}
     if c["src"] == "flux":
         p = CACHE / f"{h}.jpg"
         if not p.exists() and not flux(c["prompt"], str(p)):
@@ -221,7 +230,7 @@ def resolve_shot(i, shot):
             pick = min(sp.get("pick", 0), len(cs) - 1)
             c = dict(cs[pick])
             try:
-                got = fetch(c, f"{sp.get('src')}|{c.get('title')}|{c.get('link', '')}|{c.get('prompt', '')}")
+                got = fetch(c, f"{sp.get('src')}|{c.get('title')}|{c.get('link', '')}|{c.get('prompt', '')}|{json.dumps(sp, sort_keys=True) if sp.get('src') == 'diagram' else ''}")
             except Exception as e:
                 print("fetch failed", i, c.get("title"), e); got = None
             if got:

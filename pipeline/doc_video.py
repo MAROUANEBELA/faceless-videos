@@ -448,7 +448,10 @@ def main(doc_path):
     def source(i):
         if i not in cache:
             a = asset_for(i)
-            if i >= len(units):  # outro background: reuse last asset with different motion
+            if a["kind"] == "diagram":
+                import doc_diagram
+                cache[i] = doc_diagram.Diagram(a["spec"])
+            elif i >= len(units):  # outro background: reuse last asset with different motion
                 cache[i] = Still(a["path"], i + 3) if a["kind"] == "still" else Clip(a["path"], i)
             else:
                 cache[i] = Still(a["path"], i, (a.get("spec") or {}).get("tone")) if a["kind"] == "still" else Clip(a["path"], i)
