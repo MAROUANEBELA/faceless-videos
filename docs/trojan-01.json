@@ -1,7 +1,7 @@
 {
  "id": "trojan-01",
  "active": true,
- "render": false,
+ "render": true,
  "title": "Did the Trojan War Really Happen?",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "-3%",
