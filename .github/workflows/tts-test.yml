@@ -1,0 +1,20 @@
+name: Arabic TTS test
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q edge-tts==7.4.2 faster-whisper
+      - run: cd pipeline && python tts_test.py | tee ../tts_report.txt
+      - name: Upload
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          cd pipeline/out_tts && for f in *.mp3; do mv "$f" "tts-$f"; done
+          gh release upload qissati tts-*.mp3 report.json --clobber
