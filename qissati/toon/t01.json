@@ -1,0 +1,10 @@
+[{"id":"d001-maison-darija-v1",
+ "caption":"Comment dit-on « maison » en darija ? 🏠\n\nJedda enseigne, Lina répète 💛\n\nVotre enfant parle français mais pas darija ? Écrivez DARIJA en message 📩\n\n#apprendrelarabe #darija #enfantbilingue #parentsbilingues #MRE #diaspora #Maroc",
+ "headline":{"t":"Comment dit-on<br><em>« maison »</em> en darija ?","size":92,"top":120},
+ "beats":[
+  {"who":"lina","lang":"fr","say":"Jedda ! Comment on dit maison, en darija ?"},
+  {"who":"jedda","lang":"fr","say":"Écoute bien, ma chérie… on dit :","gest2":true},
+  {"who":"jedda","lang":"ar","say":"دار","card":{"ar":"دار","tr":"dar","fr":"= la maison","at":0.0},"gap":0.4},
+  {"who":"lina","lang":"ar","say":"دار","gest2":true},
+  {"who":"jedda","lang":"fr","say":"Bravo ! Et maintenant, dis-le à ta maman !"}
+ ]}]

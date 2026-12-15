@@ -1,0 +1,36 @@
+name: Render Qissati animated videos
+on:
+  push:
+    paths: ["qissati/toon/**.json", "qissati/toon.html", "pipeline/make_toon.py"]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-render every video"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: { group: qissati-toon, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Render
+        env:
+          OUT_DIR: out_toon
+          FORCE: ${{ inputs.force && '1' || '1' }}
+        run: cd pipeline && python make_toon.py ../qissati/toon/*.json
+      - name: Publish files to the "qissati" release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view qissati >/dev/null 2>&1 || gh release create qissati --title "Qissati videos" --notes "Rendered Qissati Reels"
+          shopt -s nullglob; f=(out_toon/*.mp4 out_toon/*.txt); [ ${#f[@]} -eq 0 ] && { echo "nothing to publish"; exit 0; }; gh release upload qissati "${f[@]}" --clobber

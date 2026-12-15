@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:F;src:url(../assets/qissati/Fredoka.ttf);font-weight:300 700}
+@font-face{font-family:B;src:url(../assets/qissati/BalooBhaijaan2.ttf);font-weight:400 800}
+:root{--cream:#FFF3E2;--ink:#3B2416;--or:#E4572E;--bl:#1F5FA8;--yl:#F2C14E;--soft:#7A5A45}
+html,body{margin:0;background:var(--cream)}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--cream);font-family:F,sans-serif;color:var(--ink)}
+#world{position:absolute;inset:0;transform-origin:540px 1100px}
+svg{position:absolute;inset:0}
+.c{position:absolute;left:60px;right:60px;text-align:center;line-height:1.12;font-weight:700}
+.c em{font-style:normal;color:var(--or)}
+.ar{font-family:B;direction:rtl;font-weight:800}
+.card{position:absolute;left:110px;right:110px;border-radius:44px;background:#FFF8EE;box-shadow:0 26px 60px rgba(60,30,10,.28),0 0 0 10px #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transform-origin:50% 50%}
+#cap{position:absolute;left:60px;right:60px;top:1600px;text-align:center;font-size:58px;line-height:1.35;font-weight:600}
+#cap span{display:inline-block;margin:0 6px;padding:2px 14px;border-radius:16px;background:rgba(255,248,238,.92);color:var(--ink)}
+#cap span.on{background:var(--or);color:#fff}
+#brand{position:absolute;bottom:60px;left:0;right:0;text-align:center}
+#brand div{display:inline-flex;align-items:center;gap:14px;background:rgba(255,248,238,.95);padding:12px 32px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+#brand b{font-family:B;font-size:44px;color:var(--or)}#brand span{font-size:32px;font-weight:600;color:var(--bl)}
+#bar{position:absolute;top:0;left:0;height:12px;background:var(--or)}
+</style></head><body>
+<div id="st">
+<div id="world">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3E2"/><stop offset=".55" stop-color="#F8E4C4"/><stop offset="1" stop-color="#EFC98E"/></linearGradient>
+  <linearGradient id="tbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B5703A"/><stop offset="1" stop-color="#8C4F26"/></linearGradient>
+ </defs>
+ <rect width="1080" height="1920" fill="url(#wall)"/>
+ <!-- arch window -->
+ <path d="M140 1460 L140 860 Q140 640 540 640 Q940 640 940 860 L940 1460 Z" fill="#F4D7A4" opacity=".65"/>
+ <path d="M190 1460 L190 880 Q190 700 540 700 Q890 700 890 880 L890 1460 Z" fill="#FFF3E2" opacity=".55"/>
+ <g id="lamp" transform="translate(120,640)"><line x1="0" y1="-140" x2="0" y2="-10" stroke="#B88A3A" stroke-width="6"/><path d="M-34 0 L34 0 L22 70 L-22 70Z" fill="#E4A93C"/><ellipse cx="0" cy="0" rx="34" ry="10" fill="#C98A1E"/><circle cx="0" cy="40" r="14" fill="#FFE9A8"/></g>
+ <g id="lamp2" transform="translate(960,600)"><line x1="0" y1="-140" x2="0" y2="-10" stroke="#B88A3A" stroke-width="6"/><path d="M-34 0 L34 0 L22 70 L-22 70Z" fill="#E4A93C"/><ellipse cx="0" cy="0" rx="34" ry="10" fill="#C98A1E"/><circle cx="0" cy="40" r="14" fill="#FFE9A8"/></g>
+
+ <!-- LINA -->
+ <g id="lina" transform="translate(330,1000) scale(1.2)">
+  <g id="lina_all">
+   <g id="lina_body">
+    <path d="M-175 430 L-145 170 Q0 112 145 170 L175 430 Z" fill="#F08A3C"/>
+    <ellipse cx="0" cy="160" rx="92" ry="36" fill="#fff"/>
+    <g id="lina_armL" transform="translate(-150,215)"><rect x="-27" y="-10" width="54" height="200" rx="27" fill="#F08A3C"/><circle cx="0" cy="196" r="34" fill="#B9784A"/></g>
+    <g id="lina_armR" transform="translate(150,215)"><rect x="-27" y="-10" width="54" height="200" rx="27" fill="#F08A3C"/><circle cx="0" cy="196" r="34" fill="#B9784A"/></g>
+   </g>
+   <g id="lina_head">
+    <circle cx="-158" cy="-55" r="64" fill="#2A1A14"/><circle cx="158" cy="-55" r="64" fill="#2A1A14"/>
+    <path d="M-168 -105 l-52 -22 l8 54 z M-168 -105 l36 -52 l12 50 z" fill="#F2C14E"/>
+    <path d="M168 -105 l52 -22 l-8 54 z M168 -105 l-36 -52 l-12 50 z" fill="#F2C14E"/>
+    <rect x="-32" y="100" width="64" height="70" fill="#B9784A"/>
+    <circle cx="0" cy="-22" r="140" fill="#2A1A14"/>
+    <ellipse cx="0" cy="8" rx="124" ry="122" fill="#C68A56"/>
+    <path d="M-128 -22 Q-104 -142 0 -142 Q104 -142 128 -22 Q64 -86 0 -80 Q-64 -86 -128 -22Z" fill="#2A1A14"/>
+    <circle cx="-76" cy="52" r="23" fill="#EE7A6A" opacity=".5"/><circle cx="76" cy="52" r="23" fill="#EE7A6A" opacity=".5"/>
+    <g transform="translate(-46,0)"><ellipse rx="27" ry="31" fill="#fff"/><g class="pup"><circle r="18" fill="#2B1A12"/><circle cx="-6" cy="-8" r="6" fill="#fff"/></g><g class="lid"><ellipse rx="29" ry="33" fill="#C68A56"/></g></g>
+    <g transform="translate(46,0)"><ellipse rx="27" ry="31" fill="#fff"/><g class="pup"><circle r="18" fill="#2B1A12"/><circle cx="-6" cy="-8" r="6" fill="#fff"/></g><g class="lid"><ellipse rx="29" ry="33" fill="#C68A56"/></g></g>
+    <path d="M-76 -42 Q-46 -62 -16 -44" stroke="#2A1A14" stroke-width="7" fill="none" stroke-linecap="round" class="brow"/>
+    <path d="M16 -44 Q46 -62 76 -42" stroke="#2A1A14" stroke-width="7" fill="none" stroke-linecap="round" class="brow"/>
+    <path d="M-7 28 Q0 38 7 28" stroke="#9C623A" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <g id="lina_mouth" transform="translate(0,72)"></g>
+   </g>
+  </g>
+ </g>
+
+ <!-- JEDDA -->
+ <g id="jedda" transform="translate(770,985) scale(1.17)">
+  <g id="jedda_all">
+   <g id="jedda_body">
+    <path d="M-200 450 L-165 180 Q0 118 165 180 L200 450 Z" fill="#2E8B8B"/>
+    <path d="M-52 150 L0 330 L52 150 Q0 126 -52 150Z" fill="#E4B84C"/>
+    <path d="M-200 450 L-196 400 L196 400 L200 450Z" fill="#E4B84C" opacity=".9"/>
+    <path d="M-175 190 Q-190 330 -150 440 L-105 440 Q-120 300 -95 170Z" fill="#fff"/>
+    <path d="M175 190 Q190 330 150 440 L105 440 Q120 300 95 170Z" fill="#fff"/>
+    <g id="jedda_armL" transform="translate(-178,230)"><rect x="-30" y="-10" width="60" height="210" rx="30" fill="#2E8B8B"/><circle cx="0" cy="206" r="36" fill="#D8A06C"/></g>
+    <g id="jedda_armR" transform="translate(178,230)"><rect x="-30" y="-10" width="60" height="210" rx="30" fill="#2E8B8B"/><circle cx="0" cy="206" r="36" fill="#D8A06C"/></g>
+   </g>
+   <g id="jedda_head">
+    <path d="M-175 190 Q-200 -20 -150 -110 Q0 -230 150 -110 Q200 -20 175 190 Q0 150 -175 190Z" fill="#fff"/>
+    <path d="M-110 140 Q0 170 110 140 L110 190 Q0 215 -110 190Z" fill="#E8E2D6"/>
+    <rect x="-34" y="95" width="68" height="70" fill="#D8A06C"/>
+    <ellipse cx="0" cy="10" rx="108" ry="114" fill="#D8A06C"/>
+    <path d="M-112 -12 Q-100 -118 0 -122 Q100 -118 112 -12 Q60 -70 0 -66 Q-60 -70 -112 -12Z" fill="#fff"/>
+    <path d="M-60 -52 Q-30 -62 0 -52 M20 -56 Q48 -64 70 -52" stroke="#C48E5C" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+    <circle cx="-70" cy="56" r="22" fill="#E58872" opacity=".45"/><circle cx="70" cy="56" r="22" fill="#E58872" opacity=".45"/>
+    <g transform="translate(-44,0)"><ellipse rx="22" ry="24" fill="#fff"/><g class="pup"><circle r="14" fill="#3B2416"/><circle cx="-5" cy="-6" r="5" fill="#fff"/></g><g class="lid"><ellipse rx="24" ry="26" fill="#D8A06C"/></g></g>
+    <g transform="translate(44,0)"><ellipse rx="22" ry="24" fill="#fff"/><g class="pup"><circle r="14" fill="#3B2416"/><circle cx="-5" cy="-6" r="5" fill="#fff"/></g><g class="lid"><ellipse rx="24" ry="26" fill="#D8A06C"/></g></g>
+    <circle cx="-44" cy="0" r="40" fill="none" stroke="#3A2A22" stroke-width="7"/><circle cx="44" cy="0" r="40" fill="none" stroke="#3A2A22" stroke-width="7"/><path d="M-4 -4 Q0 -10 4 -4" stroke="#3A2A22" stroke-width="6" fill="none"/>
+    <path d="M-92 -8 l-18 -6 M-92 8 l-18 6 M92 -8 l18 -6 M92 8 l18 6" stroke="#B8824E" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-72 -50 Q-44 -66 -18 -52" stroke="#B9B2A6" stroke-width="7" fill="none" stroke-linecap="round" class="brow"/>
+    <path d="M18 -52 Q44 -66 72 -50" stroke="#B9B2A6" stroke-width="7" fill="none" stroke-linecap="round" class="brow"/>
+    <path d="M-7 34 Q0 44 7 34" stroke="#A46C3E" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <g id="jedda_mouth" transform="translate(0,76)"></g>
+   </g>
+  </g>
+ </g>
+
+ <!-- table with tea -->
+ <rect x="0" y="1440" width="1080" height="150" fill="url(#tbl)"/>
+ <rect x="0" y="1440" width="1080" height="14" fill="#6E3A1A" opacity=".5"/>
+ <g transform="translate(540,1440)"><path d="M-70 0 L-50 -80 L50 -80 L70 0Z" fill="#C9A45C"/><rect x="-46" y="-100" width="92" height="24" rx="8" fill="#B58C3C"/><path d="M60 -50 Q120 -50 100 -10" stroke="#B58C3C" stroke-width="12" fill="none"/><path d="M-50 -60 Q-110 -90 -86 -110" stroke="#B58C3C" stroke-width="12" fill="none"/></g>
+ <g transform="translate(300,1440)"><path d="M-24 0 L-20 -50 L20 -50 L24 0Z" fill="#9FD8C0" opacity=".9"/><rect x="-24" y="-60" width="48" height="12" fill="#E6C77A"/></g>
+ <g transform="translate(790,1440)"><path d="M-24 0 L-20 -50 L20 -50 L24 0Z" fill="#9FD8C0" opacity=".9"/><rect x="-24" y="-60" width="48" height="12" fill="#E6C77A"/></g>
+</svg>
+</div>
+<div id="cam"></div><div id="cap"></div>
+<div id="brand"><div><b>قصتي</b><span>Qissati · @qissati.livres</span></div></div><div id="bar"></div>
+</div>
+<script>
+const D=window.DATA;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=x=>1-Math.pow(1-cl(x),3);
+const eb=x=>{x=cl(x);const c1=2.2,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const $=id=>document.getElementById(id);
+const SK={lina:'#C68A56',jedda:'#D8A06C'};
+function mouth(who,m,t){ // m 0..1 openness
+ const g=$(who+'_mouth');
+ if(m<.07){g.innerHTML=`<path d="M-30 0 Q0 ${who==='lina'?26:20} 30 0" stroke="#8A2F3A" stroke-width="7" fill="none" stroke-linecap="round"/>`;return}
+ const ry=6+34*m,rx=24+12*m;
+ g.innerHTML=`<ellipse rx="${rx}" ry="${ry}" fill="#7A1F2E"/>${m>.25?`<rect x="${-rx*.7}" y="${-ry}" width="${rx*1.4}" height="${Math.min(14,ry*.6)}" rx="5" fill="#fff"/>`:''}<ellipse cx="0" cy="${ry*.55}" rx="${rx*.55}" ry="${ry*.4}" fill="#E8707F"/>`}
+function envAt(b,t){if(!b||!b.env)return 0;const i=(t-b.t0)*30,j=Math.floor(i);if(j<0||j>=b.env.length)return 0;const a=b.env[j],c=b.env[Math.min(b.env.length-1,j+1)];return a+(c-a)*(i-j)}
+function pose(who,t,beat,speaking,u){
+ const o=who==='lina'?0:1.7,s=Math.sin;
+ const env=speaking?envAt(beat,t):0;
+ const pop=eb(cl(t/0.5))*0.12+0.88;               // quick pop-in at the very start
+ const breath=1+.012*s(2.3*t+o);
+ const all=$(who+'_all');
+ const hop=speaking?Math.max(0,s((t-beat.t0)*9))*6*env:0;
+ all.setAttribute('transform',`translate(0,${-hop}) scale(${pop*breath})`);
+ // head: bob and tilt while talking, slow tilt while listening
+ const tilt=speaking?s(t*5+o)*3*env+2*s(1.4*t+o):4*s(.9*t+o)+(u<.7?-5*s(u/.7*Math.PI):0);
+ const bob=speaking?-env*9:2*s(1.1*t+o);
+ $(who+'_head').setAttribute('transform',`translate(0,${bob}) rotate(${tilt} 0 150)`);
+ // arms: the talker lifts the OUTER arm (away from the partner) and waves it; the other rests
+ const up=speaking?cl(env*2.2):0, sw=.6+.4*s(t*6+o);
+ const ang=speaking?(25+50*up*sw):3*s(t*1.2+o);
+ const L=who==='lina';
+ const px=L?150:178, py=L?215:230;
+ const outer=$(who+(L?'_armL':'_armR')),inner=$(who+(L?'_armR':'_armL'));
+ outer.setAttribute('transform',`translate(${L?-px:px},${py}) rotate(${L?ang:-ang})`);
+ inner.setAttribute('transform',`translate(${L?px:-px},${py}) rotate(${L?-3:3})`);
+ // blink
+ const ph=(t+o*.7+1.2)%3.1,bl=ph<.14?1-Math.abs(ph-.07)/.07:0;
+ document.querySelectorAll('#'+who+' .lid').forEach(l=>{l.style.transformBox='fill-box';l.style.transformOrigin='50% 0%';l.style.transform=`scaleY(${Math.max(.001,bl)})`});
+ // eyes follow the speaker
+ const look=(beat?(beat.who===who?0:(beat.who==='lina'?-1:1)):0)*6;
+ document.querySelectorAll('#'+who+' .pup').forEach(p=>p.setAttribute('transform',`translate(${look},${speaking?0:2})`));
+ // brows lift with energy
+ document.querySelectorAll('#'+who+' .brow').forEach(p=>p.setAttribute('transform',`translate(0,${-env*7})`));
+ mouth(who,speaking?Math.min(1,env*1.15):0,t);
+}
+window.render=function(t){
+ const B=D.beats;let bi=B.findIndex(b=>t>=b.t0&&t<b.t1+.3);if(bi<0)bi=t<B[0].t0?0:B.length-1;
+ const beat=B[bi],speaking=t>=beat.t0&&t<beat.t1,u=t-beat.t0;
+ const sp=speaking?beat.who:null;
+ ['lina','jedda'].forEach(w=>pose(w,t,beat,sp===w,u));
+ // slow camera push
+ $('world').style.transform=`scale(${1+.045*t/D.dur})`;
+ // overlay html
+ let h='';
+ const H=D.headline;if(H){const e=eo(t/.35);h+=`<div class="c" style="top:${H.top||140}px;font-size:${H.size||96}px;opacity:${e};transform:translateY(${(1-e)*30}px)">${H.t}</div>`}
+ // card: last beat (<= t) that defines one
+ let cb=null;for(const b of B){if(b.card&&t>=b.t0+(b.card.at||0))cb=b}
+ if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||400,hh=C.h||400;
+  h+=`<div class="card" style="top:${top}px;height:${hh}px;opacity:${cl(p/.15)};transform:scale(${.6+.4*s})">
+  <div class="ar" style="font-size:${C.size||250}px;color:var(--bl);line-height:1.05;clip-path:inset(0 0 0 ${100-100*eo(p/.7)}%)">${C.ar}</div>
+  ${C.tr?`<div style="font-size:70px;font-weight:700;color:var(--or)">${C.tr}</div>`:''}
+  <div style="font-size:54px;font-weight:600;color:var(--soft);opacity:${eo((p-.3)/.4)}">${C.fr||''}</div></div>`}
+ if(!cb&&D.teaser){const p=t,bo=1+.06*Math.sin(t*5);h+=`<div class="card" style="top:430px;height:340px;transform:scale(${bo*(.8+.2*eb(p/.4))})"><div class="ar" style="font-size:230px;color:var(--or);line-height:1">${D.teaser}</div></div>`}
+ $('cam').innerHTML=h;
+ // captions: karaoke words of the beat being spoken
+ let cap='';if(speaking&&beat.words&&beat.words.length){const W=beat.words;let j=W.findIndex(w=>t>=beat.t0+w[0]&&t<beat.t0+w[1]+.06);if(j<0){j=-1;for(let i=0;i<W.length;i++)if(beat.t0+W[i][0]<=t)j=i}
+  const g=Math.floor(Math.max(0,j)/4)*4;cap=W.slice(g,g+4).map((w,i)=>`<span class="${g+i===j?'on':''}">${w[2]}</span>`).join(' ')}
+ const ce=$('cap');ce.innerHTML=cap;ce.style.direction=beat.rtl?'rtl':'ltr';ce.style.fontFamily=beat.rtl?'B':'F';
+ $('bar').style.width=(t/D.dur*100)+'%';
+}
+</script></body></html>
