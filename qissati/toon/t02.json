@@ -1,7 +1,7 @@
 [
  {
-  "id": "d002-dar-maison-house-v5",
-  "caption": "« دار » en français et en anglais ? 🏠\n\nدار = maison = house 💛\n\n👇 كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d002-dar-maison-house-v6",
+  "caption": "« دار » en français et en anglais ? 🏠\n\nدار = maison = house 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -29,7 +29,8 @@
     "who": "jedda",
     "lang": "ar",
     "say": "دار",
-    "gap": 0.04
+    "gap": 0.04,
+    "speak": "دَارْ"
    },
    {
     "who": "jedda",
@@ -70,14 +71,14 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.",
+    "say": "اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.",
     "rate": "-4%"
    }
   ]
  },
  {
-  "id": "d003-khobz-pain-bread-v4",
-  "caption": "« خبز » en français et en anglais ? 🥖\n\nخبز = pain = bread 💛\n\n👇 كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d003-khobz-pain-bread-v5",
+  "caption": "« خبز » en français et en anglais ? 🥖\n\nخبز = pain = bread 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -105,7 +106,8 @@
     "who": "jedda",
     "lang": "ar",
     "say": "خبز",
-    "gap": 0.04
+    "gap": 0.04,
+    "speak": "خبز"
    },
    {
     "who": "jedda",
@@ -146,14 +148,14 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.",
+    "say": "اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.",
     "rate": "-4%"
    }
   ]
  },
  {
-  "id": "d004-ma-eau-water-v4",
-  "caption": "« ماء » en français et en anglais ? 💧\n\nماء = eau = water 💛\n\n👇 كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d004-ma-eau-water-v5",
+  "caption": "« ماء » en français et en anglais ? 💧\n\nماء = eau = water 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -181,7 +183,8 @@
     "who": "jedda",
     "lang": "ar",
     "say": "ماء",
-    "gap": 0.04
+    "gap": 0.04,
+    "speak": "الماءْ."
    },
    {
     "who": "jedda",
@@ -222,7 +225,7 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.",
+    "say": "اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.",
     "rate": "-4%"
    }
   ]

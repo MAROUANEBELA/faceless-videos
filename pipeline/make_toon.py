@@ -42,7 +42,8 @@ def build(video):
         else:
             os.environ["TTS_RATE"] = b.get("rate", "+0%")
             import media; media.TTS_RATE = os.environ["TTS_RATE"]
-            mp3, dur, words = tts(b["say"], str(work / f"b{i}.mp3"), voice)
+            mp3, dur, words = tts(b.get("speak", b["say"]), str(work / f"b{i}.mp3"), voice)
+            if b.get("speak") and len(b["say"].split()) == 1: words = [[0, dur, b["say"]]]
             if not mp3: raise RuntimeError(f"{vid}: beat {i} has no voice (TTS failed)")
             env = envelope(mp3, dur)
         beats.append({"who": b["who"], "t0": round(t, 3), "t1": round(t + dur, 3), "env": env,
