@@ -1,0 +1,26 @@
+name: Darija TTS test
+on:
+  push:
+    paths: ["pipeline/tts_darija.py", ".github/workflows/tts-darija.yml"]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - run: pip install -q huggingface_hub numpy faster-whisper
+      - name: Piper
+        run: pip install -q piper-tts && cd pipeline && python tts_darija.py piper
+      - name: OuteTTS
+        run: pip install -q "outetts==0.3.3" llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu && cd pipeline && python tts_darija.py outetts
+        continue-on-error: true
+      - name: Score
+        run: cd pipeline && python tts_darija.py asr
+      - name: Upload
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: cd pipeline/out_darija && ls && gh release upload qissati darija-*.mp3 --clobber
