@@ -1,7 +1,7 @@
 [
  {
-  "id": "d002-dar-maison-house-v3",
-  "caption": "« دار » en français et en anglais ? 🏠\n\nدار = maison = house 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : vous recevez GRATUITEMENT la première page de son histoire (en arabe et en français) ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d002-dar-maison-house-v4",
+  "caption": "« دار » en français et en anglais ? 🏠\n\nدار = maison = house 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo où Jedda lui apprend des mots avec son prénom ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -16,7 +16,7 @@
    {
     "who": "jedda",
     "lang": "fr",
-    "say": "Lina ! Comment dit-on",
+    "say": "Yasmine ! Comment dit-on",
     "gap": 0.04,
     "card": {
      "ar": "دار",
@@ -70,13 +70,13 @@
    {
     "who": "jedda",
     "lang": "fr",
-    "say": "Écris son prénom en commentaire, et reçois la première page de son histoire !"
+    "say": "Écris le prénom de ton enfant en commentaire, et reçois une vidéo avec son prénom, offerte !"
    }
   ]
  },
  {
-  "id": "d003-khobz-pain-bread-v2",
-  "caption": "« خبز » en français et en anglais ? 🥖\n\nخبز = pain = bread 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : vous recevez GRATUITEMENT la première page de son histoire (en arabe et en français) ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d003-khobz-pain-bread-v3",
+  "caption": "« خبز » en français et en anglais ? 🥖\n\nخبز = pain = bread 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo où Jedda lui apprend des mots avec son prénom ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -91,7 +91,7 @@
    {
     "who": "jedda",
     "lang": "fr",
-    "say": "Lina ! Comment dit-on",
+    "say": "Yasmine ! Comment dit-on",
     "gap": 0.04,
     "card": {
      "ar": "خبز",
@@ -145,13 +145,13 @@
    {
     "who": "jedda",
     "lang": "fr",
-    "say": "Écris son prénom en commentaire, et reçois la première page de son histoire !"
+    "say": "Écris le prénom de ton enfant en commentaire, et reçois une vidéo avec son prénom, offerte !"
    }
   ]
  },
  {
-  "id": "d004-ma-eau-water-v2",
-  "caption": "« ماء » en français et en anglais ? 💧\n\nماء = eau = water 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : vous recevez GRATUITEMENT la première page de son histoire (en arabe et en français) ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d004-ma-eau-water-v3",
+  "caption": "« ماء » en français et en anglais ? 💧\n\nماء = eau = water 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo où Jedda lui apprend des mots avec son prénom ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -166,7 +166,7 @@
    {
     "who": "jedda",
     "lang": "fr",
-    "say": "Lina ! Comment dit-on",
+    "say": "Yasmine ! Comment dit-on",
     "gap": 0.04,
     "card": {
      "ar": "ماء",
@@ -220,7 +220,7 @@
    {
     "who": "jedda",
     "lang": "fr",
-    "say": "Écris son prénom en commentaire, et reçois la première page de son histoire !"
+    "say": "Écris le prénom de ton enfant en commentaire, et reçois une vidéo avec son prénom, offerte !"
    }
   ]
  }
