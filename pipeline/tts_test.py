@@ -1,5 +1,5 @@
 """Compare Arabic TTS variants: generate mp3, transcribe with Whisper, print intelligibility score."""
-import asyncio, re, sys, pathlib, difflib, json
+import asyncio, subprocess, numpy as np, re, sys, pathlib, difflib, json
 import edge_tts
 from faster_whisper import WhisperModel
 OUT = pathlib.Path("out_tts"); OUT.mkdir(exist_ok=True)
@@ -33,7 +33,8 @@ res = {}
 for k, (voice, text) in V.items():
     try: asyncio.run(gen(k, voice, text, "-4%"))
     except Exception as e: print("FAIL", k, e); continue
-    segs, _ = model.transcribe(str(OUT / f"{k}.mp3"), language="ar", beam_size=5)
+    raw = subprocess.check_output(["ffmpeg","-v","error","-i",str(OUT / f"{k}.mp3"),"-f","f32le","-ac","1","-ar","16000","-"])
+    segs, _ = model.transcribe(np.frombuffer(raw, dtype=np.float32), language="ar", beam_size=5)
     tr = " ".join(s.text for s in segs).strip()
     sc = difflib.SequenceMatcher(None, norm(tr), norm(text)).ratio()
     res[k] = (round(sc, 2), tr); print(f"{k:22s} {sc:.2f} | {tr}")
