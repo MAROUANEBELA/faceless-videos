@@ -30,7 +30,9 @@ def run_outetts():
     itf = outetts.InterfaceGGUF(model_version="0.3", cfg=cfg)
     for k, t in TEXTS.items():
         o = itf.generate(config=outetts.GenerationConfig(text=fix(t), temperature=0.3, repetition_penalty=1.1, max_length=4096))
-        w = OUT / f"outetts_{k}.wav"; o.save(str(w)); tomp3(w, f"outetts_{k}")
+        import soundfile as sf
+        w = OUT / f"outetts_{k}.wav"; a = o.audio; a = a.squeeze().cpu().numpy() if hasattr(a, "cpu") else np.asarray(a).squeeze()
+        sf.write(str(w), a, int(o.sr)); tomp3(w, f"outetts_{k}")
 def asr():
     from faster_whisper import WhisperModel
     m = WhisperModel("small", device="cpu", compute_type="int8")

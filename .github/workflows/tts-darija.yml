@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-      - run: pip install -q huggingface_hub numpy faster-whisper
+      - run: pip install -q huggingface_hub numpy soundfile faster-whisper
       - name: Piper
         run: pip install -q piper-tts && cd pipeline && python tts_darija.py piper
       - name: OuteTTS
