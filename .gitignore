@@ -1,3 +1,6 @@
 build/
 out/
 __pycache__/
+build_toon/
+out_toon/
+out_toon_prev/
