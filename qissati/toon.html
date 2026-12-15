@@ -183,7 +183,7 @@ window.render=function(t){
  $('cam').innerHTML=h;
  // captions: karaoke words of the beat being spoken
  let cap='';if(speaking&&beat.words&&beat.words.length){const W=beat.words;let j=W.findIndex(w=>t>=beat.t0+w[0]&&t<beat.t0+w[1]+.06);if(j<0){j=-1;for(let i=0;i<W.length;i++)if(beat.t0+W[i][0]<=t)j=i}
-  const g=Math.floor(Math.max(0,j)/4)*4;cap=W.slice(g,g+4).map((w,i)=>`<span class="${g+i===j?'on':''}">${w[2]}</span>`).join(' ')}
+  const g=Math.floor(Math.max(0,j)/3)*3;cap=W.slice(g,g+3).map((w,i)=>`<span class="${g+i===j?'on':''}">${w[2]}</span>`).join(' ')}
  const ce=$('cap');ce.innerHTML=cap;ce.style.direction=beat.rtl?'rtl':'ltr';ce.style.fontFamily=beat.rtl?'B':'F';
  $('bar').style.width=(t/D.dur*100)+'%';
 }
