@@ -12,7 +12,7 @@ svg{position:absolute;inset:0}
 .c em{font-style:normal;color:var(--or)}
 .ar{font-family:B;direction:rtl;font-weight:800}
 .card{position:absolute;left:110px;right:110px;border-radius:44px;background:#FFF8EE;box-shadow:0 26px 60px rgba(60,30,10,.28),0 0 0 10px #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transform-origin:50% 50%}
-#cap{position:absolute;left:60px;right:60px;top:1600px;text-align:center;font-size:58px;line-height:1.35;font-weight:600}
+#cap{position:absolute;left:60px;right:60px;top:1580px;text-align:center;font-size:66px;line-height:1.35;font-weight:600}
 #cap span{display:inline-block;margin:0 6px;padding:2px 14px;border-radius:16px;background:rgba(255,248,238,.92);color:var(--ink)}
 #cap span.on{background:var(--or);color:#fff}
 #brand{position:absolute;bottom:60px;left:0;right:0;text-align:center}
@@ -40,8 +40,8 @@ svg{position:absolute;inset:0}
    <g id="lina_body">
     <path d="M-175 430 L-145 170 Q0 112 145 170 L175 430 Z" fill="#F08A3C"/>
     <ellipse cx="0" cy="160" rx="92" ry="36" fill="#fff"/>
-    <g id="lina_armL" transform="translate(-150,215)"><rect x="-27" y="-10" width="54" height="200" rx="27" fill="#F08A3C"/><circle cx="0" cy="196" r="34" fill="#B9784A"/></g>
-    <g id="lina_armR" transform="translate(150,215)"><rect x="-27" y="-10" width="54" height="200" rx="27" fill="#F08A3C"/><circle cx="0" cy="196" r="34" fill="#B9784A"/></g>
+    <g id="lina_armL" transform="translate(-150,215)"><rect x="-27" y="-10" width="54" height="140" rx="27" fill="#F08A3C"/><circle cx="0" cy="130" r="34" fill="#B9784A"/></g>
+    <g id="lina_armR" transform="translate(150,215)"><rect x="-27" y="-10" width="54" height="140" rx="27" fill="#F08A3C"/><circle cx="0" cy="130" r="34" fill="#B9784A"/></g>
    </g>
    <g id="lina_head">
     <circle cx="-158" cy="-55" r="64" fill="#2A1A14"/><circle cx="158" cy="-55" r="64" fill="#2A1A14"/>
@@ -69,10 +69,10 @@ svg{position:absolute;inset:0}
     <path d="M-200 450 L-165 180 Q0 118 165 180 L200 450 Z" class="dress" fill="#2E8B8B"/>
     <path d="M-52 150 L0 330 L52 150 Q0 126 -52 150Z" fill="#E4B84C"/>
     <path d="M-200 450 L-196 400 L196 400 L200 450Z" fill="#E4B84C" opacity=".9"/>
-    <path d="M-175 190 Q-190 330 -150 440 L-105 440 Q-120 300 -95 170Z" class="scarf" fill="#fff"/>
-    <path d="M175 190 Q190 330 150 440 L105 440 Q120 300 95 170Z" class="scarf" fill="#fff"/>
-    <g id="jedda_armL" transform="translate(-178,230)"><rect x="-30" y="-10" width="60" height="210" rx="30" class="dress" fill="#2E8B8B"/><circle cx="0" cy="206" r="36" fill="#D8A06C"/></g>
-    <g id="jedda_armR" transform="translate(178,230)"><rect x="-30" y="-10" width="60" height="210" rx="30" class="dress" fill="#2E8B8B"/><circle cx="0" cy="206" r="36" fill="#D8A06C"/></g>
+    <path d="M-175 190 Q-190 330 -150 440 L-105 440 Q-120 300 -95 170Z" class="scarf bsc" fill="#fff"/>
+    <path d="M175 190 Q190 330 150 440 L105 440 Q120 300 95 170Z" class="scarf bsc" fill="#fff"/>
+    <g id="jedda_armL" transform="translate(-178,230)"><rect x="-30" y="-10" width="60" height="140" rx="30" class="dress" fill="#2E8B8B"/><circle cx="0" cy="130" r="36" fill="#D8A06C"/></g>
+    <g id="jedda_armR" transform="translate(178,230)"><rect x="-30" y="-10" width="60" height="140" rx="30" class="dress" fill="#2E8B8B"/><circle cx="0" cy="130" r="36" fill="#D8A06C"/></g>
    </g>
    <g id="jedda_head">
     <path d="M-175 190 Q-200 -20 -150 -110 Q0 -230 150 -110 Q200 -20 175 190 Q0 150 -175 190Z" class="scarf" fill="#fff"/>
@@ -150,7 +150,7 @@ function pose(who,t,beat,speaking,u){
 (function(){const T=D.teacher;if(!T)return;
  document.querySelectorAll('.scarf').forEach(e=>e.setAttribute('fill',T.scarf||'#8E6BBF'));
  document.querySelectorAll('.dress').forEach(e=>e.setAttribute('fill',T.dress||'#34507A'));
- document.querySelectorAll('.wr').forEach(e=>e.style.display='none');
+ document.querySelectorAll('.wr').forEach(e=>e.style.display='none');document.querySelectorAll('.bsc').forEach(e=>e.style.display='none');
  document.querySelectorAll('#jedda .brow').forEach(e=>e.setAttribute('stroke','#4A3228'));})();
 window.render=function(t){
  const B=D.beats;let bi=B.findIndex(b=>t>=b.t0&&t<b.t1+.3);if(bi<0)bi=t<B[0].t0?0:B.length-1;
@@ -158,13 +158,20 @@ window.render=function(t){
  const sp=speaking?beat.who:null;
  ['lina','jedda'].forEach(w=>pose(w,t,beat,sp===w,u));
  // slow camera push
- $('world').style.transform=`scale(${1+.045*t/D.dur})`;
+ const FOC={lina:[407,900],jedda:[693,880]};
+ const tg=w=>{const f=FOC[w],S=1.17;let tx=540-S*f[0],ty=860-S*f[1];tx=cl(tx,1080-S*1080,0);ty=cl(ty,1920-S*1920,0);return[tx,ty,S]};
+ let a=[0,0,1.0],bT=tg(beat.who);if(bi>0)a=tg(B[bi-1].who);else a=[0,0,1.0];
+ const k=eo((t-beat.t0+.12)/.5);const cx=a[0]+(bT[0]-a[0])*k,cy=a[1]+(bT[1]-a[1])*k,cs=a[2]+(bT[2]-a[2])*k;
+ const fin=cl((t-(D.dur-1.1))/.9);// pull back to the wide shot at the end
+ const fx=cx*(1-fin),fy=cy*(1-fin),fs=cs+(1-cs)*fin;
+ $('world').style.transformOrigin='0 0';
+ $('world').style.transform=`translate(${fx}px,${fy}px) scale(${fs*(1+.012*Math.sin(t*.8))})`;
  // overlay html
  let h='';
  const H=D.headline;if(H){const e=eo(t/.35);h+=`<div class="c" style="top:${H.top||140}px;font-size:${H.size||96}px;opacity:${e};transform:translateY(${(1-e)*30}px)">${H.t}</div>`}
  // card: last beat (<= t) that defines one
  let cb=null;for(const b of B){if(b.card&&t>=b.t0+(b.card.at||0))cb=b}
- if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||380,hh=C.h||440;
+ if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||330,hh=C.h||400;
   h+=`<div class="card" style="top:${top}px;height:${hh}px;opacity:${cl(p/.15)};transform:scale(${.6+.4*s})">
   <div class="ar" style="font-size:${C.size||190}px;color:var(--bl);line-height:1.05;clip-path:inset(0 0 0 ${100-100*eo(p/.7)}%)">${C.ar}</div>
   ${C.tr?`<div style="font-size:56px;font-weight:600;color:var(--soft)">${C.tr}</div>`:''}
@@ -172,6 +179,7 @@ window.render=function(t){
   ${C.en!=null?`<div style="font-size:84px;font-weight:700;color:var(--bl);opacity:${C.en==='?'?.35:1}">${C.en==='?'?'🇬🇧 ?':'🇬🇧 '+C.en}</div>`:''}
   </div>`}
  if(!cb&&D.teaser){const p=t,bo=1+.06*Math.sin(t*5);h+=`<div class="card" style="top:430px;height:340px;transform:scale(${bo*(.8+.2*eb(p/.4))})"><div class="ar" style="font-size:230px;color:var(--or);line-height:1">${D.teaser}</div></div>`}
+ for(const b of B){if(b.cheer){const p=t-(b.t0+(b.card?b.card.at||0:0));if(p>=0&&p<1.1){for(let i=0;i<12;i++){const ang=i/12*6.283+(i%2)*.3,r=60+p*(260+(i%3)*70),x=540+Math.cos(ang)*r,y=560+Math.sin(ang)*r*.7-p*40;h+=`<div style="position:absolute;left:${x-30}px;top:${y-30}px;font-size:${52-i%3*8}px;opacity:${1-p/1.1};transform:rotate(${p*220+i*30}deg)">${i%3?'⭐':'✨'}</div>`}}}}
  $('cam').innerHTML=h;
  // captions: karaoke words of the beat being spoken
  let cap='';if(speaking&&beat.words&&beat.words.length){const W=beat.words;let j=W.findIndex(w=>t>=beat.t0+w[0]&&t<beat.t0+w[1]+.06);if(j<0){j=-1;for(let i=0;i<W.length;i++)if(beat.t0+W[i][0]<=t)j=i}

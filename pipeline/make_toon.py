@@ -33,7 +33,7 @@ def envelope(mp3, dur):
 def build(video):
     vid = video["id"]; work = ROOT / "build_toon" / vid
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
-    beats, audio, t = [], [], 0.12
+    beats, audio, dings, t = [], [], [], 0.12
     for i, b in enumerate(video["beats"]):
         lang = b.get("lang", "fr"); voice = b.get("voice") or VOICES[(b["who"], lang)]
         if PREVIEW:
@@ -46,8 +46,9 @@ def build(video):
             if not mp3: raise RuntimeError(f"{vid}: beat {i} has no voice (TTS failed)")
             env = envelope(mp3, dur)
         beats.append({"who": b["who"], "t0": round(t, 3), "t1": round(t + dur, 3), "env": env,
-                      "words": [[a, c, x] for a, c, x in words], "rtl": lang == "ar", "card": b.get("card"), "gest2": b.get("gest2", False)})
+                      "words": [[a, c, x] for a, c, x in words], "rtl": lang == "ar", "card": b.get("card"), "cheer": bool(b.get("cheer")), "gest2": b.get("gest2", False)})
         if mp3: audio.append((mp3, t))
+        if b.get("cheer"): dings.append(t + (b.get("card") or {}).get("at", 0) + 0.05)
         t += dur + b.get("gap", 0.28)
     total = round(t + 0.5, 2)
     data = {"beats": beats, "headline": video.get("headline"), "teaser": video.get("teaser", "؟") if not video.get("no_teaser") else None, "teacher": video.get("teacher"), "dur": total}
@@ -71,11 +72,18 @@ def build(video):
     sh(sys.executable, str(MUSIC), str(work / "music.wav"), str(total), "")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(work / "music.wav")]
     for f, _ in audio: cmd += ["-i", f]
+    ding = work / "ding.wav"
+    sh("ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=frequency=1318:duration=0.5", "-f", "lavfi", "-i", "sine=frequency=1976:duration=0.5",
+       "-filter_complex", "[0][1]amix=inputs=2:normalize=0,afade=t=out:st=0.06:d=0.44,volume=0.55", str(ding))
+    nA = len(audio)
+    for _ in dings: cmd += ["-i", str(ding)]
     fl = [f"[1:a]volume={MUSIC_VOL}[m]"]
+    for j, off in enumerate(dings):
+        ms = int(off * 1000); fl.append(f"[{nA+2+j}:a]adelay={ms}|{ms}[d{j}]")
     for j, (_, off) in enumerate(audio):
         ms = int(off * 1000); fl.append(f"[{j+2}:a]adelay={ms}|{ms},volume=1.6[a{j}]")
-    ins = "[m]" + "".join(f"[a{j}]" for j in range(len(audio)))
-    fl.append(f"{ins}amix=inputs={len(audio)+1}:normalize=0,alimiter=limit=0.95[out]")
+    ins = "[m]" + "".join(f"[a{j}]" for j in range(len(audio))) + "".join(f"[d{j}]" for j in range(len(dings)))
+    fl.append(f"{ins}amix=inputs={len(audio)+1+len(dings)}:normalize=0,alimiter=limit=0.95[out]")
     cmd += ["-filter_complex", ";".join(fl), "-map", "0:v", "-map", "[out]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)]
     sh(*cmd); (OUT / f"{vid}.txt").write_text(video.get("caption", "")); print("done", out, total, "s")
 
