@@ -1,5 +1,7 @@
 name: Arabic TTS test
 on:
+  push:
+    paths: ["pipeline/tts_test.py", ".github/workflows/tts-test.yml"]
   workflow_dispatch:
 permissions:
   contents: write
