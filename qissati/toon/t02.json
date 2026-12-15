@@ -1,6 +1,6 @@
 [
  {
-  "id": "d002-dar-maison-house-v6",
+  "id": "d002-dar-maison-house-v7",
   "caption": "« دار » en français et en anglais ? 🏠\n\nدار = maison = house 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
@@ -15,27 +15,16 @@
   "beats": [
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Yasmine ! Comment dit-on",
-    "gap": 0.04,
+    "lang": "ar",
+    "say": "ياسمين! كيفاش كنقولو دار بالفرنسية؟",
+    "audio": "q_dar.wav",
+    "gap": 0.2,
     "card": {
      "ar": "دار",
      "fr": "?",
      "en": "?",
      "at": 0.0
     }
-   },
-   {
-    "who": "jedda",
-    "lang": "ar",
-    "say": "دار",
-    "gap": 0.04,
-    "speak": "دَارْ"
-   },
-   {
-    "who": "jedda",
-    "lang": "fr",
-    "say": "en français ?"
    },
    {
     "who": "lina",
@@ -52,8 +41,10 @@
    },
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Bravo ! Et en anglais ?"
+    "lang": "ar",
+    "say": "برافو! وبالإنجليزية؟",
+    "audio": "q_brav.wav",
+    "gap": 0.1
    },
    {
     "who": "lina",
@@ -71,13 +62,13 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.",
-    "rate": "-4%"
+    "say": "ياسمين تعلمات اليوم... وولدك؟ كتب لينا سميتو، ونعلموه حتى هو كلمات بسميتو.",
+    "audio": "q_cta.wav"
    }
   ]
  },
  {
-  "id": "d003-khobz-pain-bread-v5",
+  "id": "d003-khobz-pain-bread-v6",
   "caption": "« خبز » en français et en anglais ? 🥖\n\nخبز = pain = bread 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
@@ -92,27 +83,16 @@
   "beats": [
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Yasmine ! Comment dit-on",
-    "gap": 0.04,
+    "lang": "ar",
+    "say": "ياسمين! كيفاش كنقولو خبز بالفرنسية؟",
+    "audio": "q_khobz.wav",
+    "gap": 0.2,
     "card": {
      "ar": "خبز",
      "fr": "?",
      "en": "?",
      "at": 0.0
     }
-   },
-   {
-    "who": "jedda",
-    "lang": "ar",
-    "say": "خبز",
-    "gap": 0.04,
-    "speak": "خبز"
-   },
-   {
-    "who": "jedda",
-    "lang": "fr",
-    "say": "en français ?"
    },
    {
     "who": "lina",
@@ -129,8 +109,10 @@
    },
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Bravo ! Et en anglais ?"
+    "lang": "ar",
+    "say": "برافو! وبالإنجليزية؟",
+    "audio": "q_brav.wav",
+    "gap": 0.1
    },
    {
     "who": "lina",
@@ -148,13 +130,13 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.",
-    "rate": "-4%"
+    "say": "ياسمين تعلمات اليوم... وولدك؟ كتب لينا سميتو، ونعلموه حتى هو كلمات بسميتو.",
+    "audio": "q_cta.wav"
    }
   ]
  },
  {
-  "id": "d004-ma-eau-water-v5",
+  "id": "d004-ma-eau-water-v6",
   "caption": "« ماء » en français et en anglais ? 💧\n\nماء = eau = water 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
@@ -169,27 +151,16 @@
   "beats": [
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Yasmine ! Comment dit-on",
-    "gap": 0.04,
+    "lang": "ar",
+    "say": "ياسمين! كيفاش كنقولو الما بالفرنسية؟",
+    "audio": "q_ma.wav",
+    "gap": 0.2,
     "card": {
      "ar": "ماء",
      "fr": "?",
      "en": "?",
      "at": 0.0
     }
-   },
-   {
-    "who": "jedda",
-    "lang": "ar",
-    "say": "ماء",
-    "gap": 0.04,
-    "speak": "الماءْ."
-   },
-   {
-    "who": "jedda",
-    "lang": "fr",
-    "say": "en français ?"
    },
    {
     "who": "lina",
@@ -206,8 +177,10 @@
    },
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Bravo ! Et en anglais ?"
+    "lang": "ar",
+    "say": "برافو! وبالإنجليزية؟",
+    "audio": "q_brav.wav",
+    "gap": 0.1
    },
    {
     "who": "lina",
@@ -225,8 +198,8 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو.",
-    "rate": "-4%"
+    "say": "ياسمين تعلمات اليوم... وولدك؟ كتب لينا سميتو، ونعلموه حتى هو كلمات بسميتو.",
+    "audio": "q_cta.wav"
    }
   ]
  }

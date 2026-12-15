@@ -42,8 +42,17 @@ def build(video):
         else:
             os.environ["TTS_RATE"] = b.get("rate", "+0%")
             import media; media.TTS_RATE = os.environ["TTS_RATE"]
-            mp3, dur, words = tts(b.get("speak", b["say"]), str(work / f"b{i}.mp3"), voice)
-            if b.get("speak") and len(b["say"].split()) == 1: words = [[0, dur, b["say"]]]
+            if b.get("audio"):  # pre-recorded clip (e.g. Gemini Darija): trim silence, split words evenly
+                src = ROOT / "qissati/toon/audio" / b["audio"]; mp3 = str(work / f"b{i}.wav")
+                sh("ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af",
+                   "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse",
+                   "-ar", "24000", "-ac", "1", mp3)
+                dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3]))
+                ws = b["say"].split(); step = dur / len(ws)
+                words = [[k * step, (k + 1) * step, w] for k, w in enumerate(ws)]
+            else:
+                mp3, dur, words = tts(b.get("speak", b["say"]), str(work / f"b{i}.mp3"), voice)
+                if b.get("speak") and len(b["say"].split()) == 1: words = [[0, dur, b["say"]]]
             if not mp3: raise RuntimeError(f"{vid}: beat {i} has no voice (TTS failed)")
             env = envelope(mp3, dur)
         beats.append({"who": b["who"], "t0": round(t, 3), "t1": round(t + dur, 3), "env": env,
