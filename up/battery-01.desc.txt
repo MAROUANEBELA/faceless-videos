@@ -1,0 +1,24 @@
+How Does a Lithium-Ion Battery Work?
+
+How does a lithium-ion battery actually work? Animated diagrams show what is inside a cell, how lithium ions and electrons move when you use it and when you charge it, and the story of the three scientists who won the 2019 Nobel Prize in Chemistry for building it.
+
+CHAPTERS
+0:00 Intro
+0:26 Inside the Cell
+1:14 Using It
+1:38 Charging It
+1:58 Who Built It
+2:56 The Short Version
+
+SOURCES
+- U.S. Department of Energy, How Does a Lithium-Ion Battery Work? https://www.energy.gov/eere/articles/how-does-lithium-ion-battery-work
+- The Nobel Prize in Chemistry 2019, Press release https://www.nobelprize.org/prizes/chemistry/2019/press-release/
+- Argonne National Laboratory, Science 101: Batteries https://www.anl.gov/science-101/batteries
+- Wikipedia, Lithium-ion battery https://en.wikipedia.org/wiki/Lithium-ion_battery
+
+IMAGE CREDITS (Wikimedia Commons)
+Attribution-required images:
+- Close-up of an electric car charging. Traffic lights in a blurry background.jpg by Ivan Radic (CC BY 2.0)
+The other 3 images are public domain or CC0 (full file list on request).
+
+Disclosure: the narration is an AI-generated voice, and the script was drafted with AI assistance and checked against the sources above. Diagrams are original animations made for this video; photographs are from Wikimedia Commons (credits above).
