@@ -1,7 +1,7 @@
 [
  {
-  "id": "d002-dar-maison-house-v4",
-  "caption": "« دار » en français et en anglais ? 🏠\n\nدار = maison = house 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo où Jedda lui apprend des mots avec son prénom ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d002-dar-maison-house-v5",
+  "caption": "« دار » en français et en anglais ? 🏠\n\nدار = maison = house 💛\n\n👇 كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -69,14 +69,15 @@
    },
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Écris le prénom de ton enfant en commentaire, et reçois une vidéo avec son prénom, offerte !"
+    "lang": "ar",
+    "say": "كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.",
+    "rate": "-4%"
    }
   ]
  },
  {
-  "id": "d003-khobz-pain-bread-v3",
-  "caption": "« خبز » en français et en anglais ? 🥖\n\nخبز = pain = bread 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo où Jedda lui apprend des mots avec son prénom ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d003-khobz-pain-bread-v4",
+  "caption": "« خبز » en français et en anglais ? 🥖\n\nخبز = pain = bread 💛\n\n👇 كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -144,14 +145,15 @@
    },
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Écris le prénom de ton enfant en commentaire, et reçois une vidéo avec son prénom, offerte !"
+    "lang": "ar",
+    "say": "كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.",
+    "rate": "-4%"
    }
   ]
  },
  {
-  "id": "d004-ma-eau-water-v3",
-  "caption": "« ماء » en français et en anglais ? 💧\n\nماء = eau = water 💛\n\n👇 Écrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo où Jedda lui apprend des mots avec son prénom ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+  "id": "d004-ma-eau-water-v4",
+  "caption": "« ماء » en français et en anglais ? 💧\n\nماء = eau = water 💛\n\n👇 كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
@@ -219,8 +221,9 @@
    },
    {
     "who": "jedda",
-    "lang": "fr",
-    "say": "Écris le prénom de ton enfant en commentaire, et reçois une vidéo avec son prénom, offerte !"
+    "lang": "ar",
+    "say": "كتب سمية وليدك ولا بنتك فالكومونتير، وتوصل بفيديو فيه كلمات مخصصة ليه بسميتو.",
+    "rate": "-4%"
    }
   ]
  }
