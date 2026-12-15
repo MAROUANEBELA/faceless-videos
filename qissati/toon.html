@@ -66,26 +66,26 @@ svg{position:absolute;inset:0}
  <g id="jedda" transform="translate(770,985) scale(1.17)">
   <g id="jedda_all">
    <g id="jedda_body">
-    <path d="M-200 450 L-165 180 Q0 118 165 180 L200 450 Z" fill="#2E8B8B"/>
+    <path d="M-200 450 L-165 180 Q0 118 165 180 L200 450 Z" class="dress" fill="#2E8B8B"/>
     <path d="M-52 150 L0 330 L52 150 Q0 126 -52 150Z" fill="#E4B84C"/>
     <path d="M-200 450 L-196 400 L196 400 L200 450Z" fill="#E4B84C" opacity=".9"/>
-    <path d="M-175 190 Q-190 330 -150 440 L-105 440 Q-120 300 -95 170Z" fill="#fff"/>
-    <path d="M175 190 Q190 330 150 440 L105 440 Q120 300 95 170Z" fill="#fff"/>
-    <g id="jedda_armL" transform="translate(-178,230)"><rect x="-30" y="-10" width="60" height="210" rx="30" fill="#2E8B8B"/><circle cx="0" cy="206" r="36" fill="#D8A06C"/></g>
-    <g id="jedda_armR" transform="translate(178,230)"><rect x="-30" y="-10" width="60" height="210" rx="30" fill="#2E8B8B"/><circle cx="0" cy="206" r="36" fill="#D8A06C"/></g>
+    <path d="M-175 190 Q-190 330 -150 440 L-105 440 Q-120 300 -95 170Z" class="scarf" fill="#fff"/>
+    <path d="M175 190 Q190 330 150 440 L105 440 Q120 300 95 170Z" class="scarf" fill="#fff"/>
+    <g id="jedda_armL" transform="translate(-178,230)"><rect x="-30" y="-10" width="60" height="210" rx="30" class="dress" fill="#2E8B8B"/><circle cx="0" cy="206" r="36" fill="#D8A06C"/></g>
+    <g id="jedda_armR" transform="translate(178,230)"><rect x="-30" y="-10" width="60" height="210" rx="30" class="dress" fill="#2E8B8B"/><circle cx="0" cy="206" r="36" fill="#D8A06C"/></g>
    </g>
    <g id="jedda_head">
-    <path d="M-175 190 Q-200 -20 -150 -110 Q0 -230 150 -110 Q200 -20 175 190 Q0 150 -175 190Z" fill="#fff"/>
+    <path d="M-175 190 Q-200 -20 -150 -110 Q0 -230 150 -110 Q200 -20 175 190 Q0 150 -175 190Z" class="scarf" fill="#fff"/>
     <path d="M-110 140 Q0 170 110 140 L110 190 Q0 215 -110 190Z" fill="#E8E2D6"/>
     <rect x="-34" y="95" width="68" height="70" fill="#D8A06C"/>
     <ellipse cx="0" cy="10" rx="108" ry="114" fill="#D8A06C"/>
-    <path d="M-112 -12 Q-100 -118 0 -122 Q100 -118 112 -12 Q60 -70 0 -66 Q-60 -70 -112 -12Z" fill="#fff"/>
+    <path d="M-112 -12 Q-100 -118 0 -122 Q100 -118 112 -12 Q60 -70 0 -66 Q-60 -70 -112 -12Z" class="scarf" fill="#fff"/>
     <path d="M-60 -52 Q-30 -62 0 -52 M20 -56 Q48 -64 70 -52" stroke="#C48E5C" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
     <circle cx="-70" cy="56" r="22" fill="#E58872" opacity=".45"/><circle cx="70" cy="56" r="22" fill="#E58872" opacity=".45"/>
     <g transform="translate(-44,0)"><ellipse rx="22" ry="24" fill="#fff"/><g class="pup"><circle r="14" fill="#3B2416"/><circle cx="-5" cy="-6" r="5" fill="#fff"/></g><g class="lid"><ellipse rx="24" ry="26" fill="#D8A06C"/></g></g>
     <g transform="translate(44,0)"><ellipse rx="22" ry="24" fill="#fff"/><g class="pup"><circle r="14" fill="#3B2416"/><circle cx="-5" cy="-6" r="5" fill="#fff"/></g><g class="lid"><ellipse rx="24" ry="26" fill="#D8A06C"/></g></g>
     <circle cx="-44" cy="0" r="40" fill="none" stroke="#3A2A22" stroke-width="7"/><circle cx="44" cy="0" r="40" fill="none" stroke="#3A2A22" stroke-width="7"/><path d="M-4 -4 Q0 -10 4 -4" stroke="#3A2A22" stroke-width="6" fill="none"/>
-    <path d="M-92 -8 l-18 -6 M-92 8 l-18 6 M92 -8 l18 -6 M92 8 l18 6" stroke="#B8824E" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-92 -8 l-18 -6 M-92 8 l-18 6 M92 -8 l18 -6 M92 8 l18 6" class="wr" stroke="#B8824E" stroke-width="4" stroke-linecap="round"/>
     <path d="M-72 -50 Q-44 -66 -18 -52" stroke="#B9B2A6" stroke-width="7" fill="none" stroke-linecap="round" class="brow"/>
     <path d="M18 -52 Q44 -66 72 -50" stroke="#B9B2A6" stroke-width="7" fill="none" stroke-linecap="round" class="brow"/>
     <path d="M-7 34 Q0 44 7 34" stroke="#A46C3E" stroke-width="6" fill="none" stroke-linecap="round"/>
@@ -147,6 +147,11 @@ function pose(who,t,beat,speaking,u){
  document.querySelectorAll('#'+who+' .brow').forEach(p=>p.setAttribute('transform',`translate(0,${-env*7})`));
  mouth(who,speaking?Math.min(1,env*1.15):0,t);
 }
+(function(){const T=D.teacher;if(!T)return;
+ document.querySelectorAll('.scarf').forEach(e=>e.setAttribute('fill',T.scarf||'#8E6BBF'));
+ document.querySelectorAll('.dress').forEach(e=>e.setAttribute('fill',T.dress||'#34507A'));
+ document.querySelectorAll('.wr').forEach(e=>e.style.display='none');
+ document.querySelectorAll('#jedda .brow').forEach(e=>e.setAttribute('stroke','#4A3228'));})();
 window.render=function(t){
  const B=D.beats;let bi=B.findIndex(b=>t>=b.t0&&t<b.t1+.3);if(bi<0)bi=t<B[0].t0?0:B.length-1;
  const beat=B[bi],speaking=t>=beat.t0&&t<beat.t1,u=t-beat.t0;
@@ -159,11 +164,13 @@ window.render=function(t){
  const H=D.headline;if(H){const e=eo(t/.35);h+=`<div class="c" style="top:${H.top||140}px;font-size:${H.size||96}px;opacity:${e};transform:translateY(${(1-e)*30}px)">${H.t}</div>`}
  // card: last beat (<= t) that defines one
  let cb=null;for(const b of B){if(b.card&&t>=b.t0+(b.card.at||0))cb=b}
- if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||400,hh=C.h||400;
+ if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||380,hh=C.h||440;
   h+=`<div class="card" style="top:${top}px;height:${hh}px;opacity:${cl(p/.15)};transform:scale(${.6+.4*s})">
-  <div class="ar" style="font-size:${C.size||250}px;color:var(--bl);line-height:1.05;clip-path:inset(0 0 0 ${100-100*eo(p/.7)}%)">${C.ar}</div>
-  ${C.tr?`<div style="font-size:70px;font-weight:700;color:var(--or)">${C.tr}</div>`:''}
-  <div style="font-size:54px;font-weight:600;color:var(--soft);opacity:${eo((p-.3)/.4)}">${C.fr||''}</div></div>`}
+  <div class="ar" style="font-size:${C.size||190}px;color:var(--bl);line-height:1.05;clip-path:inset(0 0 0 ${100-100*eo(p/.7)}%)">${C.ar}</div>
+  ${C.tr?`<div style="font-size:56px;font-weight:600;color:var(--soft)">${C.tr}</div>`:''}
+  ${C.fr!=null?`<div style="font-size:84px;font-weight:700;color:var(--or);opacity:${C.fr==='?'?.35:1}">${C.fr==='?'?'🇫🇷 ?':'🇫🇷 '+C.fr}</div>`:''}
+  ${C.en!=null?`<div style="font-size:84px;font-weight:700;color:var(--bl);opacity:${C.en==='?'?.35:1}">${C.en==='?'?'🇬🇧 ?':'🇬🇧 '+C.en}</div>`:''}
+  </div>`}
  if(!cb&&D.teaser){const p=t,bo=1+.06*Math.sin(t*5);h+=`<div class="card" style="top:430px;height:340px;transform:scale(${bo*(.8+.2*eb(p/.4))})"><div class="ar" style="font-size:230px;color:var(--or);line-height:1">${D.teaser}</div></div>`}
  $('cam').innerHTML=h;
  // captions: karaoke words of the beat being spoken

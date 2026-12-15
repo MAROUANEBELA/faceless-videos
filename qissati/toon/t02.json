@@ -1,0 +1,12 @@
+[{"id":"d002-dar-maison-house-v1",
+ "caption":"« دار » en français et en anglais ? 🏠\n\nLa maîtresse pose la question, Lina répond : دار = maison = house 💛\n\nVotre enfant apprend le français et l'anglais ? Écrivez DARIJA en message 📩\n\n#apprendrelefrancais #learnenglish #darija #enfant #maroc #diaspora #قصص_اطفال",
+ "teacher":{"scarf":"#8E6BBF","dress":"#34507A"},
+ "no_teaser":true,
+ "headline":{"t":"« دار » en français<br><em>et en anglais ?</em>","size":92,"top":120},
+ "beats":[
+  {"who":"jedda","lang":"fr","say":"Lina ! Comment dit-on, دار, en français ?","card":{"ar":"دار","fr":"?","en":"?","at":0.0}},
+  {"who":"lina","lang":"fr","say":"Maison !","card":{"ar":"دار","fr":"maison","en":"?","at":0.1},"gap":0.3},
+  {"who":"jedda","lang":"fr","say":"Bravo ! Et en anglais ?"},
+  {"who":"lina","lang":"en","say":"House!","card":{"ar":"دار","fr":"maison","en":"house","at":0.1},"gap":0.3},
+  {"who":"jedda","lang":"fr","say":"Super ! Dar, maison, house. À demain !"}
+ ]}]

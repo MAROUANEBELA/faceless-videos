@@ -14,7 +14,8 @@ FPS = 30
 PREVIEW = bool(os.environ.get("TOON_PREVIEW"))
 VOICES = {  # who, lang -> edge-tts voice
     ("lina", "fr"): "fr-FR-EloiseNeural", ("jedda", "fr"): "fr-FR-DeniseNeural",
-    ("lina", "ar"): "ar-MA-MounaNeural", ("jedda", "ar"): "ar-MA-MounaNeural"}
+    ("lina", "ar"): "ar-MA-MounaNeural", ("jedda", "ar"): "ar-MA-MounaNeural",
+    ("lina", "en"): "en-US-AnaNeural", ("jedda", "en"): "en-US-JennyNeural"}
 
 
 def sh(*a): subprocess.run(a, check=True)
@@ -49,7 +50,7 @@ def build(video):
         if mp3: audio.append((mp3, t))
         t += dur + b.get("gap", 0.28)
     total = round(t + 0.5, 2)
-    data = {"beats": beats, "headline": video.get("headline"), "teaser": video.get("teaser", "؟"), "dur": total}
+    data = {"beats": beats, "headline": video.get("headline"), "teaser": video.get("teaser", "؟") if not video.get("no_teaser") else None, "teacher": video.get("teacher"), "dur": total}
     html = TEMPLATE.read_text().replace("<script>", "<script>window.DATA=" + json.dumps(data, ensure_ascii=False) + ";", 1)
     (work / "page.html").write_text(html.replace("../assets/", (ROOT / "assets").as_uri() + "/"))
     n = round(total * FPS); silent = work / "v.mp4"
