@@ -1,0 +1,91 @@
+[
+ {
+  "id": "d005-dar-jedda-yasmine-v1",
+  "caption": "جدّة كتعلّم ياسمين كلمة « دار » 🥹🏠\n\nدار = maison = house 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو. هدية!\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#darija #apprendrelefrancais #learnenglish #enfant #maroc #diaspora #جدة #قصص_اطفال",
+  "teacher": {
+   "scarf": "#8E6BBF",
+   "dress": "#34507A"
+  },
+  "no_teaser": true,
+  "headline": {
+   "t": "« دار » مع الجدّة<br><em>maison · house</em>",
+   "size": 92,
+   "top": 120
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يالله يا بنتي، قولي ليا: دار.",
+    "audio": "j_dar1.wav",
+    "gap": 0.2,
+    "card": {
+     "ar": "دار",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "دار!",
+    "audio": "y_dar.wav",
+    "cheer": true,
+    "gap": 0.35,
+    "card": {
+     "ar": "دار",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "j_brav2.wav",
+    "gap": 0.25
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "وبالفرنسية والإنجليزية؟",
+    "audio": "j_frEn.wav",
+    "gap": 0.2
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Maison !",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "دار",
+     "fr": "maison",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "House!",
+    "cheer": true,
+    "gap": 0.3,
+    "card": {
+     "ar": "دار",
+     "fr": "maison",
+     "en": "house",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ياسمين تعلمات اليوم... وولدك؟ كتب لينا سميتو، ونعلموه حتى هو كلمات بسميتو.",
+    "audio": "q_cta.wav"
+   }
+  ]
+ }
+]
