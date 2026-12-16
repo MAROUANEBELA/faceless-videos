@@ -25,11 +25,18 @@
    "ar": "جوج",
    "fr": "deux",
    "en": "two",
-   "video": "d006"
+   "video": "d006",
+   "scheduled": "2026-12-17 12:30"
+  },
+  {
+   "ar": "تلاتة",
+   "fr": "trois",
+   "en": "three",
+   "video": "d007",
+   "scheduled": "2026-12-17 19:30"
   }
  ],
  "next_ideas": [
-  "تلاتة/trois/three",
   "واحد/un/one",
   "حليب/lait/milk",
   "شمس/soleil/sun",
