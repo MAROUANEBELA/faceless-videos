@@ -1,14 +1,14 @@
 [
  {
-  "id": "d005-dar-jedda-yasmine-v1",
-  "caption": "جدّة كتعلّم ياسمين كلمة « دار » 🥹🏠\n\nدار = maison = house 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو. هدية!\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#darija #apprendrelefrancais #learnenglish #enfant #maroc #diaspora #جدة #قصص_اطفال",
+  "id": "d006-jouj-deux-two-v1",
+  "caption": "الجدّة كتعلّم ياسمين الرقم « جوج » 🥹2️⃣\n\nجوج = deux = two 💛\n\n👇 اكتب اسم ابنك ولا بنتك فالتعليق، وغادي توصلك فيديو فيه كلمات مخصصة ليه باسمو. هدية!\nÉcrivez le prénom de votre enfant en commentaire : il reçoit GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#darija #apprendrelefrancais #learnenglish #enfant #maroc #diaspora #جدة #قصص_اطفال",
   "teacher": {
    "scarf": "#8E6BBF",
    "dress": "#34507A"
   },
   "no_teaser": true,
   "headline": {
-   "t": "« دار » مع الجدّة<br><em>maison · house</em>",
+   "t": "« جوج » مع الجدّة<br><em>deux · two</em>",
    "size": 92,
    "top": 120
   },
@@ -16,11 +16,11 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "يالله يا بنتي، قولي ليا: دار.",
-    "audio": "j_dar1.wav",
+    "say": "يالله يا بنتي، قولي ليا: جوج.",
+    "audio": "j_jouj1.wav",
     "gap": 0.2,
     "card": {
-     "ar": "دار",
+     "ar": "جوج",
      "fr": "?",
      "en": "?",
      "at": 0.0
@@ -29,12 +29,12 @@
    {
     "who": "lina",
     "lang": "ar",
-    "say": "دار!",
-    "audio": "y_dar.wav",
+    "say": "جوج!",
+    "audio": "y_jouj.wav",
     "cheer": true,
     "gap": 0.35,
     "card": {
-     "ar": "دار",
+     "ar": "جوج",
      "fr": "?",
      "en": "?",
      "at": 0.0
@@ -57,12 +57,12 @@
    {
     "who": "lina",
     "lang": "fr",
-    "say": "Maison !",
+    "say": "Deux !",
     "cheer": true,
     "gap": 0.25,
     "card": {
-     "ar": "دار",
-     "fr": "maison",
+     "ar": "جوج",
+     "fr": "deux",
      "en": "?",
      "at": 0.0
     }
@@ -70,13 +70,13 @@
    {
     "who": "lina",
     "lang": "en",
-    "say": "House!",
+    "say": "Two!",
     "cheer": true,
     "gap": 0.3,
     "card": {
-     "ar": "دار",
-     "fr": "maison",
-     "en": "house",
+     "ar": "جوج",
+     "fr": "deux",
+     "en": "two",
      "at": 0.0
     }
    },

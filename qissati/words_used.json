@@ -1,0 +1,39 @@
+{
+ "note": "RULE: never reuse a word already published. Check this file before any new video; add the word here BEFORE rendering.",
+ "published": [
+  {
+   "ar": "دار",
+   "fr": "maison",
+   "en": "house",
+   "video": "d002"
+  },
+  {
+   "ar": "خبز",
+   "fr": "pain",
+   "en": "bread",
+   "video": "d003"
+  },
+  {
+   "ar": "ماء",
+   "fr": "eau",
+   "en": "water",
+   "video": "d004"
+  }
+ ],
+ "in_progress": [
+  {
+   "ar": "جوج",
+   "fr": "deux",
+   "en": "two",
+   "video": "d006"
+  }
+ ],
+ "next_ideas": [
+  "تلاتة/trois/three",
+  "واحد/un/one",
+  "حليب/lait/milk",
+  "شمس/soleil/sun",
+  "قط/chat/cat",
+  "كتاب/livre/book"
+ ]
+}
