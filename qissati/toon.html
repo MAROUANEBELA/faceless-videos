@@ -164,8 +164,11 @@ window.render=function(t){
  const k=eo((t-beat.t0+.12)/.5);const cx=a[0]+(bT[0]-a[0])*k,cy=a[1]+(bT[1]-a[1])*k,cs=a[2]+(bT[2]-a[2])*k;
  const fin=cl((t-(D.dur-1.1))/.9);// pull back to the wide shot at the end
  const fx=cx*(1-fin),fy=cy*(1-fin),fs=cs+(1-cs)*fin;
+ // MOTION v2: punch-in + shake on every cheer / card reveal, swaying lamps (movement = attention)
+ let pun=0,shk=0;for(const b of B){const p=t-(b.t0+(b.card?b.card.at||0:0));if((b.cheer||b.card)&&p>=0&&p<1){const d=Math.exp(-p*5);pun+=(b.cheer?.07:.035)*d*Math.cos(p*16);shk+=(b.cheer?7:3)*d*Math.sin(p*38)}}
+ ['lamp','lamp2'].forEach((id,i)=>{const e=$(id);if(e){const xy=id==='lamp'?'120,640':'960,600';e.setAttribute('transform',`translate(${xy}) rotate(${3.5*Math.sin(t*1.3+i*2)} 0 -140)`)}});
  $('world').style.transformOrigin='0 0';
- $('world').style.transform=`translate(${fx}px,${fy}px) scale(${fs*(1+.012*Math.sin(t*.8))})`;
+ $('world').style.transform=`translate(${fx+shk}px,${fy+shk*.6}px) scale(${fs*(1+.012*Math.sin(t*.8))*(1+pun)})`;
  // overlay html
  let h='';
  const H=D.headline;if(H){const e=eo(t/.35);h+=`<div class="c" style="top:${H.top||140}px;font-size:${H.size||96}px;opacity:${e};transform:translateY(${(1-e)*30}px)">${H.t}</div>`}
