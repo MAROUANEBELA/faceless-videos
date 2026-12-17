@@ -1,0 +1,93 @@
+[
+ {
+  "id": "d010-mois-28-jours-v1",
+  "require_audio": true,
+  "no_teaser": true,
+  "caption": "شحال من شهر فيه ٢٨ يوم؟🧠\n\nالجدّة جاوبات وغلطات 😅 واش نتا غادي تجاوب مزيان؟\n\n👇 كتب جوابك فالتعليق، وجرّب هاد التحدي: شحال من شهر فيه ٣١ يوم؟\n\nDéfi : combien de mois ont 28 jours ? Réponds en commentaire !\n\n#تحدي #ألغاز #ذكاء #دارجة #défi #devinette #maroc",
+  "headline": {
+   "t": "شحال من شهر؟<br><em>تحدّي الجدّة</em>",
+   "size": 96,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي، سؤال! شحال من شهر فالسنة فيه ثمانية وعشرين يوم؟",
+    "gap": 0.25,
+    "card": {
+     "ar": "١٢ شهر<br><span style='font-size:60px;color:#7A5A45'>شحال فيهم فيه ٢٨ يوم؟</span>",
+     "size": 120,
+     "at": 0.0,
+     "top": 330,
+     "h": 440
+    },
+    "audio": "d010_01.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "عندك خمس ثواني!",
+    "gap": 0.15,
+    "audio": "d010_02.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "خمسة، ربعة، تلاتة، جوج، واحد!",
+    "gap": 0.2,
+    "count": {
+     "from": 5,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    },
+    "audio": "d010_03.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ممم… شهر واحد! فبراير!",
+    "gap": 0.3,
+    "audio": "d010_04.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "هههه! غلطتي يا جدّتي!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "d010_05.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "كاع الشهور! كل شهر فيه ثمانية وعشرين يوم ولا أكثر!",
+    "cheer": true,
+    "gap": 0.3,
+    "card": {
+     "ar": "✅ كلهم: ١٢<br><span style='font-size:60px;color:#7A5A45'>فبراير فيه ٢٨ غير، والباقي أكثر</span>",
+     "size": 120,
+     "at": 1.0,
+     "top": 330,
+     "h": 440
+    },
+    "audio": "d010_06.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ياه! ما فكرتش فيها هاكا!",
+    "gap": 0.25,
+    "audio": "d010_07.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "وانتوما؟ شحال من شهر فيه واحد وتلاتين يوم؟ كتبوه فالتعليق!",
+    "gap": 0.1,
+    "audio": "d010_08.wav"
+   }
+  ]
+ }
+]

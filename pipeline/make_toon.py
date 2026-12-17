@@ -42,6 +42,8 @@ def build(video):
         else:
             os.environ["TTS_RATE"] = b.get("rate", "+0%")
             import media; media.TTS_RATE = os.environ["TTS_RATE"]
+            if video.get("require_audio") and not b.get("audio"):
+                raise RuntimeError(f"{vid}: beat {i} has no AI Studio audio (voice rule: no TTS fallback)")
             if b.get("audio"):  # pre-recorded clip (e.g. Gemini Darija): trim silence, split words evenly
                 src = ROOT / "qissati/toon/audio" / b["audio"]; mp3 = str(work / f"b{i}.wav")
                 sh("ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af",

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "d009-97-francais-v1",
+  "require_audio": true,
+  "no_teaser": true,
+  "caption": "٩٧ بالفرنسية؟ 🇫🇷🧠\n\nquatre-vingt-dix-sept = شحال؟\nالجدّة جاوبات وغلطات 😅 واش نتا عارف؟\n\n👇 كتب جوابك فالتعليق، وجرّب هاد التحدي: quatre-vingt-quinze = شحال؟\n\nDéfi : « quatre-vingt-dix-sept », c'est quel nombre ? Réponds en commentaire !\n\n#تحدي #أرقام #فرنسية #ذكاء #دارجة #défi #maroc",
+  "headline": {
+   "t": "٩٧ بالفرنسية؟ 🇫🇷<br><em>تحدّي الجدّة</em>",
+   "size": 96,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي، سؤال صعيب! شحال هو الرقم هادا؟",
+    "gap": 0.25,
+    "card": {
+     "ar": "<span style='direction:ltr;display:inline-block;font-size:92px;line-height:1.05'>quatre-vingt<br>dix-sept</span><br><span style='font-size:60px;color:#7A5A45'>شحال هو بالأرقام؟</span>",
+     "size": 100,
+     "at": 0.0,
+     "top": 330,
+     "h": 440
+    },
+    "audio": "d009_01.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "عندك خمس ثواني!",
+    "gap": 0.15,
+    "audio": "d009_02.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "خمسة، ربعة، تلاتة، جوج، واحد!",
+    "gap": 0.2,
+    "count": {
+     "from": 5,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    },
+    "audio": "d009_03.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ممم… سبعة وأربعين!",
+    "gap": 0.3,
+    "audio": "d009_04.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "هههه! غلطتي يا جدّتي!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "d009_05.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "ربعة فعشرين، زايد سبعطاش… يعني سبعة وتسعين!",
+    "cheer": true,
+    "gap": 0.3,
+    "card": {
+     "ar": "٤ × ٢٠ + ١٧ = ٩٧<br><span style='font-size:60px;color:#7A5A45'>الفرنسيين كيعدو بطريقة غريبة</span>",
+     "size": 110,
+     "at": 1.2,
+     "top": 330,
+     "h": 440
+    },
+    "audio": "d009_06.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "الله! شكون قال ليهم يعدو هاكا؟",
+    "gap": 0.25,
+    "audio": "d009_07.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "وانتوما؟ شحال هو quatre-vingt-quinze؟ كتبوه فالتعليق!",
+    "gap": 0.1,
+    "audio": "d009_08.wav"
+   }
+  ]
+ }
+]
