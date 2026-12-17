@@ -17,6 +17,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Install tools
@@ -28,7 +29,13 @@ jobs:
         env:
           OUT_DIR: out_toon
           FORCE: ${{ inputs.force && '1' || '1' }}
-        run: cd pipeline && python make_toon.py ../qissati/toon/*.json
+        run: |
+          FILES=""
+          if [ "${{ github.event_name }}" = "push" ] && ! git diff --name-only HEAD^ HEAD | grep -qE 'toon\.html|make_toon\.py'; then
+            FILES=$(git diff --name-only HEAD^ HEAD -- 'qissati/toon/*.json' | sed 's#^#../#' | tr '\n' ' ')
+          fi
+          [ -z "$FILES" ] && FILES="../qissati/toon/*.json"
+          cd pipeline && python make_toon.py $FILES
       - name: Publish files to the "qissati" release
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
