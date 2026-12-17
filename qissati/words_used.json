@@ -18,9 +18,7 @@
    "fr": "eau",
    "en": "water",
    "video": "d004"
-  }
- ],
- "in_progress": [
+  },
   {
    "ar": "جوج",
    "fr": "deux",
@@ -36,6 +34,7 @@
    "scheduled": "2026-12-17 19:30"
   }
  ],
+ "in_progress": [],
  "next_ideas": [
   "واحد/un/one",
   "حليب/lait/milk",
