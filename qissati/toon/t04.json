@@ -1,0 +1,90 @@
+[
+ {
+  "id": "d007-tlata-trois-three-v1",
+  "caption": "الجدّة كتعلّم ياسمين الرقم « تلاتة » 🥹3️⃣\n\nتلاتة = trois = three 💛\n\nما عندكش الوقت تقعد مع ولدك وتعلمو؟ ماشي مشكل 🤍 حنا كنأديو الواجب بلاصتك: الجدّة كتعلّمو الدارجة والفرنسية والإنجليزية فـ 20 ثانية فاليوم، وانت غير شوفو كيفرح.\n\n👇 اكتب سمية ولدك ولا بنتك فالتعليق، وغادي توصلك هدية: فيديو فيه كلمات مخصصة ليه باسمو.\nPas le temps ? On s'occupe de l'apprentissage pour vous : écrivez le prénom de votre enfant en commentaire et recevez GRATUITEMENT une vidéo avec des mots rien que pour lui ✨\n\n#darija #apprendrelefrancais #learnenglish #enfant #maroc #diaspora #جدة #قصص_اطفال",
+  "teacher": {
+   "scarf": "#8E6BBF",
+   "dress": "#34507A"
+  },
+  "no_teaser": true,
+  "headline": {
+   "t": "« تلاتة » مع الجدّة<br><em>trois · three</em>",
+   "size": 92,
+   "top": 120
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يالله يا بنتي، قولي ليا:",
+    "audio": "j_qouli.wav",
+    "gap": 0.2,
+    "card": {
+     "ar": "تلاتة",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة!",
+    "cheer": true,
+    "gap": 0.35,
+    "card": {
+     "ar": "تلاتة",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "j_brav2.wav",
+    "gap": 0.25
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "وبالفرنسية والإنجليزية؟",
+    "audio": "j_frEn.wav",
+    "gap": 0.2
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Trois !",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "تلاتة",
+     "fr": "trois",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Three!",
+    "cheer": true,
+    "gap": 0.3,
+    "card": {
+     "ar": "تلاتة",
+     "fr": "trois",
+     "en": "three",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ياسمين تعلمات اليوم... وولدك؟ كتب لينا سميتو، ونعلموه حتى هو كلمات بسميتو.",
+    "audio": "q_cta.wav"
+   }
+  ]
+ }
+]
