@@ -1,0 +1,80 @@
+[
+ {
+  "id": "d008-tfaha-challenge-v1",
+  "caption": "تحدّي الجدّة 🍎🧠\n\nعندك تلاتة تفاحات، خديتي جوج منهم… شحال عندك دابا؟\n\nالجدّة جاوبات وغلطات 😅 واش نتا غادي تجاوب مزيان؟\n\n👇 كتب جوابك فالتعليق قبل ما تشوف الجواب!\n\nDéfi de Jedda : tu as 3 pommes, tu en prends 2. Combien en as-tu ? Réponds en commentaire avant la fin de la vidéo !\n\n#تحدي #ألغاز #ذكاء #جدة #دارجة #défi #devinette #maroc",
+  "no_teaser": true,
+  "headline": {
+   "t": "تحدّي الجدّة 🧠<br><em>شحال عندك؟</em>",
+   "size": 96,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي، سؤال! عندك تلاتة تفاحات. نتي خديتي جوج منهم. شحال عندك دابا؟",
+    "rate": "+6%",
+    "gap": 0.25,
+    "card": {
+     "ar": "🍎🍎🍎<br><span style='font-size:62px;color:#7A5A45'>خديتي جوج… شحال عندك؟</span>",
+     "size": 150,
+     "at": 0.0,
+     "top": 330,
+     "h": 420
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "عندك خمس ثواني! خمسة، ربعة، تلاتة، جوج، واحد!",
+    "rate": "+14%",
+    "gap": 0.2,
+    "count": {
+     "from": 5,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ممم… واحدة!",
+    "gap": 0.3
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "هههه! غلطتي يا جدّتي!",
+    "cheer": true,
+    "gap": 0.25
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جوج تفاحات نتي اللي خديتيهم… يعني عندك جوج!",
+    "cheer": true,
+    "gap": 0.3,
+    "card": {
+     "ar": "٢ 🍎🍎<br><span style='font-size:58px;color:#7A5A45'>اللي خديتي هما اللي عندك</span>",
+     "size": 170,
+     "at": 0.8,
+     "top": 330,
+     "h": 420
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يا سلام! حيلة زوينة!",
+    "gap": 0.25
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "وانتوما؟ شنو كان جوابكم؟ كتبوه فالتعليق!",
+    "rate": "+6%"
+   }
+  ]
+ }
+]

@@ -103,7 +103,7 @@ svg{position:absolute;inset:0}
 </svg>
 </div>
 <div id="cam"></div><div id="cap"></div>
-<div id="brand"><div><b>قصتي</b><span>Qissati · @qissati.livres</span></div></div><div id="bar"></div>
+<div id="brand"><div><b>ياسمين والجدّة</b><span>@yasmine.wljadda</span></div></div><div id="bar"></div>
 </div>
 <script>
 const D=window.DATA;
@@ -182,6 +182,10 @@ window.render=function(t){
   ${C.en!=null?`<div style="font-size:84px;font-weight:700;color:var(--bl);opacity:${C.en==='?'?.35:1}">${C.en==='?'?'🇬🇧 ?':'🇬🇧 '+C.en}</div>`:''}
   </div>`}
  if(!cb&&D.teaser){const p=t,bo=1+.06*Math.sin(t*5);h+=`<div class="card" style="top:430px;height:340px;transform:scale(${bo*(.8+.2*eb(p/.4))})"><div class="ar" style="font-size:230px;color:var(--or);line-height:1">${D.teaser}</div></div>`}
+
+ // countdown ring (beat.count={from:5,at:0}): big number that pulses once per second, ends with the beat
+ for(const b of B){if(b.count){const st=b.t0+(b.count.at||0),span=Math.max(.5,b.t1-st),p=t-st;if(p>=0&&p<=span){const f=b.count.from,k=p/span*f,n=Math.max(1,f-Math.floor(k)),fr=k-Math.floor(k),sc=1+.22*Math.exp(-fr*6);
+  h+=`<div style="position:absolute;left:${540-(b.count.size||300)/2}px;top:${b.count.top||800}px;width:${b.count.size||300}px;height:${b.count.size||300}px;border-radius:50%;background:var(--or);color:#fff;box-shadow:0 0 0 12px #fff,0 20px 40px rgba(60,30,10,.3);display:flex;align-items:center;justify-content:center;font-family:B;font-weight:800;font-size:${(b.count.size||300)*.7}px;transform:scale(${sc})">${n}</div>`}}}
  for(const b of B){if(b.cheer){const p=t-(b.t0+(b.card?b.card.at||0:0));if(p>=0&&p<1.1){for(let i=0;i<12;i++){const ang=i/12*6.283+(i%2)*.3,r=60+p*(260+(i%3)*70),x=540+Math.cos(ang)*r,y=560+Math.sin(ang)*r*.7-p*40;h+=`<div style="position:absolute;left:${x-30}px;top:${y-30}px;font-size:${52-i%3*8}px;opacity:${1-p/1.1};transform:rotate(${p*220+i*30}deg)">${i%3?'⭐':'✨'}</div>`}}}}
  $('cam').innerHTML=h;
  // captions: karaoke words of the beat being spoken
