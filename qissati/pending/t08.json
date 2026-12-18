@@ -3,7 +3,7 @@
   "id": "d010-mois-28-jours-v1",
   "require_audio": true,
   "no_teaser": true,
-  "caption": "شحال من شهر فيه ٢٨ يوم؟🧠\n\nالجدّة جاوبات وغلطات 😅 واش نتا غادي تجاوب مزيان؟\n\n👇 كتب جوابك فالتعليق، وجرّب هاد التحدي: شحال من شهر فيه ٣١ يوم؟\n\nDéfi : combien de mois ont 28 jours ? Réponds en commentaire !\n\n#تحدي #ألغاز #ذكاء #دارجة #défi #devinette #maroc",
+  "caption": "الجدّة ما صدقاتش ياسمين! 😳📅\n\nشحال من شهر فيه ٢٨ يوم؟ ياسمين كتقول: كلهم. والجدّة كتقول: واقيلا كتكذبي عليا!\n\n👇 قولو ليا يا وليداتي فالتعليق: واش ياسمين عندها الصح ولا لا؟\n\nDéfi : combien de mois ont 28 jours ? Mamie ne la croit pas… Qui a raison ? Dites-le en commentaire !\n\n#تحدي #ألغاز #ذكاء #دارجة #défi #devinette #maroc",
   "headline": {
    "t": "شحال من شهر؟<br><em>تحدّي الجدّة</em>",
    "size": 96,
@@ -77,14 +77,14 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "ياه! ما فكرتش فيها هاكا!",
-    "gap": 0.25,
+    "say": "واقيلا بنيتي كتكذبي عليا!",
+    "gap": 0.3,
     "audio": "d010_07.wav"
    },
    {
-    "who": "lina",
+    "who": "jedda",
     "lang": "ar",
-    "say": "وانتوما؟ شحال من شهر فيه واحد وتلاتين يوم؟ كتبوه فالتعليق!",
+    "say": "قولو ليا يا وليداتي فالتعليق: واش عندها الصح ولا لا؟",
     "gap": 0.1,
     "audio": "d010_08.wav"
    }
