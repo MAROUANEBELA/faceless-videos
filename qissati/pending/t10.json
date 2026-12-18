@@ -1,0 +1,78 @@
+[
+ {
+  "id": "d012-soura-naml-v1",
+  "require_audio": true,
+  "no_teaser": true,
+  "caption": "شنو السورة؟ 🐜📖\n\nالجدّة شافت الصورة وغلطات 😅 واش نتا عارف؟\n\n👇 كتب جوابك فالتعليق قبل الكشف!\n\nDéfi : de quelle sourate parle cet animal ? Mamie s'est trompée… Répondez en commentaire !\n\n#تحدي #قرآن #ذكاء #دارجة #défi #maroc",
+  "headline": {
+   "t": "شنو السورة؟<br><em>تحدّي الجدّة</em>",
+   "size": 96,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي! هاد الحيوان، شنو السورة ديالو فالقرآن؟",
+    "gap": 0.1,
+    "audio": "d012_01.wav",
+    "card": {
+     "ar": "🐜<br><span style='font-size:60px;color:#7A5A45'>شنو سورتها فالقرآن؟</span>",
+     "size": 120,
+     "at": 0.0,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة، جوج، واحد!",
+    "gap": 0.1,
+    "audio": "d012_02.wav",
+    "count": {
+     "from": 3,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ممم… النحل!",
+    "gap": 0.2,
+    "audio": "d012_03.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "هههه! غلطتي! هادي نملة… سورة النمل!",
+    "gap": 0.15,
+    "audio": "d012_04.wav",
+    "cheer": true,
+    "card": {
+     "ar": "✅ النمل<br><span style='font-size:60px;color:#7A5A45'>نملة، ماشي نحلة 🐜</span>",
+     "size": 120,
+     "at": 0.8,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "الله! والله لا غلطت!",
+    "gap": 0.2,
+    "audio": "d012_05.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "وانتوما، عرفتو؟ كتبوه فالتعليق!",
+    "gap": 0.1,
+    "audio": "d012_06.wav"
+   }
+  ]
+ }
+]

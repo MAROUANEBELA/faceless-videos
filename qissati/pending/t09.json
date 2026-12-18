@@ -1,0 +1,79 @@
+[
+ {
+  "id": "d011-4-banat-v1",
+  "require_audio": true,
+  "no_teaser": true,
+  "caption": "٤ بنات، وكل وحدة عندها خوها 🤔\n\nشحال كلهم فالدار؟ الجدّة جاوبات وغلطات 😅\n\n👇 كتبو جوابكم فالتعليق قبل الكشف!\n\nDéfi : 4 filles, chacune a un frère. Combien d'enfants en tout ? Répondez en commentaire !\n\n#تحدي #ألغاز #ذكاء #دارجة #défi #devinette #maroc",
+  "headline": {
+   "t": "٤ بنات وخو<br><em>تحدّي الجدّة</em>",
+   "size": 96,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي! ربعة د البنات، وكل وحدة عندها خوها. شحال كلهم فالدار؟",
+    "gap": 0.1,
+    "audio": "d011_01.wav",
+    "card": {
+     "ar": "٤ بنات 👧<br><span style='font-size:60px;color:#7A5A45'>وكل وحدة عندها خوها… شحال كلهم؟</span>",
+     "size": 120,
+     "at": 0.0,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة، جوج، واحد!",
+    "gap": 0.1,
+    "audio": "d011_02.wav",
+    "count": {
+     "from": 3,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ممم… تمانية!",
+    "gap": 0.2,
+    "audio": "d011_03.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "هههه! غلطتي!",
+    "gap": 0.15,
+    "audio": "d011_04.wav",
+    "cheer": true
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "الخو هو نفسو! ربعة بنات وولد واحد… خمسة!",
+    "gap": 0.2,
+    "audio": "d011_05.wav",
+    "cheer": true,
+    "card": {
+     "ar": "✅ ٥<br><span style='font-size:60px;color:#7A5A45'>٤ بنات + ولد واحد</span>",
+     "size": 120,
+     "at": 0.8,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "وانتوما، شنو جاوبتو؟ كتبوه فالتعليق!",
+    "gap": 0.1,
+    "audio": "d011_06.wav"
+   }
+  ]
+ }
+]
