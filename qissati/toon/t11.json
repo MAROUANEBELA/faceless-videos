@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "g1-amir-v1",
+  "caption": "Gift for Amir",
+  "teacher": {
+   "scarf": "#8E6BBF",
+   "dress": "#34507A"
+  },
+  "no_teaser": true,
+  "headline": {
+   "t": "🎁 هدية لـ امير<br><em>un cadeau pour Amir</em>",
+   "size": 84,
+   "top": 120
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يالله يا بنتي، قولي ليا:",
+    "audio": "g01.wav",
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "واحد!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g02.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Un !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g03.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "One!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "one",
+     "at": 0.0
+    },
+    "audio": "g04.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "حليب",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "حليب!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g06.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Lait !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g07.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Milk!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "milk",
+     "at": 0.0
+    },
+    "audio": "g08.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "شمس",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "شمس!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g09.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Soleil !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g10.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Sun!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "sun",
+     "at": 0.0
+    },
+    "audio": "g11.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav"
+   }
+  ],
+  "require_audio": true
+ },
+ {
+  "id": "g1-mohamed-v1",
+  "caption": "Gift for Mohamed",
+  "teacher": {
+   "scarf": "#8E6BBF",
+   "dress": "#34507A"
+  },
+  "no_teaser": true,
+  "headline": {
+   "t": "🎁 هدية لـ محمد<br><em>un cadeau pour Mohamed</em>",
+   "size": 84,
+   "top": 120
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يالله يا بنتي، قولي ليا:",
+    "audio": "g01.wav",
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "واحد!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g02.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Un !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g03.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "One!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "one",
+     "at": 0.0
+    },
+    "audio": "g04.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "حليب",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "حليب!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g06.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Lait !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g07.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Milk!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "milk",
+     "at": 0.0
+    },
+    "audio": "g08.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "شمس",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "شمس!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g09.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Soleil !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g10.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Sun!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "sun",
+     "at": 0.0
+    },
+    "audio": "g11.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav"
+   }
+  ],
+  "require_audio": true
+ },
+ {
+  "id": "g1-basma-v1",
+  "caption": "Gift for Basma",
+  "teacher": {
+   "scarf": "#8E6BBF",
+   "dress": "#34507A"
+  },
+  "no_teaser": true,
+  "headline": {
+   "t": "🎁 هدية لـ بسمة<br><em>un cadeau pour Basma</em>",
+   "size": 84,
+   "top": 120
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يالله يا بنتي، قولي ليا:",
+    "audio": "g01.wav",
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "واحد!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g02.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Un !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g03.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "One!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "one",
+     "at": 0.0
+    },
+    "audio": "g04.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "حليب",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "حليب!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g06.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Lait !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g07.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Milk!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "milk",
+     "at": 0.0
+    },
+    "audio": "g08.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "شمس",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "شمس!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g09.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Soleil !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g10.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Sun!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "sun",
+     "at": 0.0
+    },
+    "audio": "g11.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav"
+   }
+  ],
+  "require_audio": true
+ },
+ {
+  "id": "g1-marwa-v1",
+  "caption": "Gift for Marwa",
+  "teacher": {
+   "scarf": "#8E6BBF",
+   "dress": "#34507A"
+  },
+  "no_teaser": true,
+  "headline": {
+   "t": "🎁 هدية لـ مروى<br><em>un cadeau pour Marwa</em>",
+   "size": 84,
+   "top": 120
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يالله يا بنتي، قولي ليا:",
+    "audio": "g01.wav",
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "واحد!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g02.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Un !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g03.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "One!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "one",
+     "at": 0.0
+    },
+    "audio": "g04.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "حليب",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "حليب!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g06.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Lait !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g07.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Milk!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "milk",
+     "at": 0.0
+    },
+    "audio": "g08.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "شمس",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "شمس!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g09.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Soleil !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g10.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Sun!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "sun",
+     "at": 0.0
+    },
+    "audio": "g11.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav"
+   }
+  ],
+  "require_audio": true
+ },
+ {
+  "id": "g1-safwan-v1",
+  "caption": "Gift for Safwan",
+  "teacher": {
+   "scarf": "#8E6BBF",
+   "dress": "#34507A"
+  },
+  "no_teaser": true,
+  "headline": {
+   "t": "🎁 هدية لـ صفوان<br><em>un cadeau pour Safwan</em>",
+   "size": 84,
+   "top": 120
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يالله يا بنتي، قولي ليا:",
+    "audio": "g01.wav",
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "واحد!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g02.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Un !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g03.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "One!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "one",
+     "at": 0.0
+    },
+    "audio": "g04.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "حليب",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "حليب!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g06.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Lait !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g07.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Milk!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "milk",
+     "at": 0.0
+    },
+    "audio": "g08.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "شمس",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "شمس!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g09.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Soleil !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g10.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Sun!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "sun",
+     "at": 0.0
+    },
+    "audio": "g11.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav"
+   }
+  ],
+  "require_audio": true
+ },
+ {
+  "id": "g1-omran-v1",
+  "caption": "Gift for Omran",
+  "teacher": {
+   "scarf": "#8E6BBF",
+   "dress": "#34507A"
+  },
+  "no_teaser": true,
+  "headline": {
+   "t": "🎁 هدية لـ عمران<br><em>un cadeau pour Omran</em>",
+   "size": 84,
+   "top": 120
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "يالله يا بنتي، قولي ليا:",
+    "audio": "g01.wav",
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "واحد!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g02.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Un !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g03.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "One!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "واحد",
+     "fr": "un",
+     "en": "one",
+     "at": 0.0
+    },
+    "audio": "g04.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "حليب",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "حليب!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g06.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Lait !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g07.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Milk!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "حليب",
+     "fr": "lait",
+     "en": "milk",
+     "at": 0.0
+    },
+    "audio": "g08.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav",
+    "gap": 0.15,
+    "card": {
+     "ar": "شمس",
+     "fr": "?",
+     "en": "?",
+     "at": 0.0
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "شمس!",
+    "cheer": true,
+    "gap": 0.25,
+    "audio": "g09.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "fr",
+    "say": "Soleil !",
+    "cheer": true,
+    "gap": 0.2,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "?",
+     "at": 0.0
+    },
+    "audio": "g10.wav"
+   },
+   {
+    "who": "lina",
+    "lang": "en",
+    "say": "Sun!",
+    "cheer": true,
+    "gap": 0.25,
+    "card": {
+     "ar": "شمس",
+     "fr": "soleil",
+     "en": "sun",
+     "at": 0.0
+    },
+    "audio": "g11.wav"
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "برافو أبنتي! تبارك الله عليك!",
+    "audio": "g05.wav"
+   }
+  ],
+  "require_audio": true
+ }
+]
