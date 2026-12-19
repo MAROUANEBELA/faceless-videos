@@ -1,0 +1,314 @@
+[
+ {
+  "id": "d013-tuffahat-v1",
+  "require_audio": true,
+  "no_teaser": true,
+  "caption": "الجدّة غاضبة 😳 واش نتا عارف الجواب؟\n\n👇 كتب جوابك فالتعليق قبل الكشف!\n\nDéfi : j'ai 3 pommes, j'en prends 2. Combien j'en ai ? Répondez en commentaire !\n\n#تحدي #ذكاء #دارجة #défi #maroc",
+  "headline": {
+   "t": "شكون خدا التفاحات؟<br><em>تحدّي الجدّة</em>",
+   "size": 92,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ياااك! شكون خدا التفاحات؟!",
+    "audio": "e1_01.wav",
+    "mood": "shout",
+    "gap": 0.05
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي! عندي تلاتة تفاحات، خديت جوج. شحال عندي دابا؟",
+    "audio": "e1_02.wav",
+    "gap": 0.1,
+    "card": {
+     "ar": "🍎🍎🍎<br><span style='font-size:60px;color:#7A5A45'>خديت ٢… شحال عندي دابا؟</span>",
+     "size": 120,
+     "at": 0,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة، جوج، واحد!",
+    "audio": "d012_02.wav",
+    "gap": 0.1,
+    "count": {
+     "from": 3,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ممم… واحدة!",
+    "audio": "e1_03.wav",
+    "gap": 0.15
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "هههه! غلطتي! جوج! اللي خديتي هما اللي عندك!",
+    "audio": "e1_04.wav",
+    "gap": 0.1,
+    "cheer": true,
+    "card": {
+     "ar": "✅ ٢<br><span style='font-size:60px;color:#7A5A45'>اللي خديتي هما اللي عندك 🍎</span>",
+     "size": 120,
+     "at": 0.8,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ياااك! شكون خدا التفاحات؟!",
+    "audio": "e1_01.wav",
+    "mood": "shout",
+    "gap": 0.1
+   }
+  ]
+ },
+ {
+  "id": "d014-97-v1",
+  "require_audio": true,
+  "no_teaser": true,
+  "caption": "الجدّة ما فهماتش الفرنسيين 😅 واش نتا فهمتي؟\n\n👇 كتب جوابك فالتعليق!\n\nDéfi : 97 en français, quatre-vingt-dix-sept = 4×20 + 17. Pourquoi ? Répondez en commentaire !\n\n#défi #français #دارجة #تحدي #maroc",
+  "headline": {
+   "t": "٩٧ بالفرنسية؟<br><em>quatre-vingt-dix-sept</em>",
+   "size": 92,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ياااك! أربعة فعشرين وسبعة طاشر؟! علاش هاكا؟!",
+    "audio": "e2_01.wav",
+    "mood": "shout",
+    "gap": 0.05
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي، quatre-vingt-dix-sept، شحال هادي؟",
+    "audio": "e2_02.wav",
+    "gap": 0.1,
+    "card": {
+     "ar": "٩٧<br><span style='font-size:60px;color:#7A5A45'>quatre-vingt-dix-sept</span>",
+     "size": 120,
+     "at": 0,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة، جوج، واحد!",
+    "audio": "d012_02.wav",
+    "gap": 0.1,
+    "count": {
+     "from": 3,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ما عرفت!",
+    "audio": "e2_03.wav",
+    "gap": 0.15
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "سبعة وتسعين! أربعة فعشرين زائد سبعة طاشر. الفرنسيين كيعدو هاكا!",
+    "audio": "e2_04.wav",
+    "gap": 0.1,
+    "cheer": true,
+    "card": {
+     "ar": "✅ ٩٧ = ٤×٢٠ + ١٧<br><span style='font-size:60px;color:#7A5A45'>الفرنسيين كيعدو هاكا 🇫🇷</span>",
+     "size": 90,
+     "at": 0.8,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ياااك! أربعة فعشرين وسبعة طاشر؟! علاش هاكا؟!",
+    "audio": "e2_01.wav",
+    "mood": "shout",
+    "gap": 0.1
+   }
+  ]
+ },
+ {
+  "id": "d015-qamar-v1",
+  "require_audio": true,
+  "no_teaser": true,
+  "caption": "الجدّة ضحكات حتى ما بقات تقدر 😂 واش نتا عارف الكلمة؟\n\n👇 كتب جوابك فالتعليق!\n\nDéfi : quel mot se cache derrière ق _ ر ? Répondez en commentaire !\n\n#تحدي #حروف #دارجة #défi #maroc",
+  "headline": {
+   "t": "شنو الحرف الناقص؟<br><em>تحدّي الجدّة</em>",
+   "size": 92,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "هههه قنر؟! شنو هادي قنر؟!",
+    "audio": "e3_01.wav",
+    "mood": "laugh",
+    "gap": 0.05
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي، كملي: قاف، فراغ، راء.",
+    "audio": "e3_02.wav",
+    "gap": 0.1,
+    "card": {
+     "ar": "ق _ ر<br><span style='font-size:60px;color:#7A5A45'>شنو الكلمة؟</span>",
+     "size": 170,
+     "at": 0,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة، جوج، واحد!",
+    "audio": "d012_02.wav",
+    "gap": 0.1,
+    "count": {
+     "from": 3,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "قاف، نون، راء!",
+    "audio": "e3_03.wav",
+    "gap": 0.15
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "هههه! قاف، ميم، راء! قمر!",
+    "audio": "e3_04.wav",
+    "gap": 0.1,
+    "cheer": true,
+    "card": {
+     "ar": "✅ قمر 🌙<br><span style='font-size:60px;color:#7A5A45'>ق م ر</span>",
+     "size": 120,
+     "at": 0.8,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "هههه قنر؟! شنو هادي قنر؟!",
+    "audio": "e3_01.wav",
+    "mood": "laugh",
+    "gap": 0.1
+   }
+  ]
+ },
+ {
+  "id": "d016-raqm-v1",
+  "require_audio": true,
+  "no_teaser": true,
+  "caption": "الجدّة غاضبة 😤 شكون سرق الرقم؟ واش نتا عارف؟\n\n👇 كتب جوابك فالتعليق!\n\nDéfi : 5, 10, 15, ?, 25. Quel nombre manque ? Répondez en commentaire !\n\n#تحدي #ذكاء #أرقام #دارجة #défi #maroc",
+  "headline": {
+   "t": "شكون سرق الرقم؟<br><em>تحدّي الجدّة</em>",
+   "size": 92,
+   "top": 90
+  },
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "شكون سرق الرقم؟!",
+    "audio": "e4_01.wav",
+    "mood": "angry",
+    "gap": 0.05
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّتي! خمسة، عشرة، خمسطاش، علامة سؤال، خمسة وعشرين. شنو الرقم الناقص؟",
+    "audio": "e4_02.wav",
+    "gap": 0.1,
+    "card": {
+     "ar": "٥ · ١٠ · ١٥ · ؟ · ٢٥",
+     "size": 100,
+     "at": 0,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة، جوج، واحد!",
+    "audio": "d012_02.wav",
+    "gap": 0.1,
+    "count": {
+     "from": 3,
+     "at": 0.0,
+     "top": 1270,
+     "size": 250
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تمنطاش؟",
+    "audio": "e4_03.wav",
+    "gap": 0.15
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "هههه! عشرين! كل مرة زائد خمسة!",
+    "audio": "e4_04.wav",
+    "gap": 0.1,
+    "cheer": true,
+    "card": {
+     "ar": "✅ ٢٠<br><span style='font-size:60px;color:#7A5A45'>كل مرة زائد ٥</span>",
+     "size": 120,
+     "at": 0.8,
+     "top": 330,
+     "h": 440
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "شكون سرق الرقم؟!",
+    "audio": "e4_01.wav",
+    "mood": "angry",
+    "gap": 0.1
+   }
+  ]
+ }
+]

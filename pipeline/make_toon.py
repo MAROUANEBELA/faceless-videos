@@ -58,7 +58,7 @@ def build(video):
             if not mp3: raise RuntimeError(f"{vid}: beat {i} has no voice (TTS failed)")
             env = envelope(mp3, dur)
         beats.append({"who": b["who"], "t0": round(t, 3), "t1": round(t + dur, 3), "env": env,
-                      "words": [[a, c, x] for a, c, x in words], "rtl": lang == "ar", "card": b.get("card"), "cheer": bool(b.get("cheer")), "count": b.get("count"), "gest2": b.get("gest2", False)})
+                      "words": [[a, c, x] for a, c, x in words], "rtl": lang == "ar", "card": b.get("card"), "cheer": bool(b.get("cheer")), "mood": b.get("mood"), "count": b.get("count"), "gest2": b.get("gest2", False)})
         if mp3: audio.append((mp3, t))
         if b.get("cheer"): dings.append(t + (b.get("card") or {}).get("at", 0) + 0.05)
         t += dur + b.get("gap", 0.28)
