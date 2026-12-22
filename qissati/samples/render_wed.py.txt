@@ -1,0 +1,20 @@
+import sys, json, pathlib, subprocess, os
+sys.path.insert(0, '/home/claude/faceless-videos/pipeline')
+import make_toon as m
+m.TEMPLATE = m.ROOT / 'qissati/toon3.html'
+for v in json.loads(pathlib.Path(sys.argv[1]).read_text()):
+    if len(sys.argv) > 2 and v['id'] not in sys.argv[2:]: continue
+    m.build(v)
+    # soft "pop" on each counting hop
+    page = (m.ROOT/'build_toon'/v['id']/'page.html').read_text()
+    data = json.JSONDecoder().raw_decode(page[page.index('window.DATA=')+12:])[0]
+    hb = next((b for b in data['beats'] if ((b.get('card') or {}).get('sheet') or {}).get('slot')), None)
+    if not hb: continue
+    slot = hb['card']['sheet']['slot']; out = m.OUT/f"{v['id']}.mp4"; tmp = m.OUT/f"{v['id']}.tmp.mp4"
+    cmd = ['ffmpeg','-y','-loglevel','error','-i',str(out)]; fl = []
+    for k in range(5):
+        cmd += ['-f','lavfi','-i',f'sine=frequency={660*2**(k/6):.0f}:duration=0.16']
+        ms = int((hb['t0']+k*slot+.42)*1000); fl.append(f'[{k+1}:a]volume=0.35,afade=t=out:st=0.02:d=0.14,adelay={ms}|{ms}[p{k}]')
+    fl.append('[0:a]' + ''.join(f'[p{k}]' for k in range(5)) + 'amix=inputs=6:normalize=0:duration=first,alimiter=limit=0.95[a]')
+    subprocess.run(cmd + ['-filter_complex',';'.join(fl),'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k',str(tmp)], check=True)
+    os.replace(tmp, out)

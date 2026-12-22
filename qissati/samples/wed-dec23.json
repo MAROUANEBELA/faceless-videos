@@ -1,0 +1,171 @@
+[
+ {
+  "id": "d017-sirr-4zaid5",
+  "require_audio": true,
+  "no_teaser": true,
+  "headline": {
+   "t": "سرّ الجدّة <em>فالحساب</em> ✨",
+   "size": 96,
+   "top": 190
+  },
+  "caption": "سرّ الجدّة: 4 + 5 بالنقزات 🔢✨\nبغيتي ورقة التمارين فابور؟ كتب «ورقة» فالتعليق 👇\n#ياسمين_والجدة #تعليم_الأطفال #الحساب #دارجة #المغرب",
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّة، ربعة زائد خمسة شحال؟ صعيبة عليا!",
+    "audio": "d017_01.wav",
+    "gap": 0.3,
+    "card": {
+     "sheet": {}
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "صعيبة؟ أجي يا بنتي، شوفي الورقة. بداي من ربعة، ونقّزي خمسة ديال النقزات.",
+    "audio": "d017_02.wav",
+    "gap": 0.35,
+    "card": {
+     "sheet": {
+      "lit": 4.6
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "واحد... جوج... تلاتة... ربعة... خمسة! تسعة!",
+    "audio": "d017_03.wav",
+    "gap": 0.45,
+    "card": {
+     "sheet": {
+      "slot": 0.86
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "شفتي يا بنتي؟ ساهلة!",
+    "audio": "d017_04.wav",
+    "gap": 0.35,
+    "cheer": true,
+    "card": {
+     "sheet": {}
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "بغيتي هاد الورقة؟ كتب ورقة فالتعليق!",
+    "audio": "d017_05.wav",
+    "gap": 1.6,
+    "card": {
+     "pages": [
+      "../assets/qissati/ws1.png",
+      "../assets/qissati/ws2.png"
+     ],
+     "nocap": true,
+     "cta": {
+      "t": "بغيتي هاد الورقة؟<br>كتب <span style='color:#FFD454'>«ورقة»</span> فالتعليق 👇",
+      "at": 0,
+      "top": 1340,
+      "size": 62
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "d018-hajya-bayda",
+  "require_audio": true,
+  "no_teaser": true,
+  "headline": {
+   "t": "حاجيتك ما جيتك <em>🤔</em>",
+   "size": 96,
+   "top": 190
+  },
+  "caption": "حاجيتك ما جيتك… عرفتيها قبل ياسمين؟ 🤔\nعندك حجاية صعيبة؟ كتبها فالتعليق 👇\n#ياسمين_والجدة #حاجيتك #ألغاز #دارجة #المغرب",
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "حاجيني يا جدّة!",
+    "audio": "d018_01.wav",
+    "gap": 0.25,
+    "card": {
+     "riddle": "house"
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "حاجيتك ما جيتك: دار بيضا، بلا باب وبلا شرجم!",
+    "audio": "d018_02.wav",
+    "gap": 0.3,
+    "card": {
+     "riddle": "house"
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "دار بلا باب؟ وشكون ساكن فيها؟",
+    "audio": "d018_03.wav",
+    "gap": 0.3,
+    "card": {
+     "riddle": "house"
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "واحد صغير... ما يخرج حتى يهرّسها.",
+    "audio": "d018_04.wav",
+    "gap": 1.5,
+    "card": {
+     "riddle": "house"
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "البيضة! والفلّوس وسطها!",
+    "audio": "d018_05.wav",
+    "gap": 0.3,
+    "cheer": true,
+    "card": {
+     "riddle": "egg"
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تبارك الله على بنيتي!",
+    "audio": "d018_06.wav",
+    "gap": 0.3,
+    "card": {
+     "riddle": "egg"
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "عندك حجاية صعيبة؟ كتبها فالتعليق!",
+    "audio": "d018_07.wav",
+    "gap": 1.4,
+    "card": {
+     "riddle": "egg",
+     "nocap": true,
+     "cta": {
+      "t": "عندك حجاية صعيبة؟<br><span style='color:#FFD454'>كتبها فالتعليق</span> 👇",
+      "at": 0,
+      "top": 1340,
+      "size": 62
+     }
+    }
+   }
+  ]
+ }
+]
