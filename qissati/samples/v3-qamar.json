@@ -1,0 +1,12 @@
+[{"id":"sample-v3-qamar","require_audio":true,"no_teaser":true,
+"headline":{"t":"فين مشى الحرف؟ <em>🌙</em>","size":100,"top":205},
+"beats":[
+ {"who":"lina","lang":"ar","say":"جدّتي، كملي: قاف، فراغ، راء.","audio":"e3_02.wav","gap":0.05,
+  "card":{"ar":"ق <span style='color:#E4572E'>؟</span> ر","size":230,"top":400,"h":320}},
+ {"who":"lina","lang":"ar","say":"تلاتة، جوج، واحد!","audio":"d012_02.wav","mood":"think","gap":0.05,"count":{"from":3,"at":0.0,"top":1215,"size":220}},
+ {"who":"jedda","lang":"ar","say":"قاف، نون، راء!","audio":"e3_03.wav","gap":0.1,
+  "card":{"ar":"ق <span style='color:#B5352F'>ن</span> ر","size":230,"top":400,"h":320}},
+ {"who":"lina","lang":"ar","say":"هههه! قاف، ميم، راء! قمر!","audio":"e3_04.wav","gap":2.2,"cheer":true,
+  "card":{"ar":"ق <span style='color:#1E9E5A'>م</span> ر 🌙","size":190,"top":400,"h":320,"at":1.3,
+   "cta":{"t":"بغيتي ورقة التمارين فابور؟<br>كتب <span style='color:#FFD454'>«ورقة»</span> فالتعليق 👇","at":3.9,"top":1345,"size":58}}}
+]}]

@@ -1,0 +1,72 @@
+import re, io, base64, qrcode, pathlib
+ROOT=pathlib.Path('/home/claude/faceless-videos')
+S=pathlib.Path('/tmp/claude-0/-home-claude/6d86da74-11f3-506b-92a9-5e63afa84ba8/scratchpad')
+src=(S/'mk3.py').read_text().split("\nstyle='''")[0].replace("src=open('qissati/toon.html',encoding='utf-8').read()","src=(ROOT/'qissati/toon.html').read_text()")
+g={'ROOT':ROOT}; exec(src,g)
+defs=re.search(r'<defs>.*?</defs>',g['chsvg'],re.S).group(0)
+def static(c,mouthid):
+    c=re.sub(r'<g class="lid">.*?</g>','',c)
+    c=c.replace(f'<g id="{mouthid}" transform="translate(0,86)"></g>',f'<g transform="translate(0,86)"><path d="M-30 0 Q0 30 30 0" stroke="#8A2F3A" stroke-width="8" fill="none" stroke-linecap="round"/></g>')
+    c=c.replace(f'<g id="{mouthid}" transform="translate(0,84)"></g>',f'<g transform="translate(0,84)"><path d="M-30 0 Q0 24 30 0" stroke="#8A2F3A" stroke-width="7" fill="none" stroke-linecap="round"/></g>')
+    return c
+def head(c,who):
+    c=static(c,who+'_mouth')
+    c=c[c.index(f'<g id="{who}_head">'):]
+    c=c[:-len('</g></g>')]  # close all + outer group
+    return f'<svg viewBox="-240 -260 480 480" width="100%" height="100%">{defs}{c}</svg>'
+lina=head(g['lina'],'lina'); jedda=head(g['jedda'],'jedda')
+b=io.BytesIO(); qrcode.make('https://www.instagram.com/yasmine.wljadda/').save(b,'PNG'); qr=base64.b64encode(b.getvalue()).decode()
+F=(ROOT/'assets/qissati/BalooBhaijaan2.ttf').as_uri()
+box='<span class="bx"></span>'
+def word(letters,miss,pic):
+    cells=''.join(f'<span class="lt {"mis" if i==miss else ""}">{"" if i==miss else l}</span>' for i,l in enumerate(letters))
+    return f'<div class="row"><span class="pic">{pic}</span><div class="word">{cells}</div></div>'
+def numline(n):
+    xs=lambda i:30+i*62
+    t=''.join(f'<line x1="{xs(i)}" y1="70" x2="{xs(i)}" y2="92" stroke="#3B1F14" stroke-width="3"/><text x="{xs(i)}" y="118" font-size="26" text-anchor="middle">{i}</text>' for i in range(n+1))
+    return f'<svg viewBox="0 20 {xs(n)+30} 110" width="100%" direction="ltr"><line x1="10" y1="81" x2="{xs(n)+20}" y2="81" stroke="#E4572E" stroke-width="5"/>{t}<path d="M{xs(4)} 62 q31 -45 62 0" stroke="#1F8C8A" stroke-width="5" fill="none" stroke-dasharray="7 6"/><circle cx="{xs(4)}" cy="103" r="22" fill="none" stroke="#1F8C8A" stroke-width="4"/></svg>'
+def header(title,sub):
+    return f'<header><div class="face">{lina}</div><div class="ttl"><h1>{title}</h1><p>{sub}</p></div><div class="face">{jedda}</div></header>'
+stars='<div class="stars">لوّن نجمة على كل تمرين قدّيتيه: ☆ ☆ ☆</div>'
+foot='<footer>ياسمين والجدّة · <bdi dir="ltr">@yasmine.wljadda</bdi></footer>'
+p1=f'''<section>{header("فين مشى الحرف؟","سميتي: ............................")}
+<h2><b>1</b> كتب الحرف اللي ناقص <small>(اختار من: و · م · ب)</small></h2>
+{word(["ق","م","ر"],1,"🌙")}{word(["ح","و","ت"],1,"🐟")}{word(["خ","ب","ز"],1,"🍞")}
+<h2><b>2</b> دوّر على حرف <em>ب</em> فين ما لقيتيه</h2>
+<div class="hunt">{''.join(f"<span>{c}</span>" for c in ["ت","ب","ن","ي","ب","ث","ن","ب","ت","ي","ب","ن"])}</div>
+<h2><b>3</b> رسم شي حاجة كتبدا بحرف <em>ق</em></h2><div class="draw"></div>
+{stars}{foot}</section>'''
+p2=f'''<section>{header("سرّ الجدّة فالحساب","حيل ساهلة، جرّبها!")}
+<h2><b>1</b> بدا من 4 ونقّز 5 نقزات: 4 + 5</h2>{numline(10)}<div class="eq">4 + 5 = {box}</div>
+<h2><b>2</b> حيلة «كمّل العشرة»</h2>
+<div class="trick">8 + 5 &nbsp;=&nbsp; 8 + <u>2</u> + <u>3</u> &nbsp;=&nbsp; 10 + 3 &nbsp;=&nbsp; 13</div>
+<div class="eq">9 + 4 = {box} &nbsp;&nbsp;&nbsp; 7 + 6 = {box}</div>
+<h2><b>3</b> حيلة «ناقص 9»: نقّص 10 وزيد 1</h2>
+<div class="trick">15 − 9 &nbsp;=&nbsp; 15 − 10 + 1 &nbsp;=&nbsp; 6</div>
+<div class="eq">13 − 9 = {box} &nbsp;&nbsp;&nbsp; 17 − 9 = {box}</div>
+<h2><b>4</b> سحر ضرب 9: الرقم الأول = العدد ناقص 1، وبجوج كيعطيو 9</h2>
+<div class="trick">9 × 3 &nbsp;=&nbsp; <u>2</u><u>7</u> &nbsp;&nbsp;(2 + 7 = 9)</div>
+<div class="eq">9 × 4 = {box} &nbsp;&nbsp;&nbsp; 9 × 7 = {box}</div>
+<div class="parents"><div><h3>للوالدين 💛</h3><p><b>5 دقايق فقط:</b> قرا السؤال، خلّي الطفل يجاوب بوحدو، وإلا غلط سولو «كيفاش لقيتيها؟».</p><p><b>شنو كيتعلم:</b> الحروف، التركيز، والحساب فالراس بحيل ساهلة.</p><p class="ans">الأجوبة: <bdi dir="ltr">4+5=9</bdi> · <bdi dir="ltr">9+4=13</bdi> · <bdi dir="ltr">7+6=13</bdi> · <bdi dir="ltr">13−9=4</bdi> · <bdi dir="ltr">17−9=8</bdi> · <bdi dir="ltr">9×4=36</bdi> · <bdi dir="ltr">9×7=63</bdi></p></div><div class="qr"><img src="data:image/png;base64,{qr}"><span>تفرج فالتحدّي مع ياسمين</span></div></div>
+{foot}</section>'''
+css=f'''@font-face{{font-family:B;src:url({F});font-weight:400 800}}
+@page{{size:A4;margin:0}} *{{box-sizing:border-box;margin:0;padding:0}} body{{font-family:B;direction:rtl;color:#3B1F14;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+section{{width:210mm;height:297mm;padding:9mm 12mm;position:relative;overflow:hidden;page-break-after:always;border:4mm solid #E08A4C}}
+header{{display:flex;align-items:center;justify-content:space-between;background:#1F8C8A;color:#fff;border-radius:6mm;padding:2mm 5mm}}
+.face{{width:30mm;height:30mm}} .ttl{{text-align:center}} h1{{font-size:28pt;font-weight:800;line-height:1.2}} .ttl p{{font-size:13pt}}
+h2{{font-size:14pt;margin:3.5mm 0 1.5mm;font-weight:800}} h2 b{{display:inline-block;background:#E4572E;color:#fff;border-radius:50%;width:8mm;height:8mm;text-align:center;line-height:8mm;margin-left:2mm;font-size:12pt}} h2 small{{font-weight:500;font-size:12pt;color:#7A5A45}} h2 em{{font-style:normal;color:#E4572E}}
+.row{{display:flex;align-items:center;justify-content:center;gap:14mm;margin:3mm 0}} .pic{{font-size:38pt;width:22mm;text-align:center}}
+.word{{display:flex;gap:4mm}} .lt{{width:22mm;height:22mm;border:1mm solid #3B1F14;border-radius:4mm;display:flex;align-items:center;justify-content:center;font-size:32pt;font-weight:800;color:#1F5FA8}} .mis{{border:1mm dashed #E4572E;background:#FFF3E2}}
+.hunt{{display:flex;flex-wrap:wrap;gap:4mm;justify-content:center}} .hunt span{{width:24mm;height:17mm;background:#FFF3E2;border-radius:4mm;display:flex;align-items:center;justify-content:center;font-size:28pt;font-weight:800}}
+.draw{{height:52mm;border:1mm dashed #7A5A45;border-radius:5mm}}
+.stars{{margin-top:6mm;text-align:center;font-size:16pt;font-weight:700}}
+.eq,.trick{{direction:ltr;text-align:center;font-size:19pt;font-weight:700}} .eq{{margin-top:2mm}} .bx{{display:inline-block;width:18mm;height:12mm;border:.8mm solid #3B1F14;border-radius:3mm;vertical-align:middle}}
+.trick{{background:#FFF3E2;border-radius:4mm;padding:.8mm}} .trick u{{text-decoration:none;color:#E4572E;font-weight:800}}
+.parents{{display:flex;gap:5mm;margin-top:4mm;background:#EAF6F5;border-radius:5mm;padding:4mm;font-size:11.5pt;line-height:1.6}} .parents h3{{font-size:14pt}} .ans{{color:#7A5A45;font-size:10pt}}
+.qr{{width:40mm;text-align:center;font-size:8.5pt;flex:none;display:flex;flex-direction:column;align-items:center}} .qr img{{width:27mm}}
+footer{{position:absolute;bottom:4mm;left:0;right:0;text-align:center;font-size:10pt;color:#7A5A45}}'''
+(S/'ws/ws.html').write_text(f'<!doctype html><meta charset="utf-8"><style>{css}</style><body>{p1}{p2}</body>')
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    br=p.chromium.launch(); pg=br.new_page(); pg.goto((S/'ws/ws.html').as_uri()); pg.evaluate("document.fonts.ready")
+    pg.pdf(path=str(S/'warqa_yasmine_jedda.pdf'),format='A4',print_background=True,prefer_css_page_size=True); br.close()
