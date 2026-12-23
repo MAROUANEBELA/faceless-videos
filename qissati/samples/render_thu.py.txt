@@ -1,0 +1,26 @@
+import sys, json, pathlib, subprocess, os
+sys.path.insert(0, '/home/claude/faceless-videos/pipeline')
+import make_toon as m
+m.TEMPLATE = m.ROOT / 'qissati/toon3.html'
+for v in json.loads(pathlib.Path(sys.argv[1]).read_text()):
+    if len(sys.argv) > 2 and v['id'] not in sys.argv[2:]: continue
+    m.build(v)
+    # soft "pop" on each visual event (finger bends, groups counted, answer, water)
+    page = (m.ROOT/'build_toon'/v['id']/'page.html').read_text()
+    data = json.JSONDecoder().raw_decode(page[page.index('window.DATA=')+12:])[0]
+    ev = []
+    for b in data['beats']:
+        c = b.get('card') or {}
+        h = c.get('hands') or {}
+        for k, f in (('bend', 520), ('tens', 660), ('units', 780), ('ans', 1180)):
+            if h.get(k) is not None: ev.append((b['t0'] + h[k], f))
+        if c.get('water') is not None: ev.append((b['t0'] + c['water'] + .45, 420))
+    if not ev: continue
+    out = m.OUT/f"{v['id']}.mp4"; tmp = m.OUT/f"{v['id']}.tmp.mp4"
+    cmd = ['ffmpeg','-y','-loglevel','error','-i',str(out)]; fl = []
+    for k, (t, f) in enumerate(ev):
+        cmd += ['-f','lavfi','-i',f'sine=frequency={f}:duration=0.16']
+        ms = int(t*1000); fl.append(f'[{k+1}:a]volume=0.3,afade=t=out:st=0.02:d=0.14,adelay={ms}|{ms}[p{k}]')
+    fl.append('[0:a]' + ''.join(f'[p{k}]' for k in range(len(ev))) + f'amix=inputs={len(ev)+1}:normalize=0:duration=first,alimiter=limit=0.95[a]')
+    subprocess.run(cmd + ['-filter_complex',';'.join(fl),'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k',str(tmp)], check=True)
+    os.replace(tmp, out)

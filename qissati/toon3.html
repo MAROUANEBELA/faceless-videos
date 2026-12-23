@@ -200,15 +200,60 @@ function eggArt(p){let g='';const o=eo(cl((p-.45)/.5)),wob=p<.5?8*Math.sin(p*40)
  g+=`<g transform="rotate(${wob} 470 440)"><path d="M330 310 ${zig} L610 310 Q600 455 470 460 Q340 455 330 310Z" fill="#fff" stroke="#3B2416" stroke-width="10" stroke-linejoin="round"/>`;
  g+=`<g transform="translate(${o*235},${o*45}) rotate(${o*38} 560 200)"><path d="M330 310 Q340 120 470 118 Q600 120 610 310 L580 290 L545 325 L505 285 L470 325 L435 285 L400 325 L360 290Z" fill="#fff" stroke="#3B2416" stroke-width="10" stroke-linejoin="round" opacity="${1-.0*o}"/></g></g>`;
  return g}
+// hands: finger trick for 9×n (card.hands={n, bend, tens, units, ans} : offsets in seconds inside the beat)
+function handsCard(t){
+ const B=D.beats,bi=B.findIndex(b=>t<b.t1+.3),cur=B[bi<0?B.length-1:bi];
+ let n=cur.card&&cur.card.hands?cur.card.hands.n:null;
+ if(n==null){for(const b of B){if(b.card&&b.card.hands&&b.t0<=t)n=b.card.hands.n}}
+ if(n==null)n=B.find(b=>b.card&&b.card.hands).card.hands.n;
+ const ev={};for(const b of B){const h=b.card&&b.card.hands;if(h&&h.n===n)for(const k of ['bend','tens','units','ans'])if(h[k]!=null&&ev[k]==null)ev[k]=b.t0+h[k]}
+ const at=(k,d)=>ev[k]==null?0:cl((t-ev[k])/(d||.35));
+ const bend=eo(at('bend')),tp=at('tens',.8),up=at('units',.9),ap=at('ans');
+ const SK='#D99B68',LN='#3B1F14',G='#1F8C8A',O='#E4572E';
+ let g='';
+ const q=ap>0?String(9*n):'؟';
+ g+=`<g direction="ltr">${TXT(190,118,'9',132,'#1F5FA8')}${TXT(295,112,'×',110,'#3B2416')}${TXT(400,118,n,132,'#1F5FA8')}${TXT(505,112,'=',110,'#3B2416')}</g>`;
+ const bs=1+(ap>0?.22*Math.sin(Math.min(1,ap)*Math.PI):0);
+ g+=`<g transform="translate(700,82) scale(${bs})"><rect x="-118" y="-78" width="236" height="156" rx="34" fill="${ap>0?'#1E9E5A':'#FFF3E2'}" stroke="${ap>0?'#fff':O}" stroke-width="8" ${ap>0?'':'stroke-dasharray="18 14"'}/>${TXT(0,46,q,128,ap>0?'#fff':O)}</g>`;
+ const X=[60,138,216,294,378,562,646,724,802,880],H=[118,158,178,160,108,108,160,178,158,118];
+ const palm=(x0,x1,tx)=>`<path d="M${x0} 432 Q${x0} 400 ${x0+40} 402 L${x1-40} 402 Q${x1} 400 ${x1} 432 L${x1-14} 500 Q${(x0+x1)/2} 540 ${x0+14} 500Z" fill="${SK}" stroke="${LN}" stroke-width="7" stroke-linejoin="round"/>`;
+ g+=palm(26,414)+palm(526,914);
+ for(let i=0;i<10;i++){
+  const k=i+1,thumb=i===4||i===5,down=k===n?bend:0,left=k<n,right=k>n;
+  const lit=left?cl(tp*n-k+1):right?cl(up*(10-n+1)-(k-n-1)):0;
+  const h=H[i]*(1-.72*down),w=thumb?66:62,base=thumb?452:420,x=X[i],rot=thumb?(i===4?16:-16):0;
+  const fill=down>.5?'#B9774A':lit>0?(left?'#FFD454':'#9FE0C4'):SK;
+  const pop=1+.1*Math.sin(Math.min(1,lit)*Math.PI);
+  g+=`<g transform="translate(${x},${base}) rotate(${rot}) scale(${pop})"><rect x="${-w/2}" y="${-h}" width="${w}" height="${h+22}" rx="${w/2}" fill="${fill}" stroke="${down>.5?O:LN}" stroke-width="7"/>${down<.5?`<rect x="-16" y="${-h+12}" width="32" height="34" rx="16" fill="#F6D3C0" stroke="${LN}" stroke-width="3"/>`:''}</g>`;
+  if(lit>0){g+=TXT(x+(thumb?(i===4?34:-34):0),base-h-20,left?k:k-n,46,left?'#B36B00':G,`opacity="${lit}"`)}
+ }
+ if(bend>.5&&ap<=0&&tp<=0){const x=X[n-1],y=200+12*Math.sin(t*9);g+=`<path d="M${x-22} ${y} h44 v34 h20 l-42 46 l-42 -46 h20Z" fill="${O}" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>`}
+ const chip=(cx,v,c,p)=>p<=0?'':`<g transform="translate(${cx},508) scale(${eb(cl(p))})"><circle r="56" fill="${c}" stroke="#fff" stroke-width="8"/>${TXT(0,27,v,78,'#fff')}</g>`;
+ g+=chip(220,n-1,'#D98200',cl((tp-.8)/.2))+chip(720,10-n,G,cl((up-.8)/.2));
+ return `<svg width="940" height="570" viewBox="0 0 940 570" style="position:static;overflow:visible">${g}</svg>`}
+// fire riddle: something that eats and is never full, and water finishes it (no flame: answer stays hidden)
+function fireArt(t){
+ const B=D.beats,wb=B.find(b=>b.card&&b.card.water!=null),w=wb?t-wb.t0-wb.card.water:-1,hit=cl((w-.45)/.7);
+ let g='';
+ g+=TXT(470,74,w<0?'كتاكل… وما كتشبعش':'شربات الما… كتموت',58,w<0?'#E4572E':'#1F5FA8','direction="rtl"');
+ const s=(1+.06*Math.sin(t*9))*(1-.8*hit);
+ if(hit<1){g+=`<g transform="translate(470,300) scale(${s})" opacity="${1-hit}"><circle r="130" fill="#4A2E63" stroke="#2A140C" stroke-width="9"/><circle cx="-44" cy="-42" r="30" fill="#fff"/><circle cx="44" cy="-42" r="30" fill="#fff"/><circle cx="-40" cy="-36" r="14" fill="#2A140C"/><circle cx="40" cy="-36" r="14" fill="#2A140C"/><ellipse cy="${48}" rx="66" ry="${30+22*Math.abs(Math.sin(t*7))}" fill="#1A0B05" stroke="#fff" stroke-width="6"/></g>`}
+ if(w<0){const F=['🪵','📄','🍂','📦','🪵','📄'];for(let i=0;i<6;i++){const p=((t*.85+i/6)%1),side=i%2?1:-1,x=470+side*(430-400*p),y=300+(i%3-1)*120*(1-p)+40*p-Math.sin(p*Math.PI)*60;g+=`<text x="${x}" y="${y+30}" font-size="${92*(1-.7*p*p)}" text-anchor="middle" opacity="${p<.93?1:(1-p)*14}">${F[i]}</text>`}}
+ else{const tilt=-70*eo(cl(w/.35)),gx=700,gy=150;
+  if(hit<.95){g+=`<g transform="translate(${gx},${gy}) rotate(${tilt})"><path d="M-60 -70 L60 -70 L44 80 L-44 80Z" fill="#fff" stroke="#3B2416" stroke-width="9" stroke-linejoin="round"/><path d="M-52 -20 L52 -20 L42 72 L-42 72Z" fill="#5BB8F0"/></g>`;
+   if(w>.3)for(let i=0;i<9;i++){const p=((w*1.8+i/9)%1);g+=`<circle cx="${gx-80-190*p}" cy="${gy-30+170*p*p}" r="${15-4*p}" fill="#5BB8F0" stroke="#fff" stroke-width="4"/>`}}
+  if(w>.55)for(let i=0;i<9;i++){const p=((w*.55+i*.137)%1);g+=`<circle cx="${470+(i-4)*42+14*Math.sin(t*3+i)}" cy="${360-240*p}" r="${22+44*p}" fill="#B9B4BE" opacity="${.75*(1-p)*cl((w-.55)/.3)}"/>`}
+  if(hit>=1)g+=TXT(470,340+10*Math.sin(t*5),'؟',190,'#E4572E')}
+ return `<svg width="940" height="500" viewBox="0 0 940 500" style="position:static;overflow:visible">${g}</svg>`}
 function special(t,cb){const C=cb.card,B=D.beats;
- const kind=C.sheet?'sheet':C.pages?'pages':'riddle'+C.riddle;
- const first=B.find(b=>b.card&&(C.sheet?b.card.sheet:C.pages?b.card.pages:b.card.riddle===C.riddle));
+ const kind=C.sheet?'sheet':C.hands?'hands':C.pages?'pages':'riddle'+C.riddle;
+ const first=B.find(b=>b.card&&(C.sheet?b.card.sheet:C.hands?b.card.hands:C.pages?b.card.pages:b.card.riddle===C.riddle));
  const p=t-first.t0,s=first===B[0]?1:.75+.25*eb(p/.45),top=C.top||320;
  if(C.pages){const k=eb(p/.55);
   const pg=(src,x,r,d)=>`<img src="${src}" style="position:absolute;left:${x}px;top:${top+(1-eb((p-d)/.55))*120}px;width:380px;border:10px solid #fff;border-radius:22px;box-shadow:0 26px 60px rgba(30,8,4,.55);transform:rotate(${r+1.2*Math.sin(t*2+x)}deg);opacity:${cl((p-d)/.2)}">`;
   return pg(C.pages[0],560,4,0)+pg(C.pages[1],140,-4,.12)+`<div style="position:absolute;left:400px;top:${top-30}px;width:280px;text-align:center;background:#E4572E;color:#fff;border:8px solid #fff;border-radius:999px;font-family:B;font-weight:800;font-size:56px;direction:rtl;transform:scale(${k*(1+.04*Math.sin(t*6))})">فابور 🎁</div>`}
- const inner=C.sheet?sheetCard(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
- return `<div class="card" style="left:62px;right:62px;top:${top}px;height:500px;transform:scale(${s})">${inner}</div>`}
+ const inner=C.sheet?sheetCard(t):C.hands?handsCard(t):C.riddle==='fire'?fireArt(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
+ return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.hands?570:500}px;transform:scale(${s})">${inner}</div>`}
 window.render=function(t){
  const B=D.beats;let bi=B.findIndex(b=>t>=b.t0&&t<b.t1+.3);if(bi<0)bi=t<B[0].t0?0:B.length-1;
  const beat=B[bi],speaking=t>=beat.t0&&t<beat.t1,u=t-beat.t0;
@@ -243,7 +288,7 @@ window.render=function(t){
  const H=D.headline;if(H){const e=1,pk=1+.05*Math.exp(-t*4)*Math.cos(t*16);h+=`<div class="c" style="top:${H.top||140}px;font-size:${H.size||96}px;transform:scale(${pk})">${H.t}</div>`}
  // card: last beat (<= t) that defines one
  let cb=null;for(const b of B){if(b.card&&(t>=b.t0+(b.card.at||0)||b===B[0]))cb=b}
- if(cb&&(cb.card.sheet||cb.card.pages||cb.card.riddle)){h+=special(t,cb)}
+ if(cb&&(cb.card.sheet||cb.card.hands||cb.card.pages||cb.card.riddle)){h+=special(t,cb)}
  else if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||330,hh=C.h||400;
   h+=`<div class="card" style="top:${top}px;height:${hh}px;opacity:${cb===B[0]?1:cl(p/.15)};transform:scale(${cb===B[0]?1+.02*Math.sin(t*5):.6+.4*s})">
   <div class="ar" style="font-size:${C.size||190}px;color:var(--bl);line-height:1.05;clip-path:inset(${cb===B[0]?'-20%':'0 0 0 '+(100-100*eo(p/.7))+'%'})">${C.ar}</div>

@@ -1,0 +1,153 @@
+[
+ {
+  "id": "d019-jadwal9",
+  "require_audio": true,
+  "no_teaser": true,
+  "headline": {
+   "t": "جدول 9 <em>بلا ما تحفظ</em> 🖐️",
+   "size": 92,
+   "top": 170
+  },
+  "caption": "جدول 9 فيديك، بلا حفاظة 🖐️\nصيفطها لشي ولد كيحفظ الضرب 📩\nبغيتي ورقة جدول 9؟ كتب «ورقة» فالتعليق 👇\n#ياسمين_والجدة #جدول_الضرب #الحساب #دارجة #المغرب",
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "جدّة! تسعة فربعة نسيتها!",
+    "audio": "d019_01.wav",
+    "gap": 0.15,
+    "card": {
+     "hands": {
+      "n": 4
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "حلّي يديك، وطوي الصبع الرابع.",
+    "audio": "d019_02.wav",
+    "gap": 0.2,
+    "card": {
+     "hands": {
+      "n": 4,
+      "bend": 1.7
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تلاتة هنا، وستة هنا... ستة وتلاتين!",
+    "audio": "d019_03.wav",
+    "gap": 0.25,
+    "cheer": true,
+    "card": {
+     "hands": {
+      "n": 4,
+      "tens": 0.0,
+      "units": 1.25,
+      "ans": 2.6
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "دابا أنا! تسعة فسبعة... تلاتة وستين!",
+    "audio": "d019_04.wav",
+    "gap": 0.2,
+    "card": {
+     "hands": {
+      "n": 7,
+      "bend": 1.25,
+      "tens": 1.6,
+      "units": 2.05,
+      "ans": 2.65
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "شفتي؟ راه فيديك!",
+    "audio": "d019_05.wav",
+    "gap": 1.4,
+    "cheer": true,
+    "card": {
+     "hands": {
+      "n": 7
+     },
+     "nocap": true,
+     "cta": {
+      "t": "صيفطها لشي ولد<br><span style='color:#FFD454'>كيحفظ الضرب</span> 📩",
+      "at": 0,
+      "top": 1340,
+      "size": 62
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "d020-hajya-3afya",
+  "require_audio": true,
+  "no_teaser": true,
+  "headline": {
+   "t": "واش ولدك <em>يعرفها؟</em> 🤔",
+   "size": 96,
+   "top": 190
+  },
+  "caption": "حاجيتك ما جيتك: كتاكل وما كتشبعش… وإلا شربات الما كتموت. شنو هي؟ 🤔\nكتب الجواب فالتعليق 👇 والجواب غدا!\n#ياسمين_والجدة #حاجيتك #ألغاز #دارجة #المغرب",
+  "beats": [
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "حاجيتك ما جيتك: كتاكل وما كتشبعش...",
+    "audio": "d020_01.wav",
+    "gap": 0.25,
+    "card": {
+     "riddle": "fire"
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "...وإلا شربات الما، كتموت!",
+    "audio": "d020_02.wav",
+    "gap": 0.45,
+    "card": {
+     "riddle": "fire",
+     "water": 0.2
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "أنا عرفتها! ولكن ما غاديش نقولها!",
+    "audio": "d020_03.wav",
+    "gap": 0.25,
+    "card": {
+     "riddle": "fire"
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "اللي عرفها يكتبها، والجواب غدا.",
+    "audio": "d020_04.wav",
+    "gap": 1.3,
+    "card": {
+     "riddle": "fire",
+     "nocap": true,
+     "cta": {
+      "t": "عرفتيها؟<br><span style='color:#FFD454'>كتب الجواب فالتعليق</span> 👇",
+      "at": 0,
+      "top": 1340,
+      "size": 62
+     }
+    }
+   }
+  ]
+ }
+]

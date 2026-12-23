@@ -48,7 +48,15 @@
    "scheduled": "2026-12-23 18:30"
   }
  ],
- "in_progress": [],
+ "in_progress": [
+  {
+   "ar": "عافية",
+   "fr": "feu",
+   "en": "fire",
+   "video": "d020",
+   "note": "answer of the Dec 24 riddle, not yet revealed"
+  }
+ ],
  "next_ideas": [
   "واحد/un/one",
   "حليب/lait/milk",
