@@ -1,6 +1,6 @@
 [
  {
-  "id": "d019-jadwal9",
+  "id": "d021-jadwal9-v2",
   "require_audio": true,
   "no_teaser": true,
   "headline": {
@@ -13,9 +13,21 @@
    {
     "who": "lina",
     "lang": "ar",
-    "say": "جدّة! تسعة فربعة نسيتها!",
-    "audio": "d019_01.wav",
-    "gap": 0.15,
+    "say": "وا جدّة!",
+    "audio": "d021_01.wav",
+    "gap": 0.23,
+    "card": {
+     "hands": {
+      "n": 4
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تسعة فربعة، نسيتها!",
+    "audio": "d021_02.wav",
+    "gap": 0.55,
     "card": {
      "hands": {
       "n": 4
@@ -25,58 +37,202 @@
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "حلّي يديك، وطوي الصبع الرابع.",
-    "audio": "d019_02.wav",
-    "gap": 0.2,
+    "say": "حلّي يديك، وعدّي معايا:",
+    "audio": "d021_03.wav",
+    "gap": 0.55,
     "card": {
      "hands": {
       "n": 4,
-      "bend": 1.7
+      "step": "1️⃣ حلّ يديك وعدّ الصباع"
      }
     }
    },
    {
     "who": "jedda",
     "lang": "ar",
-    "say": "تلاتة هنا، وستة هنا... ستة وتلاتين!",
-    "audio": "d019_03.wav",
-    "gap": 0.25,
-    "cheer": true,
+    "say": "واحد،",
+    "audio": "d021_04.wav",
+    "gap": 0.6,
     "card": {
      "hands": {
       "n": 4,
-      "tens": 0.0,
-      "units": 1.25,
-      "ans": 2.6
+      "count": 1
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "جوج،",
+    "audio": "d021_05.wav",
+    "gap": 0.58,
+    "card": {
+     "hands": {
+      "n": 4,
+      "count": 2
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تلاتة،",
+    "audio": "d021_06.wav",
+    "gap": 0.6,
+    "card": {
+     "hands": {
+      "n": 4,
+      "count": 3
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ربعة.",
+    "audio": "d021_07.wav",
+    "gap": 0.55,
+    "card": {
+     "hands": {
+      "n": 4,
+      "count": 4
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "طوي الصبع الرابع.",
+    "audio": "d021_08.wav",
+    "gap": 0.55,
+    "card": {
+     "hands": {
+      "n": 4,
+      "count": 10,
+      "bend": 0.5,
+      "step": "2️⃣ طوي الصبع رقم 4"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "قبل منّو تلاتة،",
+    "audio": "d021_09.wav",
+    "gap": 0.55,
+    "card": {
+     "hands": {
+      "n": 4,
+      "tens": 0,
+      "step": "3️⃣ عدّ قبل وبعد"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ومن بعدو ستة.",
+    "audio": "d021_10.wav",
+    "gap": 0.55,
+    "card": {
+     "hands": {
+      "n": 4,
+      "units": 0
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تلاتة وستة...",
+    "audio": "d021_11.wav",
+    "gap": 0.55,
+    "card": {
+     "hands": {
+      "n": 4,
+      "step": "قبل 3 وبعد 6"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ستة وتلاتين!",
+    "audio": "d021_12.wav",
+    "gap": 0.55,
+    "card": {
+     "hands": {
+      "n": 4,
+      "ans": 0,
+      "step": "قبل 3 وبعد 6 = 36"
+     }
+    },
+    "cheer": true
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "دابا أنا!",
+    "audio": "d021_13.wav",
+    "gap": 0.48,
+    "card": {
+     "hands": {
+      "n": 7,
+      "step": "جرّب معايا: 9 × 7"
      }
     }
    },
    {
     "who": "lina",
     "lang": "ar",
-    "say": "دابا أنا! تسعة فسبعة... تلاتة وستين!",
-    "audio": "d019_04.wav",
-    "gap": 0.2,
+    "say": "تسعة فسبعة...",
+    "audio": "d021_14.wav",
+    "gap": 0.33,
     "card": {
      "hands": {
-      "n": 7,
-      "bend": 1.25,
-      "tens": 1.6,
-      "units": 2.05,
-      "ans": 2.65
+      "n": 7
      }
     }
    },
    {
-    "who": "jedda",
+    "who": "lina",
     "lang": "ar",
-    "say": "شفتي؟ راه فيديك!",
-    "audio": "d019_05.wav",
-    "gap": 1.4,
-    "cheer": true,
+    "say": "غنطوي السابع...",
+    "audio": "d021_15.wav",
+    "gap": 0.55,
     "card": {
      "hands": {
-      "n": 7
+      "n": 7,
+      "bend": 0.25
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة وستين!",
+    "audio": "d021_16.wav",
+    "gap": 0.55,
+    "card": {
+     "hands": {
+      "n": 7,
+      "tens": 0,
+      "units": 0.15,
+      "ans": 0.45
+     }
+    },
+    "cheer": true
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تبارك الله عليك!",
+    "audio": "d021_17.wav",
+    "gap": 1.6,
+    "card": {
+     "hands": {
+      "n": 7,
+      "step": null
      },
      "nocap": true,
      "cta": {

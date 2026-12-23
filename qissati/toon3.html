@@ -202,12 +202,13 @@ function eggArt(p){let g='';const o=eo(cl((p-.45)/.5)),wob=p<.5?8*Math.sin(p*40)
  return g}
 // hands: finger trick for 9×n (card.hands={n, bend, tens, units, ans} : offsets in seconds inside the beat)
 function handsCard(t){
- const B=D.beats,bi=B.findIndex(b=>t<b.t1+.3),cur=B[bi<0?B.length-1:bi];
- let n=cur.card&&cur.card.hands?cur.card.hands.n:null;
- if(n==null){for(const b of B){if(b.card&&b.card.hands&&b.t0<=t)n=b.card.hands.n}}
+ const B=D.beats;let n=null;for(const b of B){if(b.card&&b.card.hands&&b.t0<=t)n=b.card.hands.n}
  if(n==null)n=B.find(b=>b.card&&b.card.hands).card.hands.n;
  const ev={};for(const b of B){const h=b.card&&b.card.hands;if(h&&h.n===n)for(const k of ['bend','tens','units','ans'])if(h[k]!=null&&ev[k]==null)ev[k]=b.t0+h[k]}
  const at=(k,d)=>ev[k]==null?0:cl((t-ev[k])/(d||.35));
+ let np=0,nt=0;for(const b of B){const h=b.card&&b.card.hands;if(h&&h.n===n&&h.count!=null&&b.t0<=t){np=h.count;nt=b.t0}}
+ let step=null;for(const b of B){const h=b.card&&b.card.hands;if(h&&b.t0<=t&&h.step!==undefined)step=h.step}
+ const tall=B.some(b=>b.card&&b.card.hands&&b.card.hands.step);
  const bend=eo(at('bend')),tp=at('tens',.8),up=at('units',.9),ap=at('ans');
  const SK='#D99B68',LN='#3B1F14',G='#1F8C8A',O='#E4572E';
  let g='';
@@ -222,15 +223,19 @@ function handsCard(t){
   const k=i+1,thumb=i===4||i===5,down=k===n?bend:0,left=k<n,right=k>n;
   const lit=left?cl(tp*n-k+1):right?cl(up*(10-n+1)-(k-n-1)):0;
   const h=H[i]*(1-.72*down),w=thumb?66:62,base=thumb?452:420,x=X[i],rot=thumb?(i===4?16:-16):0;
-  const fill=down>.5?'#B9774A':lit>0?(left?'#FFD454':'#9FE0C4'):SK;
+  const fill=down>.5?'#B9774A':lit>0?(left?'#FFD454':'#9FE0C4'):(np<10&&k===np&&bend<=0)?'#FFD454':SK;
   const pop=1+.1*Math.sin(Math.min(1,lit)*Math.PI);
   g+=`<g transform="translate(${x},${base}) rotate(${rot}) scale(${pop})"><rect x="${-w/2}" y="${-h}" width="${w}" height="${h+22}" rx="${w/2}" fill="${fill}" stroke="${down>.5?O:LN}" stroke-width="7"/>${down<.5?`<rect x="-16" y="${-h+12}" width="32" height="34" rx="16" fill="#F6D3C0" stroke="${LN}" stroke-width="3"/>`:''}</g>`;
+  if(tp<=0&&k<=np&&!(k===n&&bend>.5)){const nw=np<10&&k===np,q=nw?eb(cl((t-nt)/.3)):np===10&&k>4?cl((t-nt)*4):1;g+=TXT(x+(thumb?(i===4?34:-34):0),base-h-20,k,nw?54+20*q:54,nw?O:'#3B2416',`opacity="${cl(q)}"`)}
+  if(k===n&&bend>.5&&tp<=0){g+=TXT(x,base-h-66,n,84,O)}
   if(lit>0){g+=TXT(x+(thumb?(i===4?34:-34):0),base-h-20,left?k:k-n,46,left?'#B36B00':G,`opacity="${lit}"`)}
  }
- if(bend>.5&&ap<=0&&tp<=0){const x=X[n-1],y=200+12*Math.sin(t*9);g+=`<path d="M${x-22} ${y} h44 v34 h20 l-42 46 l-42 -46 h20Z" fill="${O}" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>`}
+ if(bend>.5&&ap<=0&&tp<=0&&!tall){const x=X[n-1],y=200+12*Math.sin(t*9);g+=`<path d="M${x-22} ${y} h44 v34 h20 l-42 46 l-42 -46 h20Z" fill="${O}" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>`}
  const chip=(cx,v,c,p)=>p<=0?'':`<g transform="translate(${cx},508) scale(${eb(cl(p))})"><circle r="56" fill="${c}" stroke="#fff" stroke-width="8"/>${TXT(0,27,v,78,'#fff')}</g>`;
  g+=chip(220,n-1,'#D98200',cl((tp-.8)/.2))+chip(720,10-n,G,cl((up-.8)/.2));
- return `<svg width="940" height="570" viewBox="0 0 940 570" style="position:static;overflow:visible">${g}</svg>`}
+ if(step)g+=`<rect x="40" y="580" width="860" height="92" rx="46" fill="#1F5FA8"/>${TXT(470,645,step,56,'#fff','direction="rtl"')}`;
+ const hh=tall?690:570;
+ return `<svg width="940" height="${hh}" viewBox="0 0 940 ${hh}" style="position:static;overflow:visible">${g}</svg>`}
 // fire riddle: something that eats and is never full, and water finishes it (no flame: answer stays hidden)
 function fireArt(t){
  const B=D.beats,wb=B.find(b=>b.card&&b.card.water!=null),w=wb?t-wb.t0-wb.card.water:-1,hit=cl((w-.45)/.7);
@@ -253,7 +258,7 @@ function special(t,cb){const C=cb.card,B=D.beats;
   const pg=(src,x,r,d)=>`<img src="${src}" style="position:absolute;left:${x}px;top:${top+(1-eb((p-d)/.55))*120}px;width:380px;border:10px solid #fff;border-radius:22px;box-shadow:0 26px 60px rgba(30,8,4,.55);transform:rotate(${r+1.2*Math.sin(t*2+x)}deg);opacity:${cl((p-d)/.2)}">`;
   return pg(C.pages[0],560,4,0)+pg(C.pages[1],140,-4,.12)+`<div style="position:absolute;left:400px;top:${top-30}px;width:280px;text-align:center;background:#E4572E;color:#fff;border:8px solid #fff;border-radius:999px;font-family:B;font-weight:800;font-size:56px;direction:rtl;transform:scale(${k*(1+.04*Math.sin(t*6))})">فابور 🎁</div>`}
  const inner=C.sheet?sheetCard(t):C.hands?handsCard(t):C.riddle==='fire'?fireArt(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
- return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.hands?570:500}px;transform:scale(${s})">${inner}</div>`}
+ return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.hands?(B.some(b=>b.card&&b.card.hands&&b.card.hands.step)?690:570):500}px;transform:scale(${s})">${inner}</div>`}
 window.render=function(t){
  const B=D.beats;let bi=B.findIndex(b=>t>=b.t0&&t<b.t1+.3);if(bi<0)bi=t<B[0].t0?0:B.length-1;
  const beat=B[bi],speaking=t>=beat.t0&&t<beat.t1,u=t-beat.t0;
