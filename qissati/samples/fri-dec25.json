@@ -1,0 +1,406 @@
+[
+ {
+  "id": "d022-jadwal6",
+  "require_audio": true,
+  "no_teaser": true,
+  "headline": {
+   "t": "جدول 6 <em>بحيلة النص</em> ✂️",
+   "size": 92,
+   "top": 170
+  },
+  "caption": "جدول 6 بحيلة النص ✂️ قسم على جوج وصافي!\nستة فستة شحال؟ كتب الجواب فالتعليق 👇\nصيفطها لشي ولد كيحفظ الضرب 📩\n#ياسمين_والجدة #جدول_الضرب #الحساب #دارجة #المغرب",
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "وا جدّة!",
+    "audio": "d021_01.wav",
+    "gap": 0.23,
+    "card": {
+     "six": {
+      "n": 8
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "ستة فتمنية، نسيتها!",
+    "audio": "d022_02.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 8
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "قسمي التمنية على جوج.",
+    "audio": "d022_03.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 8,
+      "split": 0.4,
+      "step": "1️⃣ قسم العدد على جوج"
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "ربعة!",
+    "audio": "d022_04.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 8
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ربعة هي اللولة،",
+    "audio": "d022_05.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 8,
+      "tens": 0,
+      "step": "2️⃣ النص هو اللول"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "وتمنية من وراها.",
+    "audio": "d022_06.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 8,
+      "units": 0,
+      "step": "3️⃣ والعدد من وراه"
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تمنية وربعين!",
+    "audio": "d022_07.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 8,
+      "ans": 0,
+      "step": "النص 4 ومن وراه 8 = 48"
+     }
+    },
+    "cheer": true
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "دابا أنا! ستة فربعة...",
+    "audio": "d022_08.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 4,
+      "step": "جرّب معايا: 6 × 4"
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "النص ديال ربعة هو جوج،",
+    "audio": "d022_09.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 4,
+      "split": 0.1,
+      "tens": 1.2
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "وربعة من وراها...",
+    "audio": "d022_10.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 4,
+      "units": 0
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "ربعة وعشرين!",
+    "audio": "d022_11.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 4,
+      "ans": 0,
+      "step": "النص 2 ومن وراه 4 = 24"
+     }
+    },
+    "cheer": true
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تبارك الله عليك!",
+    "audio": "d021_17.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 4
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "هاد الحيلة للأعداد الزوجية.",
+    "audio": "d022_13.wav",
+    "gap": 0.45,
+    "card": {
+     "six": {
+      "n": 4,
+      "step": "غير مع 2 و 4 و 6 و 8"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ودابا نتا: ستة فستة، شحال؟",
+    "audio": "d022_14.wav",
+    "gap": 1.8,
+    "card": {
+     "six": {
+      "n": 6,
+      "step": "كتب الجواب فالتعليق 👇"
+     },
+     "nocap": true,
+     "cta": {
+      "t": "صيفطها لشي ولد<br><span style='color:#FFD454'>كيحفظ الضرب</span> 📩",
+      "at": 0,
+      "top": 1340,
+      "size": 62
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "d023-jadwal3",
+  "require_audio": true,
+  "no_teaser": true,
+  "headline": {
+   "t": "جدول 3 <em>فصباعك</em> ✋",
+   "size": 92,
+   "top": 170
+  },
+  "caption": "جدول 3 فصباعك ✋ كل صبع فيه 3، غير عدّ!\nتلاتة فسبعة شحال؟ كتب الجواب فالتعليق 👇\nصيفطها لشي ولد كيحفظ الضرب 📩\n#ياسمين_والجدة #جدول_الضرب #الحساب #دارجة #المغرب",
+  "beats": [
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "وا جدّة!",
+    "audio": "d021_01.wav",
+    "gap": 0.23,
+    "card": {
+     "three": {
+      "n": 4
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة فربعة، نسيتها!",
+    "audio": "d023_02.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 4
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "شوفي: كل صبع فيه تلاتة.",
+    "audio": "d023_03.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 4,
+      "parts": 1,
+      "step": "1️⃣ كل صبع فيه 3"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "الكبير خليه، فيه غير جوج.",
+    "audio": "d023_04.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 4,
+      "step": "بلا الصبع الكبير"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "حلّي ربعة ديال الصباع.",
+    "audio": "d023_05.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 4,
+      "open": 0.2,
+      "step": "2️⃣ حلّ 4 ديال الصباع"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تلاتة،",
+    "audio": "d023_06.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 4,
+      "count": 1,
+      "step": "3️⃣ عدّ بالتلاتة"
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ستة،",
+    "audio": "d023_07.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 4,
+      "count": 2
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تسعود،",
+    "audio": "d023_08.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 4,
+      "count": 3
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "طناش!",
+    "audio": "d023_09.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 4,
+      "count": 4,
+      "ans": 0.3,
+      "step": "3 × 4 = 12"
+     }
+    },
+    "cheer": true
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "دابا أنا!",
+    "audio": "d021_13.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 6,
+      "open": 0.1,
+      "step": "جرّب معايا: 3 × 6"
+     }
+    }
+   },
+   {
+    "who": "lina",
+    "lang": "ar",
+    "say": "تلاتة، ستة، تسعود، طناش، خمسطاش، تمنطاش!",
+    "audio": "d023_11.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 6,
+      "sweep": true
+     }
+    }
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "تبارك الله عليك!",
+    "audio": "d021_17.wav",
+    "gap": 0.45,
+    "card": {
+     "three": {
+      "n": 6,
+      "count": 6,
+      "ans": 0,
+      "step": "3 × 6 = 18"
+     }
+    },
+    "cheer": true
+   },
+   {
+    "who": "jedda",
+    "lang": "ar",
+    "say": "ودابا نتا: تلاتة فسبعة، شحال؟",
+    "audio": "d023_13.wav",
+    "gap": 1.8,
+    "card": {
+     "three": {
+      "n": 7,
+      "open": 0.1,
+      "step": "كتب الجواب فالتعليق 👇"
+     },
+     "nocap": true,
+     "cta": {
+      "t": "صيفطها لشي ولد<br><span style='color:#FFD454'>كيحفظ الضرب</span> 📩",
+      "at": 0,
+      "top": 1340,
+      "size": 62
+     }
+    }
+   }
+  ]
+ }
+]
