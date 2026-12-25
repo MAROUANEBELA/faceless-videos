@@ -307,6 +307,44 @@ function accCard(t){
   x+=w+gap});
  if(step)g+=`<rect x="40" y="592" width="860" height="88" rx="44" fill="${BL}"/>${TXT(470,654,step,52,'#fff','direction="rtl"')}`;
  return `<svg width="940" height="690" viewBox="0 0 940 690" style="position:static;overflow:visible">${g}</svg>`}
+// nap: the silent e falls asleep and hands è to the vowel before it (card.nap={w, a, spot, mute, sleep, jump, ans, step}; '_' = blank)
+function napCard(t){
+ const B=D.beats;let cur=null,step=null;for(const b of B){const h=b.card&&b.card.nap;if(!h||b.t0>t)continue;cur=h;if(h.step!==undefined)step=h.step}
+ if(!cur)cur=B.find(b=>b.card&&b.card.nap).card.nap;
+ const key=cur.w.join('');const at={};
+ for(const b of B){const h=b.card&&b.card.nap;if(!h||h.w.join('')!==key||b.t0>t)continue;
+  for(const k of ['spot','mute','sleep','jump','ans','none'])if(h[k]!=null&&at[k]==null&&t>=b.t0+h[k])at[k]=b.t0+h[k]}
+ const O='#E4572E',BL='#1F5FA8',INK='#3B2416',GR='#1E9E5A',NT='#5B6FA8';
+ const pop=(k,d=.35)=>at[k]==null?0:eo(cl((t-at[k])/d));
+ let g=`<g direction="ltr">${TXT(330,108,'é',116,BL)}${TXT(470,102,'?',92,INK)}${TXT(610,108,'è',116,O)}</g>`;
+ const n=cur.w.length,W=n>3?172:200,gap=22,x0=470-(n*W+(n-1)*gap)/2,X=i=>x0+i*(W+gap);
+ const last=n-1,first=cur.w.indexOf('_');let bi=0;
+ cur.w.forEach((c,i)=>{const x=X(i),cx=x+W/2,blank=c==='_',k=blank?bi++:null,solved=blank&&at.ans!=null,isE=i===last&&c==='e';
+  const spot=isE&&at.spot!=null,sl=isE?pop('sleep',.5):0;
+  let fill='#fff',stroke=INK,dash='',col=INK,txt=c;
+  if(blank){fill=solved?GR:'#FFF3E2';stroke=solved?'#fff':O;dash=solved?'':'stroke-dasharray="18 13"';col=solved?'#fff':O;txt=solved?cur.a[k]:'?'}
+  if(spot&&sl===0){fill='#FFD454'}
+  if(sl>0){fill='#D5DDF2';stroke=NT;col=NT}
+  const bk=solved?1+.2*Math.sin(cl((t-at.ans)/.4)*Math.PI):spot&&sl===0?1+.06*Math.sin((t-at.spot)*9):1;
+  g+=`<g transform="translate(${cx},315) scale(${bk})"><rect x="${-W/2}" y="-135" width="${W}" height="270" rx="34" fill="${fill}" stroke="${stroke}" stroke-width="8" ${dash}/>`;
+  g+=`<g direction="ltr">${TXT(0,sl>0?22:52,txt,150,col)}</g>`;
+  if(sl>0){const br=1+.12*Math.sin(t*3.2);
+   g+=`<g opacity="${sl}" fill="none" stroke="${INK}" stroke-width="8" stroke-linecap="round"><path d="M-52 62 q20 20 40 0"/><path d="M12 62 q20 20 40 0"/></g><ellipse opacity="${sl}" cx="0" cy="104" rx="${13*br}" ry="${11*br}" fill="${INK}"/>`;}
+  g+=`</g>`;
+  if(sl>0)for(let z=0;z<3;z++){const q=((t*.55+z/3)%1);g+=`<g direction="ltr" opacity="${sl*(1-q*.8)}">${TXT(x+W-6+q*44+z*6,200-q*96,'z',40+q*34,NT)}</g>`}
+ });
+ // arrow: from the sleeping e back to the vowel just before it
+ const bl=[];cur.w.forEach((c,i)=>{if(c==='_')bl.push(i)});
+ const tgt=bl[bl.length-1];
+ if(at.jump!=null&&cur.w[last]==='e'&&tgt!=null){const a=X(last)+W/2,b=X(tgt)+W/2,p=eo(cl((t-at.jump)/.7)),len=Math.abs(a-b)*1.35;
+  g+=`<path d="M${a} 462 C${a} 560 ${b} 560 ${b} 478" fill="none" stroke="${O}" stroke-width="16" stroke-linecap="round" stroke-dasharray="${len}" stroke-dashoffset="${len*(1-p)}"/>`;
+  if(p>.92)g+=`<path d="M${b-34} 500 L${b} 462 L${b+34} 500" fill="none" stroke="${O}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>`;
+  if(p>.3){const q=eo(cl((p-.3)/.5));g+=`<g direction="ltr" opacity="${q}"><circle cx="${(a+b)/2}" cy="534" r="44" fill="${O}"/>${TXT((a+b)/2,558,'è',74,'#fff')}</g>`}}
+ const chip=(cx,y,w,label,c,p)=>`<g opacity="${p}" transform="translate(${cx},${y+14*(1-p)})"><rect x="${-w/2}" y="-46" width="${w}" height="92" rx="46" fill="${c}"/>${TXT(0,19,label,50,'#fff','direction="rtl"')}</g>`;
+ if(at.mute!=null&&at.jump==null){g+=chip(680,512,400,'كنكتبوها ✍️',BL,1);g+=chip(260,512,400,'ما كتسمعش 🔇',O,pop('mute'))}
+ if(at.none!=null&&at.ans==null)g+=chip(470,512,620,'ما كاينة حتى e ناعسة ❌',BL,pop('none'));
+ if(step)g+=`<rect x="24" y="592" width="892" height="92" rx="46" fill="${INK}"/>${TXT(470,656,step,50,'#fff','direction="rtl"')}`;
+ return `<svg width="940" height="690" viewBox="0 0 940 690" style="position:static;overflow:visible">${g}</svg>`}
 // three: count the 3 parts of each finger, 3 x n for n<=8 (card.three={n, parts, open, count, sweep, ans, step})
 function threeCard(t){
  const B=D.beats;let n=null;for(const b of B){if(b.card&&b.card.three&&b.t0<=t)n=b.card.three.n}
@@ -350,13 +388,13 @@ function fireArt(t){
  return `<svg width="940" height="500" viewBox="0 0 940 500" style="position:static;overflow:visible">${g}</svg>`}
 function special(t,cb){const C=cb.card,B=D.beats;
  const kind=C.sheet?'sheet':C.six?'six':C.three?'three':C.hands?'hands':C.pages?'pages':'riddle'+C.riddle;
- const first=B.find(b=>b.card&&(C.sheet?b.card.sheet:C.six?b.card.six:C.odd?b.card.odd:C.acc?b.card.acc:C.three?b.card.three:C.hands?b.card.hands:C.pages?b.card.pages:b.card.riddle===C.riddle));
+ const first=B.find(b=>b.card&&(C.sheet?b.card.sheet:C.six?b.card.six:C.odd?b.card.odd:C.acc?b.card.acc:C.nap?b.card.nap:C.three?b.card.three:C.hands?b.card.hands:C.pages?b.card.pages:b.card.riddle===C.riddle));
  const p=t-first.t0,s=first===B[0]?1:.75+.25*eb(p/.45),top=C.top||320;
  if(C.pages){const k=eb(p/.55);
   const pg=(src,x,r,d)=>`<img src="${src}" style="position:absolute;left:${x}px;top:${top+(1-eb((p-d)/.55))*120}px;width:380px;border:10px solid #fff;border-radius:22px;box-shadow:0 26px 60px rgba(30,8,4,.55);transform:rotate(${r+1.2*Math.sin(t*2+x)}deg);opacity:${cl((p-d)/.2)}">`;
   return pg(C.pages[0],560,4,0)+pg(C.pages[1],140,-4,.12)+`<div style="position:absolute;left:400px;top:${top-30}px;width:280px;text-align:center;background:#E4572E;color:#fff;border:8px solid #fff;border-radius:999px;font-family:B;font-weight:800;font-size:56px;direction:rtl;transform:scale(${k*(1+.04*Math.sin(t*6))})">فابور 🎁</div>`}
- const inner=C.sheet?sheetCard(t):C.six?sixCard(t):C.odd?oddCard(t):C.acc?accCard(t):C.three?threeCard(t):C.hands?handsCard(t):C.riddle==='fire'?fireArt(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
- return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.six||C.odd||C.acc||C.three?690:C.hands?(B.some(b=>b.card&&b.card.hands&&b.card.hands.step)?690:570):500}px;transform:scale(${s})">${inner}</div>`}
+ const inner=C.sheet?sheetCard(t):C.six?sixCard(t):C.odd?oddCard(t):C.acc?accCard(t):C.nap?napCard(t):C.three?threeCard(t):C.hands?handsCard(t):C.riddle==='fire'?fireArt(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
+ return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.six||C.odd||C.acc||C.nap||C.three?690:C.hands?(B.some(b=>b.card&&b.card.hands&&b.card.hands.step)?690:570):500}px;transform:scale(${s})">${inner}</div>`}
 window.render=function(t){
  const B=D.beats;let bi=B.findIndex(b=>t>=b.t0&&t<b.t1+.3);if(bi<0)bi=t<B[0].t0?0:B.length-1;
  const beat=B[bi],speaking=t>=beat.t0&&t<beat.t1,u=t-beat.t0;
@@ -391,7 +429,7 @@ window.render=function(t){
  const H=D.headline;if(H){const e=1,pk=1+.05*Math.exp(-t*4)*Math.cos(t*16);h+=`<div class="c" style="top:${H.top||140}px;font-size:${H.size||96}px;transform:scale(${pk})">${H.t}</div>`}
  // card: last beat (<= t) that defines one
  let cb=null;for(const b of B){if(b.card&&(t>=b.t0+(b.card.at||0)||b===B[0]))cb=b}
- if(cb&&(cb.card.sheet||cb.card.six||cb.card.odd||cb.card.acc||cb.card.three||cb.card.hands||cb.card.pages||cb.card.riddle)){h+=special(t,cb)}
+ if(cb&&(cb.card.sheet||cb.card.six||cb.card.odd||cb.card.acc||cb.card.nap||cb.card.three||cb.card.hands||cb.card.pages||cb.card.riddle)){h+=special(t,cb)}
  else if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||330,hh=C.h||400;
   h+=`<div class="card" style="top:${top}px;height:${hh}px;opacity:${cb===B[0]?1:cl(p/.15)};transform:scale(${cb===B[0]?1+.02*Math.sin(t*5):.6+.4*s})">
   <div class="ar" style="font-size:${C.size||190}px;color:var(--bl);line-height:1.05;clip-path:inset(${cb===B[0]?'-20%':'0 0 0 '+(100-100*eo(p/.7))+'%'})">${C.ar}</div>
