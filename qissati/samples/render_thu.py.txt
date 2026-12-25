@@ -17,7 +17,10 @@ for v in json.loads(pathlib.Path(sys.argv[1]).read_text()):
         if h.get('count') and h['count'] < 10: ev.append((b['t0'] + .02, 500 + 60*h['count']))
         if c.get('water') is not None: ev.append((b['t0'] + c['water'] + .45, 420))
         for card, keys in (('six', (('split', 520), ('tens', 660), ('units', 780), ('ans', 1180))),
-                           ('three', (('open', 520), ('ans', 1180)))):
+                           ('three', (('open', 520), ('ans', 1180))),
+                           ('odd', (('split', 520), ('base', 660), ('plus', 780), ('ans', 1180))),
+                           ('acc', (('cut', 420), ('look', 660), ('ans', 1180))),
+                           ('nap', (('spot', 520), ('sleep', 330), ('jump', 780), ('ans', 1180)))):
             d = c.get(card) or {}
             for k, f in keys:
                 if d.get(k) is not None: ev.append((b['t0'] + d[k], f))
