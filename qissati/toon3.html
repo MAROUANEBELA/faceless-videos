@@ -277,7 +277,7 @@ function threeCard(t){
  const palm=(x0,x1)=>`<path d="M${x0} 468 Q${x0} 446 ${x0+30} 448 L${x1-30} 448 Q${x1} 446 ${x1} 468 L${x1-16} 540 Q${(x0+x1)/2} 578 ${x0+16} 540Z" fill="${SK}" stroke="${LN}" stroke-width="7" stroke-linejoin="round"/>`;
  g+=palm(34,400)+palm(540,906);
  for(const [x,r] of [[410,18],[530,-18]]) g+=`<g transform="translate(${x},505) rotate(${r})" opacity=".55"><rect x="-28" y="-90" width="56" height="112" rx="28" fill="${SK}" stroke="${LN}" stroke-width="7"/><path d="M-25 -44 h50" stroke="${LN}" stroke-width="5"/></g>`;
- const X=[76,164,252,340,600,688,776,864],H=[222,246,258,232,232,258,246,222];
+ const X=[76,164,252,340,600,688,776,864],H=[200,222,232,210,210,232,222,200];
  for(let i=0;i<8;i++){const k=i+1,down=k>n?fold:0,lit=k<=c,h=H[i]*(1-.7*down),base=468;
   const pop=k===c?1+.1*Math.sin(cl((t-ct)/.35)*Math.PI):1;
   g+=`<g transform="translate(${X[i]},${base}) scale(${pop})"><rect x="-36" y="${-h}" width="72" height="${h+20}" rx="36" fill="${down>.5?'#B9774A':lit?'#FFD454':SK}" stroke="${LN}" stroke-width="7"/>`;
