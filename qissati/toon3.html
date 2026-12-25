@@ -260,6 +260,53 @@ function sixCard(t){
  g+=fly(tp,x0+(half-1)*W/2-34,364,385,half,'#D98200')+fly(up,400,118,555,n,BL);
  if(step)g+=`<rect x="40" y="592" width="860" height="88" rx="44" fill="${BL}"/>${TXT(470,654,step,52,'#fff','direction="rtl"')}`;
  return `<svg width="940" height="690" viewBox="0 0 940 690" style="position:static;overflow:visible">${g}</svg>`}
+// odd: 6 x odd n = 6 x (n-1) + 6, shown as n bags of 6 (card.odd={n, split, base, plus, ans, step})
+function oddCard(t){
+ const B=D.beats;let n=null,step=null;for(const b of B){const h=b.card&&b.card.odd;if(!h||b.t0>t)continue;n=h.n;if(h.step!==undefined)step=h.step}
+ if(n==null)n=B.find(b=>b.card&&b.card.odd).card.odd.n;
+ const ev={};for(const b of B){const h=b.card&&b.card.odd;if(h&&h.n===n)for(const k of ['split','base','plus','ans'])if(h[k]!=null&&ev[k]==null)ev[k]=b.t0+h[k]}
+ const at=(k,d)=>ev[k]==null?0:cl((t-ev[k])/(d||.35)),sp=eo(at('split',.6)),bs_=at('base'),pl=eo(at('plus',.6)),ap=at('ans'),O='#E4572E',BL='#1F5FA8';
+ let g=`<g direction="ltr">${TXT(190,118,'6',132,BL)}${TXT(295,112,'×',110,'#3B2416')}${TXT(400,118,n,132,O)}${TXT(505,112,'=',110,'#3B2416')}</g>`;
+ const k=1+(ap>0?.22*Math.sin(Math.min(1,ap)*Math.PI):0);
+ g+=`<g transform="translate(700,82) scale(${k})"><rect x="-118" y="-78" width="236" height="156" rx="34" fill="${ap>0?'#1E9E5A':'#FFF3E2'}" stroke="${ap>0?'#fff':O}" stroke-width="8" ${ap>0?'':'stroke-dasharray="18 14"'}/>${TXT(0,46,ap>0?6*n:'؟',128,ap>0?'#fff':O)}</g>`;
+ const W=92,x0=470-(n-1)*W/2;
+ for(let i=0;i<n;i++){const last=i===n-1,x=x0+i*W+(last?48:-24)*sp,y=262+4*Math.sin(t*4+i);
+  g+=`<g transform="translate(${x},${y})"><circle r="42" fill="${last&&sp>0?'#FFD454':'#FFF3E2'}" stroke="#3B1F14" stroke-width="6"/>`;
+  for(let j=0;j<6;j++){const a=j/6*6.283;g+=`<circle cx="${23*Math.cos(a)}" cy="${23*Math.sin(a)}" r="7" fill="#8A4B20"/>`}
+  g+=`</g>`}
+ if(sp>0){const a=x0-24-42,b=x0+(n-2)*W-24+42,m=(a+b)/2;
+  g+=`<g opacity="${sp}"><path d="M${a} 322 v18 H${b} v-18" fill="none" stroke="${BL}" stroke-width="8" stroke-linecap="round"/>`;
+  g+=`<g direction="ltr">${TXT(m,414,bs_>0?'6 × '+(n-1)+' = '+6*(n-1):'6 × '+(n-1)+' = ؟',66,BL)}</g>`;
+  g+=TXT(x0+(n-1)*W+48,368,'+6',62,'#D98200')+`</g>`}
+ if(pl>0)g+=`<rect x="200" y="450" width="540" height="116" rx="34" fill="#FFF3E2" stroke="${ap>0?'#1E9E5A':O}" stroke-width="8" opacity="${pl}"/><g direction="ltr" opacity="${pl}">${TXT(470,536,6*(n-1)+' + 6'+(ap>0?' = '+6*n:''),78,'#3B2416')}</g>`;
+ if(step)g+=`<rect x="40" y="592" width="860" height="88" rx="44" fill="${BL}"/>${TXT(470,654,step,52,'#fff','direction="rtl"')}`;
+ return `<svg width="940" height="690" viewBox="0 0 940 690" style="position:static;overflow:visible">${g}</svg>`}
+// acc: é or è, look at the syllable after the blank (card.acc={syl, a, i, cut, look, ans, step}; '_' marks a blank)
+function accCard(t){
+ const B=D.beats;let cur=null,step=null;for(const b of B){const h=b.card&&b.card.acc;if(!h||b.t0>t)continue;cur=h;if(h.step!==undefined)step=h.step}
+ if(!cur)cur=B.find(b=>b.card&&b.card.acc).card.acc;
+ const key=cur.syl.join(' '),done={};let cutAt=null,lookI=null,lookAt=0;
+ for(const b of B){const h=b.card&&b.card.acc;if(!h||h.syl.join(' ')!==key||b.t0>t)continue;
+  if(h.cut!=null&&cutAt==null)cutAt=b.t0+h.cut;
+  if(h.look!=null&&t>=b.t0+h.look){lookI=h.i;lookAt=b.t0+h.look}
+  if(h.ans!=null&&t>=b.t0+h.ans)done[h.i]=b.t0+h.ans}
+ const sp=cutAt==null?0:eo(cl((t-cutAt)/.6)),O='#E4572E',BL='#1F5FA8',INK='#3B2416';
+ let g=`<g direction="ltr">${TXT(330,110,'é',120,BL)}${TXT(470,104,'?',96,INK)}${TXT(610,110,'è',120,O)}</g>`;
+ let bi=0;const items=cur.syl.map(x=>{const hasB=x.includes('_'),k=hasB?bi++:null;return{x,k}});
+ const size=130,wid=s=>s.length*78+(s.includes('_')?14:0),gap=56*sp,pad=26*sp;
+ const tot=items.reduce((a,it)=>a+wid(it.x)+2*pad,0)+gap*(items.length-1);let x=470-tot/2;
+ const nextK=lookI==null?-1:items.findIndex(it=>it.k===lookI)+1;
+ items.forEach((it,n)=>{const w=wid(it.x)+2*pad,cx=x+w/2,isNext=n===nextK;
+  if(sp>0)g+=`<rect x="${x}" y="190" width="${w}" height="190" rx="32" fill="${isNext?'#FFD454':'#FFF3E2'}" stroke="${INK}" stroke-width="7" opacity="${sp}"/>`;
+  const solved=it.k!=null&&done[it.k]!=null,letter=solved?cur.a[it.k]:null,pre=it.x.split('_')[0],post=it.x.split('_')[1];
+  if(it.k==null)g+=`<g direction="ltr">${TXT(cx,325,it.x,size,INK)}</g>`;
+  else{const bx=x+pad+pre.length*78;if(pre)g+=`<g direction="ltr">${TXT(x+pad+pre.length*39,325,pre,size,INK)}</g>`;
+   const bk=solved?1+.25*Math.sin(cl((t-done[it.k])/.4)*Math.PI):1;
+   g+=`<g transform="translate(${bx+46},285) scale(${bk})"><rect x="-44" y="-80" width="88" height="140" rx="20" fill="${solved?'#1E9E5A':'#fff'}" stroke="${solved?'#fff':O}" stroke-width="7" ${solved?'':'stroke-dasharray="16 12"'}/>${TXT(0,40,solved?letter:'?',size-18,solved?'#fff':O)}</g>`}
+  if(isNext){const mute=/e$/.test(it.x),p=eo(cl((t-lookAt)/.35));g+=`<g opacity="${p}" transform="translate(${cx},${462+10*(1-p)})"><rect x="-190" y="-46" width="380" height="100" rx="50" fill="${mute?O:BL}"/>${TXT(0,20,mute?'e ساكتة 🤫':'ما ساكتاش 🔊',52,'#fff','direction="rtl"')}</g>`}
+  x+=w+gap});
+ if(step)g+=`<rect x="40" y="592" width="860" height="88" rx="44" fill="${BL}"/>${TXT(470,654,step,52,'#fff','direction="rtl"')}`;
+ return `<svg width="940" height="690" viewBox="0 0 940 690" style="position:static;overflow:visible">${g}</svg>`}
 // three: count the 3 parts of each finger, 3 x n for n<=8 (card.three={n, parts, open, count, sweep, ans, step})
 function threeCard(t){
  const B=D.beats;let n=null;for(const b of B){if(b.card&&b.card.three&&b.t0<=t)n=b.card.three.n}
@@ -303,13 +350,13 @@ function fireArt(t){
  return `<svg width="940" height="500" viewBox="0 0 940 500" style="position:static;overflow:visible">${g}</svg>`}
 function special(t,cb){const C=cb.card,B=D.beats;
  const kind=C.sheet?'sheet':C.six?'six':C.three?'three':C.hands?'hands':C.pages?'pages':'riddle'+C.riddle;
- const first=B.find(b=>b.card&&(C.sheet?b.card.sheet:C.six?b.card.six:C.three?b.card.three:C.hands?b.card.hands:C.pages?b.card.pages:b.card.riddle===C.riddle));
+ const first=B.find(b=>b.card&&(C.sheet?b.card.sheet:C.six?b.card.six:C.odd?b.card.odd:C.acc?b.card.acc:C.three?b.card.three:C.hands?b.card.hands:C.pages?b.card.pages:b.card.riddle===C.riddle));
  const p=t-first.t0,s=first===B[0]?1:.75+.25*eb(p/.45),top=C.top||320;
  if(C.pages){const k=eb(p/.55);
   const pg=(src,x,r,d)=>`<img src="${src}" style="position:absolute;left:${x}px;top:${top+(1-eb((p-d)/.55))*120}px;width:380px;border:10px solid #fff;border-radius:22px;box-shadow:0 26px 60px rgba(30,8,4,.55);transform:rotate(${r+1.2*Math.sin(t*2+x)}deg);opacity:${cl((p-d)/.2)}">`;
   return pg(C.pages[0],560,4,0)+pg(C.pages[1],140,-4,.12)+`<div style="position:absolute;left:400px;top:${top-30}px;width:280px;text-align:center;background:#E4572E;color:#fff;border:8px solid #fff;border-radius:999px;font-family:B;font-weight:800;font-size:56px;direction:rtl;transform:scale(${k*(1+.04*Math.sin(t*6))})">فابور 🎁</div>`}
- const inner=C.sheet?sheetCard(t):C.six?sixCard(t):C.three?threeCard(t):C.hands?handsCard(t):C.riddle==='fire'?fireArt(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
- return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.six||C.three?690:C.hands?(B.some(b=>b.card&&b.card.hands&&b.card.hands.step)?690:570):500}px;transform:scale(${s})">${inner}</div>`}
+ const inner=C.sheet?sheetCard(t):C.six?sixCard(t):C.odd?oddCard(t):C.acc?accCard(t):C.three?threeCard(t):C.hands?handsCard(t):C.riddle==='fire'?fireArt(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
+ return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.six||C.odd||C.acc||C.three?690:C.hands?(B.some(b=>b.card&&b.card.hands&&b.card.hands.step)?690:570):500}px;transform:scale(${s})">${inner}</div>`}
 window.render=function(t){
  const B=D.beats;let bi=B.findIndex(b=>t>=b.t0&&t<b.t1+.3);if(bi<0)bi=t<B[0].t0?0:B.length-1;
  const beat=B[bi],speaking=t>=beat.t0&&t<beat.t1,u=t-beat.t0;
@@ -344,7 +391,7 @@ window.render=function(t){
  const H=D.headline;if(H){const e=1,pk=1+.05*Math.exp(-t*4)*Math.cos(t*16);h+=`<div class="c" style="top:${H.top||140}px;font-size:${H.size||96}px;transform:scale(${pk})">${H.t}</div>`}
  // card: last beat (<= t) that defines one
  let cb=null;for(const b of B){if(b.card&&(t>=b.t0+(b.card.at||0)||b===B[0]))cb=b}
- if(cb&&(cb.card.sheet||cb.card.six||cb.card.three||cb.card.hands||cb.card.pages||cb.card.riddle)){h+=special(t,cb)}
+ if(cb&&(cb.card.sheet||cb.card.six||cb.card.odd||cb.card.acc||cb.card.three||cb.card.hands||cb.card.pages||cb.card.riddle)){h+=special(t,cb)}
  else if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||330,hh=C.h||400;
   h+=`<div class="card" style="top:${top}px;height:${hh}px;opacity:${cb===B[0]?1:cl(p/.15)};transform:scale(${cb===B[0]?1+.02*Math.sin(t*5):.6+.4*s})">
   <div class="ar" style="font-size:${C.size||190}px;color:var(--bl);line-height:1.05;clip-path:inset(${cb===B[0]?'-20%':'0 0 0 '+(100-100*eo(p/.7))+'%'})">${C.ar}</div>
