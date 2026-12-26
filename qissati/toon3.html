@@ -386,15 +386,36 @@ function fireArt(t){
   if(w>.55)for(let i=0;i<9;i++){const p=((w*.55+i*.137)%1);g+=`<circle cx="${470+(i-4)*42+14*Math.sin(t*3+i)}" cy="${360-240*p}" r="${22+44*p}" fill="#B9B4BE" opacity="${.75*(1-p)*cl((w-.55)/.3)}"/>`}
   if(hit>=1)g+=TXT(470,340+10*Math.sin(t*5),'؟',190,'#E4572E')}
  return `<svg width="940" height="500" viewBox="0 0 940 500" style="position:static;overflow:visible">${g}</svg>`}
+// board: generic animated whiteboard (card.board={step, ops:[{k,t,x,y,s,c,bg,at,cross,pulse,out,clear}]}; state accumulates over beats)
+function boardCard(t){
+ const st={};let ord=[],step=null,stepT=0;
+ for(const b of D.beats){const h=b.card&&b.card.board;if(!h)continue;
+  if(h.step!==undefined&&t>=b.t0){step=h.step;stepT=b.t0}
+  for(const op of h.ops||[]){const at=b.t0+(op.at||0);if(t<at)continue;
+   if(op.clear){for(const k in st)delete st[k];ord=[];continue}
+   let it=st[op.k];if(!it){it=st[op.k]={born:at};ord.push(op.k)}
+   else if(op.x!=null&&(op.x!==it.x||op.y!==it.y)){it.px=it.x;it.py=it.y;it.moved=at}
+   for(const k in op)if(k!=='at'&&k!=='k')it[k]=op[k];
+   if(op.cross)it.crossAt=at;if(op.pulse)it.pulseAt=at;if(op.out)it.outAt=at}}
+ let h='';
+ if(step){const k=eb((t-stepT)/.35);h+=`<div style="position:absolute;left:30px;right:30px;top:24px;text-align:center;direction:rtl;font-family:B;font-weight:800;font-size:50px;line-height:1.25;color:var(--soft);transform:scale(${.7+.3*k})">${step}</div>`}
+ for(const key of ord){const it=st[key];let x=it.x,y=it.y;
+  if(it.moved!=null){const k=eo(cl((t-it.moved)/.5));x=it.px+(it.x-it.px)*k;y=it.py+(it.y-it.py)*k}
+  let sc=.2+.8*eb(cl((t-it.born)/.38)),op=cl((t-it.born)/.12);
+  if(it.pulseAt!=null){const p=t-it.pulseAt;if(p<.7)sc*=1+.35*Math.sin(cl(p/.7)*Math.PI)}
+  if(it.outAt!=null)op*=1-cl((t-it.outAt)/.3);
+  const cr=it.crossAt!=null?eo(cl((t-it.crossAt)/.35)):0;
+  h+=`<div style="position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${sc});opacity:${op};font-family:B,F;font-weight:800;font-size:${it.s||90}px;line-height:1.2;color:${it.c||'var(--bl)'};white-space:nowrap;direction:${it.rtl?'rtl':'ltr'};${it.bg?`background:${it.bg};border-radius:34px;padding:2px 34px;box-shadow:0 10px 24px rgba(60,30,10,.18);`:''}">${it.t}${cr?`<span style="position:absolute;left:-12px;top:50%;height:14px;width:calc(${cr*100}% + ${cr*24}px);background:#D7263D;border-radius:9px;transform:rotate(-8deg)"></span>`:''}</div>`}
+ return h}
 function special(t,cb){const C=cb.card,B=D.beats;
  const kind=C.sheet?'sheet':C.six?'six':C.three?'three':C.hands?'hands':C.pages?'pages':'riddle'+C.riddle;
- const first=B.find(b=>b.card&&(C.sheet?b.card.sheet:C.six?b.card.six:C.odd?b.card.odd:C.acc?b.card.acc:C.nap?b.card.nap:C.three?b.card.three:C.hands?b.card.hands:C.pages?b.card.pages:b.card.riddle===C.riddle));
+ const first=B.find(b=>b.card&&(C.board?b.card.board:C.sheet?b.card.sheet:C.six?b.card.six:C.odd?b.card.odd:C.acc?b.card.acc:C.nap?b.card.nap:C.three?b.card.three:C.hands?b.card.hands:C.pages?b.card.pages:b.card.riddle===C.riddle));
  const p=t-first.t0,s=first===B[0]?1:.75+.25*eb(p/.45),top=C.top||320;
  if(C.pages){const k=eb(p/.55);
   const pg=(src,x,r,d)=>`<img src="${src}" style="position:absolute;left:${x}px;top:${top+(1-eb((p-d)/.55))*120}px;width:380px;border:10px solid #fff;border-radius:22px;box-shadow:0 26px 60px rgba(30,8,4,.55);transform:rotate(${r+1.2*Math.sin(t*2+x)}deg);opacity:${cl((p-d)/.2)}">`;
   return pg(C.pages[0],560,4,0)+pg(C.pages[1],140,-4,.12)+`<div style="position:absolute;left:400px;top:${top-30}px;width:280px;text-align:center;background:#E4572E;color:#fff;border:8px solid #fff;border-radius:999px;font-family:B;font-weight:800;font-size:56px;direction:rtl;transform:scale(${k*(1+.04*Math.sin(t*6))})">فابور 🎁</div>`}
- const inner=C.sheet?sheetCard(t):C.six?sixCard(t):C.odd?oddCard(t):C.acc?accCard(t):C.nap?napCard(t):C.three?threeCard(t):C.hands?handsCard(t):C.riddle==='fire'?fireArt(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
- return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.six||C.odd||C.acc||C.nap||C.three?690:C.hands?(B.some(b=>b.card&&b.card.hands&&b.card.hands.step)?690:570):500}px;transform:scale(${s})">${inner}</div>`}
+ const inner=C.board?boardCard(t):C.sheet?sheetCard(t):C.six?sixCard(t):C.odd?oddCard(t):C.acc?accCard(t):C.nap?napCard(t):C.three?threeCard(t):C.hands?handsCard(t):C.riddle==='fire'?fireArt(t):`<svg width="940" height="500" viewBox="0 0 940 500" style="position:static">${C.riddle==='egg'?eggArt(t-first.t0):houseArt()}</svg>`;
+ return `<div class="card" style="left:62px;right:62px;top:${top}px;height:${C.board||C.six||C.odd||C.acc||C.nap||C.three?690:C.hands?(B.some(b=>b.card&&b.card.hands&&b.card.hands.step)?690:570):500}px;transform:scale(${s})">${inner}</div>`}
 window.render=function(t){
  const B=D.beats;let bi=B.findIndex(b=>t>=b.t0&&t<b.t1+.3);if(bi<0)bi=t<B[0].t0?0:B.length-1;
  const beat=B[bi],speaking=t>=beat.t0&&t<beat.t1,u=t-beat.t0;
@@ -429,7 +450,7 @@ window.render=function(t){
  const H=D.headline;if(H){const e=1,pk=1+.05*Math.exp(-t*4)*Math.cos(t*16);h+=`<div class="c" style="top:${H.top||140}px;font-size:${H.size||96}px;transform:scale(${pk})">${H.t}</div>`}
  // card: last beat (<= t) that defines one
  let cb=null;for(const b of B){if(b.card&&(t>=b.t0+(b.card.at||0)||b===B[0]))cb=b}
- if(cb&&(cb.card.sheet||cb.card.six||cb.card.odd||cb.card.acc||cb.card.nap||cb.card.three||cb.card.hands||cb.card.pages||cb.card.riddle)){h+=special(t,cb)}
+ if(cb&&(cb.card.board||cb.card.sheet||cb.card.six||cb.card.odd||cb.card.acc||cb.card.nap||cb.card.three||cb.card.hands||cb.card.pages||cb.card.riddle)){h+=special(t,cb)}
  else if(cb){const C=cb.card,p=t-(cb.t0+(C.at||0)),s=eb(p/.4),top=C.top||330,hh=C.h||400;
   h+=`<div class="card" style="top:${top}px;height:${hh}px;opacity:${cb===B[0]?1:cl(p/.15)};transform:scale(${cb===B[0]?1+.02*Math.sin(t*5):.6+.4*s})">
   <div class="ar" style="font-size:${C.size||190}px;color:var(--bl);line-height:1.05;clip-path:inset(${cb===B[0]?'-20%':'0 0 0 '+(100-100*eo(p/.7))+'%'})">${C.ar}</div>
