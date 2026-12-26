@@ -391,11 +391,11 @@ function boardCard(t){
  const st={};let ord=[],step=null,stepT=0;
  for(const b of D.beats){const h=b.card&&b.card.board;if(!h)continue;
   if(h.step!==undefined&&t>=b.t0){step=h.step;stepT=b.t0}
-  for(const op of h.ops||[]){const at=b.t0+(op.at||0);if(t<at)continue;
+  for(const op of h.ops||[]){const at=b.t0+(op.at||0)+(op.f?op.f*(b.t1-b.t0):0);if(t<at)continue;
    if(op.clear){for(const k in st)delete st[k];ord=[];continue}
    let it=st[op.k];if(!it){it=st[op.k]={born:at};ord.push(op.k)}
    else if(op.x!=null&&(op.x!==it.x||op.y!==it.y)){it.px=it.x;it.py=it.y;it.moved=at}
-   for(const k in op)if(k!=='at'&&k!=='k')it[k]=op[k];
+   for(const k in op)if(k!=='at'&&k!=='f'&&k!=='k')it[k]=op[k];
    if(op.cross)it.crossAt=at;if(op.pulse)it.pulseAt=at;if(op.out)it.outAt=at}}
  let h='';
  if(step){const k=eb((t-stepT)/.35);h+=`<div style="position:absolute;left:30px;right:30px;top:24px;text-align:center;direction:rtl;font-family:B;font-weight:800;font-size:50px;line-height:1.25;color:var(--soft);transform:scale(${.7+.3*k})">${step}</div>`}
