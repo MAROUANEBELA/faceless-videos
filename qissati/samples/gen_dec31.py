@@ -17,12 +17,18 @@ def beat(who,say,ops,step=None,cheer=False,gap=.2):
     return b
 def video(vid,head,size,beats,cap):
     for i,b in enumerate(beats,1): b['audio']=f'{vid}_{i:02d}.wav'
+    end=outro(); beats[-1]['gap']=.45
+    for i,b in enumerate(end,1): b['audio']=f'cta-next_{i:02d}.wav'
+    beats=beats+end
     beats[-1]['gap']=.7
     return {'id':vid,'require_audio':True,'no_teaser':True,'headline':{'t':head,'size':size,'top':170},
             'caption':cap,'beats':beats}
 Z=lambda n,c=RD: f'<span style="color:{c}">{n}</span>'
 # final zero drawn separately so it can be struck out
 def pay(f=None): return o('sh','صيفطها لشي أم ولدها كيتعلم الحساب 📤',478,605,46,f=f or .3,rtl=True,bg=PK,pulse=True)
+def outro():  # standard ending (mrb, 30/12): ask what the next video should be about + follow; voices in toon/audio/cta-next_0*.wav
+    return [beat('jedda','خليو لينا فالتعليقات: على شنو بغيتو الفيديو الجاي؟',[CL,o('q','💬',478,250,190,f=.05,pulse=True),o('n','الفيديو الجاي على شنو؟',478,450,80,W=5,rtl=True,bg=YB,pulse=True)],'نتوما اللي غتختارو 👇'),
+     beat('lina','وتابعونا باش تشوفوه!',[o('f','+ تابعونا',478,590,76,f=.05,rtl=True,bg=OR,c='#fff',pulse=True)],'نتوما اللي غتختارو 👇',cheer=True)]
 V=[]
 V.append(video('d034-solde','سر علامة <span dir="ltr">%</span> 🤫',120,[
  beat('jedda','شحال كان فعمرك ملي عرفتي سر هاد العلامة؟',[o('p','%',478,360,380,c=OR,pulse=True)],'شنو السر؟ 🤔'),
@@ -36,7 +42,7 @@ V.append(video('d034-solde','سر علامة <span dir="ltr">%</span> 🤫',120,
  beat('jedda','ضربي هي الأولى: خمسطاش فتمانين هي ألف وميتين. دابا شطبي جوج أصفار.',[CL,o('e','15 × 80 =',478,230,130,W=3,c=SO),o('r','12',400,440,210,W=6,pulse=True),o('r1','0',575,440,210,W=6,c=RD),o('r2','0',690,440,210,W=6,c=RD),o('r1',W=9,cross=True),o('r2',W=11,cross=True)],'✖️ ضربي هي الأولى'),
  beat('lina','طناش! ساهلة!',[o('r1',out=True),o('r2',out=True),o('r',x=478,y=440,s=250,c=GR,f=.02,pulse=True)],'<span dir="ltr">15% × 80 = 12</span>',cheer=True),
  beat('jedda','ودابا نتوما: صباط بربعميات درهم، وناقص عشرين فالمية. شحال غتخلصو؟',[CL,o('i','👟',190,330,210),o('a','400 درهم',600,250,130,W=3,rtl=True,pulse=True),o('b','−20%',600,430,140,W=5,c='#fff',bg=RD,pulse=True),pay(.85)],'كتبو الجواب فالتعليق 👇')],
- 'شحال كان فعمرك ملي عرفتي سر علامة %؟ 😅\nسروال بـ250 درهم وناقص 30%: شطب صفر من هنا وصفر من هنا، 3 × 25 = 75. غتخلص 175 درهم.\nودابا نتوما: صباط بـ400 درهم وناقص 20%، شحال غتخلصو؟ 👇\nصيفطها لشي أم ولدها كيتعلم الحساب.\n#ياسمين_والجدة #الحساب #الصولد #دارجة #المغرب'))
+ 'شحال كان فعمرك ملي عرفتي سر علامة %؟ 😅\nسروال بـ250 درهم وناقص 30%: شطب صفر من هنا وصفر من هنا، 3 × 25 = 75. غتخلص 175 درهم.\nودابا نتوما: صباط بـ400 درهم وناقص 20%، شحال غتخلصو؟ 👇\nصيفطها لشي أم ولدها كيتعلم الحساب.\nوخليو لينا فالتعليقات: على شنو بغيتو الفيديو الجاي؟ وتابعونا باش تشوفوه.\n#ياسمين_والجدة #الحساب #الصولد #دارجة #المغرب'))
 def note(n,c): return f'<div style="width:205px;height:112px;border-radius:14px;background:{c};border:6px solid #fff;box-shadow:0 8px 18px rgba(60,30,10,.28);color:#fff;font-size:70px;line-height:100px;text-align:center">{n}</div>'
 V20=note(20,'#8E5BC0'); V10=note(10,'#2F9E8F'); V60=note(60,'#D98324')
 V.append(video('d035-70-80-90','سر <span dir="ltr">70 · 80 · 90</span> 🤯',110,[
@@ -52,12 +58,12 @@ V.append(video('d035-70-80-90','سر <span dir="ltr">70 · 80 · 90</span> 🤯'
  beat('lina','وخمسة وتسعين؟',[CL,o('e','95 = ؟',478,350,210,f=.05,pulse=True)],'وهادي؟ 🤔'),
  beat('jedda','تمانين وخمسطاش: quatre-vingt-quinze.',[o('e','95 = 80 + 15',478,270,140,f=.02,pulse=True),o('w','<span style="color:#E4572E">quatre</span>-<span style="color:#8E5BC0">vingt</span>-<span style="color:#1E8E5A">quinze</span>',478,470,84,W=2,pulse=True)],'<span dir="ltr">80 + 15</span>'),
  beat('jedda','ودابا نتوما: كيفاش كنقولو تسعة وتسعين؟',[CL,o('e','99 = ؟',478,320,230,W=4,pulse=True),o('sh','صيفطها لشي واحد حاصل فيها 📤',478,560,48,f=.8,rtl=True,bg=PK,pulse=True)],'كتبوها فالتعليق 👇')],
- 'علاش الفرنسية كتولي حساب من بعد 60؟ 😅\n70 = 60 + 10 (soixante-dix)\n80 = 4 × 20 (quatre-vingts)\n90 = 80 + 10 (quatre-vingt-dix)\nودابا نتوما: كيفاش كنقولو 99؟ 👇\nصيفطها لشي واحد كيحصل فالأرقام بالفرنسية.\n#ياسمين_والجدة #الفرنسية #تعلم_الفرنسية #دارجة #المغرب'))
+ 'علاش الفرنسية كتولي حساب من بعد 60؟ 😅\n70 = 60 + 10 (soixante-dix)\n80 = 4 × 20 (quatre-vingts)\n90 = 80 + 10 (quatre-vingt-dix)\nودابا نتوما: كيفاش كنقولو 99؟ 👇\nصيفطها لشي واحد كيحصل فالأرقام بالفرنسية.\nوخليو لينا فالتعليقات: على شنو بغيتو الفيديو الجاي؟ وتابعونا باش تشوفوه.\n#ياسمين_والجدة #الفرنسية #تعلم_الفرنسية #دارجة #المغرب'))
 wtf=HERE/'dec31_wt.json'; WT=json.loads(wtf.read_text()) if wtf.exists() else {}
 for v in V:
     for i,b in enumerate(v['beats']):
         w=b['say'].split(); L=[len(x)+1 for x in w]
-        b['wt']=WT[v['id']][i] if v['id'] in WT else [round(sum(L[:k])/sum(L),2) for k in range(len(w))]
+        b['wt']=(WT[v['id']]+WT.get('cta-next',[]))[i] if i<len(WT.get(v['id'],[])+WT.get('cta-next',[])) else [round(sum(L[:k])/sum(L),2) for k in range(len(w))]
         for op in b['card']['board']['ops']:  # W = index of the spoken word this event lands on
             if 'W' in op: op['f']=b['wt'][op.pop('W')]
         assert len(b['wt'])==len(w),(v['id'],b['say'])
