@@ -19,7 +19,7 @@ def video(vid,head,size,beats,cap):
     for i,b in enumerate(beats,1): b['audio']=f'{vid}_{i:02d}.wav'
     beats[-1]['gap']=.7
     return {'id':vid,'require_audio':True,'no_teaser':True,'headline':{'t':head,'size':size,'top':170},
-            'caption':cap+'\nبغيتي ولدك يتعلم وهو كيلعب؟ كتب «لعب» فالخاص 📩','beats':beats}
+            'caption':cap,'beats':beats}
 Z=lambda n,c=RD: f'<span style="color:{c}">{n}</span>'
 # final zero drawn separately so it can be struck out
 def pay(f=None): return o('sh','صيفطها لشي أم ولدها كيتعلم الحساب 📤',478,605,46,f=f or .3,rtl=True,bg=PK,pulse=True)

@@ -1,4 +1,4 @@
-"""Render dec31.json with toon3.html (parallel frame capture), then append the game outro.
+"""Render dec31.json with toon3.html (parallel frame capture).
 Usage: python qissati/samples/render_dec31.py [video ids]   env: CHROME=/path/to/chrome JOBS=4 TEMPO=1.08"""
 import sys, os, json, pathlib, subprocess, shutil
 from concurrent.futures import ProcessPoolExecutor
@@ -46,10 +46,8 @@ def build(v):
     for j, (o, _) in enumerate(ev): fl.append(f'[{j + 2 + len(au)}:a]volume=0.22,afade=t=out:st=0.02:d=0.18,adelay={int(o * 1000)}:all=1[e{j}]')
     k = ['[m]'] + [f'[a{j}]' for j in range(len(au))] + [f'[e{j}]' for j in range(len(ev))]
     fl.append(''.join(k) + f'amix=inputs={len(k)}:normalize=0:duration=first,alimiter=limit=0.95,apad[o]')
-    # main + outro in one pass (outro is 48 kHz stereo)
-    cmd += ['-i', str(ROOT / 'qissati/outro/outro-lab.mp4')]; z = 2 + len(au) + len(ev)
-    fl[-1] = fl[-1].replace('[o]', f',atrim=0:{n / FPS},aresample=48000,aformat=channel_layouts=stereo[o]')
-    fl.append(f'[0:v]setsar=1,fps={FPS},format=yuv420p[v0];[{z}:v]setsar=1,fps={FPS},format=yuv420p[v1];[{z}:a]aresample=48000,aformat=channel_layouts=stereo[a_o];[v0][o][v1][a_o]concat=n=2:v=1:a=1[V][A]')
+    fl[-1] = fl[-1].replace('[o]', f',atrim=0:{n / FPS},afade=t=out:st={n / FPS - .5}:d=0.5,aresample=48000,aformat=channel_layouts=stereo[A]')  # no game outro (mrb, 30/12)
+    fl.append(f'[0:v]setsar=1,fps={FPS},format=yuv420p[V]')
     out = ROOT / 'qissati/renders' / f"{v['id']}.mp4"
     sh(*cmd, '-filter_complex', ';'.join(fl), '-map', '[V]', '-map', '[A]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', str(out)); print('done', out, dur)
 
