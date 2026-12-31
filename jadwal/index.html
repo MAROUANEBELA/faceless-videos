@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>جدول الضرب مع الجدّة</title>
+<meta name="description" content="3 أيام فابور باش نحفظو جدول الضرب بحيل الجدة. 10 دقايق فالنهار.">
+<meta property="og:title" content="جدول الضرب مع الجدّة">
+<meta property="og:description" content="3 أيام فابور، 10 دقايق فالنهار.">
+<meta property="og:image" content="https://marouanebela.github.io/faceless-videos/jadwal/hila-9.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Baloo;src:url(BalooBhaijaan2.woff2);font-weight:400 800;font-display:swap}
+@font-face{font-family:Fred;src:url(Fredoka.woff2);font-weight:300 700;font-display:swap;unicode-range:U+30-39}
+:root{color-scheme:light;--wall:#A9432A;--deep:#7E2433;--teal:#13696B;--gold:#F2B83F;--cream:#FFF6E6;--ink:#3B1F14;--soft:#6B4A3A;--green:#1B7F4B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 18px/1.6 Fred,Baloo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2;font-weight:800}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible,.fg:focus-visible,summary:focus-visible{outline:4px solid #1F5FA8;outline-offset:3px}
+bdi{unicode-bidi:isolate;white-space:nowrap}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+.hero{background:var(--wall);color:#fff;overflow:hidden}
+.hero .in{max-width:860px;margin:0 auto;padding:26px 18px 0;text-align:center}
+.hero h1{font-size:clamp(36px,10vw,54px)}.hero p{font-size:20px;margin:8px auto 0;max-width:30em}
+.arch{position:relative;height:clamp(220px,58vw,320px);max-width:520px;margin:18px auto 0;background:var(--deep);border:8px solid var(--gold);border-bottom:0;border-radius:260px 260px 0 0;overflow:hidden}
+.arch svg{position:absolute;bottom:-34%;width:54%;height:125%}.arch .l{right:1%}.arch .j{left:0;bottom:-31%}
+.arch b{position:absolute;top:10%;left:0;right:0;font-size:clamp(30px,8vw,44px);color:var(--gold);line-height:1}
+.main{display:block;width:100%;min-height:58px;border-radius:18px;background:var(--teal);color:#fff;font-weight:800;font-size:21px;padding:12px 18px;margin-top:16px;text-align:center;text-decoration:none}
+.main:active{transform:translateY(2px)}.main:disabled{background:#8FA5A2}
+.line{display:block;width:100%;min-height:50px;border-radius:16px;border:3px solid var(--teal);color:var(--teal);font-weight:700;padding:8px 16px;margin-top:12px;text-align:center;text-decoration:none;background:#fff}
+section,section.wrap{padding-block:26px}
+.days{list-style:none;margin:14px 0 0;padding:0}
+.days li{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:2px solid #EFDDC2}
+.days .n{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:23px;font-weight:700;background:#EFDDC2}
+.days .open .n{background:var(--gold)}.days .done .n{background:var(--green);color:#fff}
+.days button{flex:1;text-align:start;min-height:52px}.days h3{font-size:19px}.days p{font-size:16px;color:var(--soft);line-height:1.35}
+.days .lock{flex:1}
+summary{cursor:pointer;font-weight:700;min-height:48px;padding:12px 0;color:var(--teal)}
+.band{background:var(--teal);color:#fff}.band ol{margin:12px 0 0;padding-inline-start:24px}.band li{margin:8px 0}
+.top{display:flex;align-items:center;gap:12px;padding:12px 0}
+.top button{flex:none;min-width:48px;height:48px;border-radius:14px;background:#EFDDC2;font-weight:700;padding:0 14px}
+.bar{flex:1;height:14px;border-radius:9px;background:#EFDDC2;overflow:hidden}.bar i{display:block;height:100%;background:var(--green);border-radius:9px;transition:width .25s}
+.stage{text-align:center;padding:6px 0 34px}.stage h2{font-size:29px;margin-bottom:8px}
+.vis{background:#fff;border:5px solid var(--gold);border-radius:26px;padding:16px 12px;margin:14px 0;min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.vis svg{max-width:100%;height:auto}.hands{width:100%}.vis .op{font-size:44px;font-weight:700;color:#1F5FA8;direction:ltr;line-height:1.1}.vis .op{white-space:nowrap}.vis .op em{font-style:normal;color:var(--green)}
+.say{display:flex;gap:10px;align-items:center;text-align:start}.say svg{flex:none;width:74px;height:84px}
+.say p{background:#fff;border-radius:18px;padding:11px 15px;font-weight:600;flex:1}
+.q{font-size:clamp(50px,16vw,72px);font-weight:700;direction:ltr;color:#1F5FA8;line-height:1.1;margin:8px 0}
+.q span{display:inline-block;min-width:1.5em;border-bottom:7px solid var(--gold);color:var(--ink)}
+.q.ok span{color:var(--green);border-color:var(--green)}.q.no span{color:var(--teal);border-color:var(--teal)}
+.msg{min-height:84px;font-weight:600;display:grid;place-items:center;padding:4px 0}
+.pad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;direction:ltr;max-width:380px;margin:0 auto}
+.pad button{min-height:60px;border-radius:18px;background:#fff;border:3px solid #E5CFAE;font-size:29px;font-weight:700}
+.pad button:active{background:var(--gold)}.pad .go{background:var(--teal);border-color:var(--teal);color:#fff;font-size:21px}.pad .del{font-size:18px}
+video{width:min(100%,290px);border-radius:22px;border:5px solid var(--gold);background:var(--deep);display:block;margin:12px auto}
+.big{font-size:62px;font-weight:700;color:var(--green);line-height:1.1}
+.fg[role]{cursor:pointer}
+fieldset{border:0;padding:0;margin:18px 0 0}legend{font-weight:700;padding:0;margin-bottom:6px}
+.opt{display:flex;flex-wrap:wrap;gap:9px}.opt label{position:relative}.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.opt span{display:block;padding:9px 16px;border-radius:14px;background:#fff;border:3px solid #E5CFAE;min-height:46px}.opt input:checked+span{background:var(--gold);border-color:var(--ink)}.opt input:focus-visible+span{outline:4px solid #1F5FA8}
+textarea{width:100%;min-height:90px;font:inherit;border:3px solid #E5CFAE;border-radius:14px;padding:10px;background:#fff;color:inherit}
+.note{font-size:16px;color:var(--soft)}
+footer{padding:22px 0 40px;font-size:15px;color:var(--soft);text-align:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div id="app"></div>
+<script src="chars.js"></script><script src="core.js"></script>
+<script>
+{
+const FORM_URL='';            // address that receives the anonymous answers; empty = preview, nothing is sent
+const app=document.getElementById('app');
+let S={done:{},test:null};try{S=Object.assign(S,JSON.parse(localStorage.getItem('jadwal-v1')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('jadwal-v1',JSON.stringify(S))}catch(e){}};
+const $=s=>app.querySelector(s),shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const flip=f=>Math.random()<.5?[f[1],f[0]]:f;
+const who=(w,t)=>`<div class="say"><svg aria-hidden="true"><use href="#${w}"/></svg><p>${t}</p></div>`;
+const view=h=>{app.innerHTML=h;scrollTo(0,0)};
+let key$=null;addEventListener('keydown',e=>key$&&key$(e));
+
+function home(){key$=null;
+ const next=[1,2,3].find(d=>!S.done[d]);
+ view(`<header class="hero"><div class="in"><h1>جدول الضرب مع الجدّة</h1><p>حيلة وحدة فالنهار، وتقريباً 10 دقايق. هادو 3 أيام اللولين، فابور.</p>
+ <div class="arch"><b dir="ltr">7 × 8</b><svg class="l" role="img" aria-label="ياسمين"><use href="#lina"/></svg><svg class="j" role="img" aria-label="الجدة"><use href="#jedda"/></svg></div></div></header>
+ <main><section class="wrap"><button class="main" data-day="${next||1}">${next?(next===1?'يلاه نبداو النهار 1':'نكملو: النهار '+next):'نعاودو النهار 1'}</button>
+ <button class="line" data-go="guide">للأم ولا الأب: قراو هادي اللولة (دقيقتين)</button>
+ <ol class="days">${[1,2,3].map(d=>`<li class="${S.done[d]?'done':'open'}"><span class="n">${d}</span><button data-day="${d}"><h3>${DAYS[d][0]}</h3><p>${S.done[d]?'سالينا هاد النهار':DAYS[d][1]}</p></button></li>`).join('')}</ol>
+ ${S.done[3]&&FORM_URL?'<button class="main" data-go="form">قولو لينا رأيكم (3 أسئلة)</button>':''}
+ <details><summary>شنو كاين من النهار 4 حتى 21؟</summary><p>هادشي مازال كيتوجد. ها البرنامج كامل:</p><ol class="days">${DAYS.map((x,d)=>d<4?'':`<li><span class="n">${d}</span><div class="lock"><h3>${x[0]}</h3><p>${x[1]}</p></div></li>`).join('')}</ol></details>
+ </section></main><footer class="wrap">ما كنطلبو لا سمية ولا نمرة ولا صورة. التقدم كيتسجل غير فهاد التيليفون.</footer>`)}
+
+function guide(){key$=null;view(`<div class="wrap"><div class="top"><button data-go="home">رجوع</button></div></div>
+ <section class="band"><div class="wrap"><h2>دور الأم ولا الأب، فدقيقتين</h2><ol><li><b>تقريباً 10 دقايق فالنهار</b>، فنفس الوقت. مثلاً من بعد الكاسكروط.</li><li><b>النهار 1 فيه اختبار قصير.</b> ما كاين لا نقطة لا عقاب. غنعاودوه فالنهار 21 ونقارنو.</li><li><b>خليو الولد ولا البنت يجاوبو بوحدهم.</b> إلا ما عرفوش، كيوركو على «ما عرفتهاش» والجدة كتفكرهم بالحيلة.</li><li><b>ما خاصكمش تكونو قاريين الحساب.</b> الجواب والحيلة كيبانو من بعد كل سؤال.</li></ol></div></section>
+ <section class="wrap"><h2>إلا حصلو، شنو نقولو؟</h2>${who('jedda','«ما عليش. أشمن حيلة كتنفع هنا؟» ومن بعد نتسناو 5 ثواني قبل ما نعاونو.')}
+ <p style="margin-top:12px"><b>إلا كانو عيانين:</b> نحبسو، ونكملو غدا. نهار ناقص حسن من نهار بالبكا.</p><p style="margin-top:12px"><b>إلا فات نهار:</b> كملو منين وقفتو، بلا ما تعاودو من اللول.</p>
+ <p style="margin-top:12px"><b>لمن هاد البرنامج؟</b> للي بدا الضرب فالمدرسة، ولا للي قراه ونساه.</p>
+ <a class="main" id="pdf" href="jadwal-3-iyam.pdf" target="_blank" rel="noopener">نسخة الطباعة (PDF)</a><button class="line" data-day="1">يلاه نبداو</button></section>`);
+ // inside Claude's preview a plain file link may be blocked, so hand the file over through its download feature
+ $('#pdf').onclick=async e=>{if(!window.claude||!claude.use)return;e.preventDefault();const d=await claude.use('downloads');if(!d)return;try{await d.save({filename:'jadwal-3-iyam.pdf',data:await(await fetch('jadwal-3-iyam.pdf')).blob()})}catch(x){}}}
+
+// ---- one day = list of stages
+let D,ST,si;
+function day(d){D=d;ST=d===1?['test','trick','new']:['warm','trick','new'];si=0;run()}
+function frame(p,h){view(`<div class="wrap"><div class="top"><button data-go="home">خروج</button><div class="bar" role="progressbar" aria-label="التقدم" aria-valuenow="${Math.round(p*100)}"><i style="width:${p*100}%"></i></div></div><div class="stage">${h}</div></div>`)}
+function next(){si++;si<ST.length?run():finish()}
+function run(){key$=null;const s=ST[si];
+ if(s==='test')card('الاختبار اللول','12 سؤال، بلا وقت وبلا نقطة. اللي ما عرفناهاش، نوركو على «ما عرفتهاش» وندوزو.','jedda',()=>quiz(TEST,{test:true}));
+ if(s==='warm')card('نفكرو ديال البارح',`${SCHED[D].length} ديال الضربات اللي داز علينا.`,'lina',()=>quiz(shuffle(SCHED[D]).map(flip),{}));
+ if(s==='trick')trick(0);
+ if(s==='new')card('دابا نوبتك',`${FACTS[D].length} ديال الضربات بحيلة اليوم. إلا غلطنا، كترجع لينا حتى نعرفوها.`,'lina',()=>quiz(shuffle(FACTS[D]).map(flip),{}))}
+function card(t,p,w,f){frame(si/3,`<h2>${t}</h2><svg width="220" height="250" aria-hidden="true"><use href="#${w}"/></svg><p>${p}</p><button class="main" id="go">يلاه</button>`);$('#go').onclick=f}
+
+const TR={1:[
+ [()=>dots(3,7)+'<div class="op">3 × 7 = <em>21</em></div>','jedda','هادو 3 ديال السطور، وفكل سطر 7. نحسبوهم: 21.'],
+ [()=>dots(7,3)+'<div class="op">7 × 3 = <em>21</em></div>','lina','قلبنا اللوحة! ولاو 7 ديال السطور، وفكل سطر 3. وباقا 21.'],
+ [()=>'<div class="op">3 × 7 = 7 × 3</div>','jedda','يعني إلا عرفنا وحدة، عرفنا ختها. ما بين 2 و9 كاين 64 ضربة، وخاصنا نعرفو غير 36.'],
+ [()=>dots(2,7)+'<div class="op">2 × 7<br>7 + 7 = <em>14</em></div>','jedda','وجدول 2 هو الدوبل: ناخدو العدد ونزيدوه على راسو.']],
+2:[['v','hila-9','jedda','تفرجو مع الجدة. ومن بعد نجربو بيدينا.'],
+ [()=>hands(4,1)+'<div class="op">9 × 4 = ؟</div>','jedda',`باش نحسبو ${L('9 × 4')}، نطويو الصبع رقم 4.`],
+ [()=>hands(4,2)+'<div class="op">9 × 4 = <em>36</em></div>','lina','قبل منو 3، ومن بعدو 6. الجواب 36!'],
+ ['tap',0,'jedda','وركو على أي صبع باش يتطوى. ومن بعد ديروها بيديكم بصح.'],
+ [()=>'<div class="op">9 × 1 … 9 × 10</div>','jedda','عقلو: هاد الحيلة كتخدم غير مع جدول 9، من 1 حتى 10.']],
+3:[['v','hila-5','jedda','نفس السر كيخدم حتى مع الأعداد الكبيرة. شوفو 18.'],
+ [()=>dots(2,4)+'<div class="op">8 → 4 → <em>40</em></div>','jedda','8 عدد زوجي: النص ديالو 4، ونزيدو حداه 0. الجواب 40.'],
+ [()=>'<div class="op">7 → 6 → 3 → <em>35</em></div>','lina','و7 فردي، ما كيتقسمش على جوج! ناخدو اللي قبلو: 6. النص ديالو 3، ونزيدو حداه 5. الجواب 35.'],
+ [()=>'<div class="op" dir="rtl" style="direction:rtl">زوجي ← <em>0</em></div><div class="op" style="direction:rtl">فردي ← <em>5</em></div>','jedda','جدول 5 ديما كيسالي بـ0 ولا بـ5. إلا خرج لينا رقم آخر، نعاودو نحسبو.']]};
+function trick(i){const T=TR[D],[v,a,w,x]=T[i].length===3?[T[i][0],0,T[i][1],T[i][2]]:T[i];
+ const body=v==='v'?`<video controls playsinline preload="metadata" poster="${a}.jpg" src="${a}.mp4"></video>`:v==='tap'?`<div class="vis" id="tap"></div>`:`<div class="vis">${v()}</div>`;
+ frame((si+(i+1)/(T.length+1))/3,`<h2>${DAYS[D][0]}</h2>${body}${who(w,x)}<button class="main" id="go">${i<T.length-1?'اللي من بعد':'فهمتها'}</button>${i?'<button class="line" id="bk">اللي قبل</button>':''}`);
+ $('#go').onclick=()=>i<T.length-1?trick(i+1):next();if(i)$('#bk').onclick=()=>trick(i-1);
+ if(v==='tap'){const t=$('#tap'),dr=n=>{t.innerHTML=hands(n,n?2:0,{tap:1})+`<div class="op" aria-live="polite">${n?`9 × ${n} = <em>${9*n}</em>`:'9 × ؟'}</div>`;t.querySelectorAll('.fg').forEach(g=>{g.onclick=()=>dr(+g.dataset.k);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();dr(+g.dataset.k)}}})};dr(0)}}
+
+function quiz(list,o){let q=list.map(f=>({f,first:true})),done=0,score=0,total=list.length,val='',lock=false;const miss=[];
+ function show(){val='';lock=false;const [a,b]=q[0].f;
+  frame((si+done/total)/3,`<p class="note">${o.test?`السؤال ${done+1} من ${total}`:`باقي ${q.length}`}</p><div class="q" id="q">${a} × ${b} = <span id="v">&nbsp;</span></div><div class="msg" id="m" aria-live="polite"></div>
+  <div class="pad" id="pad">${[1,2,3,4,5,6,7,8,9].map(n=>`<button data-n="${n}">${n}</button>`).join('')}<button class="del" data-n="x">مسح</button><button data-n="0">0</button><button class="go" data-n="ok">جاوب</button></div><button class="line" id="idk">ما عرفتهاش</button>`);
+  $('#pad').onclick=e=>{const b=e.target.closest('button');b&&press(b.dataset.n)};$('#idk').onclick=()=>answer(null);
+  key$=e=>{if(e.target.closest&&e.target.closest('.line,.main,.top'))return;if(/^\d$/.test(e.key))press(e.key);else if(e.key==='Backspace')press('x');else if(e.key==='Enter'){e.preventDefault();press('ok')}}}
+ function press(n){if(lock)return;if(n==='ok'){if(val)answer(+val);return}val=n==='x'?val.slice(0,-1):(val+n).slice(0,2);$('#v').textContent=val||'\u00a0'}
+ function answer(x){if(lock)return;lock=true;const c=q.shift(),[a,b]=c.f,ok=x===a*b;
+  if(ok&&c.first)score++;if(!ok&&c.first)miss.push(c.f);
+  if(o.test){done++;return q.length?show():end()}
+  $('#q').className='q '+(ok?'ok':'no');$('#v').textContent=a*b;$('#idk').remove();
+  if(ok)done++;else q.splice(Math.min(2,q.length),0,{f:[b,a],first:false});
+  $('#m').innerHTML=ok?'<span>صحيحة!</span>':`<span>${x===null?'ما عليش.':'قريب نوصلو.'} ${hint(a,b)}</span>`;
+  $('#pad').outerHTML=`<button class="main" id="nx">${ok?'اللي من بعد':'فهمت، غترجع ليا'}</button>`;const f=()=>q.length?show():end();$('#nx').onclick=f;$('#nx').focus()}
+ function end(){key$=null;if(!o.test){S.last={d:D,score,total};return next()}
+  S.test={score,total,at:new Date().toLocaleDateString('en-CA')};save();
+  frame(1/3,`<h2>سالينا الاختبار</h2><p class="big">${L(score+' / '+total)}</p>${who('jedda','هادي غير البداية. فالنهار 21 غنعاودو نفس الأسئلة، ونشوفو شنو تبدل.')}${miss.length?`<p style="margin-top:14px">اللي غنخدمو عليهم: ${miss.map(f=>L(f[0]+' × '+f[1])).join('، ')}</p>`:''}<button class="main" id="go">دابا حيلة اليوم</button>`);$('#go').onclick=next}
+ show()}
+
+function finish(){key$=null;S.done[D]=1;save();try{new Audio('bravo.mp3').play().catch(()=>{})}catch(e){}
+ const n=[1,2,3].filter(d=>S.done[d]).reduce((s,d)=>s+FACTS[d].length,0),r=S.last;
+ frame(1,`<h2>تبارك الله! سالينا النهار ${D}</h2><svg width="220" height="250" aria-hidden="true"><use href="#${D%2?'lina':'jedda'}"/></svg><p>جاوبنا على <b>${L(r.score+' / '+r.total)}</b> ديال حيلة اليوم من المرة اللولة.</p><p>داز علينا <b>${n}</b> من 36 ضربة ديال الجدول كامل.</p>
+ ${who('jedda',['','سولو شي واحد فالدار: شحال 7 × 2؟ ومن بعد قلبوها ليه.','وريو لشي واحد فالدار جدول 9 بالصباع.','قولو لشي واحد فالدار: 5 فأي عدد، ونتوما جاوبو بالنص.'][D])}
+ ${D<3?`<p style="margin-top:14px">النهار ${D+1} نخليوه لغدا. الراحة كتعاون باش الحفظ يثبت.</p><button class="main" data-go="home">واخا</button>`:(FORM_URL?'<button class="main" data-go="form">للأم ولا الأب: 3 أسئلة قصار</button><button class="line" data-go="home">رجوع للبداية</button>':'<button class="main" data-go="home">رجوع للبداية</button>')}`)}
+
+function form(){key$=null;const R=(n,l,o)=>`<fieldset><legend>${l}</legend><div class="opt">${o.map((x,i)=>`<label><input type="radio" id="${n}${i}" name="${n}" value="${x}"><span>${x}</span></label>`).join('')}</div></fieldset>`;
+ view(`<div class="wrap"><div class="top"><button data-go="home">رجوع</button></div><section style="padding-top:6px"><h2>رأيكم، بلا سمية</h2><p class="note">للأم ولا الأب. ما كنسولوش على سمية الدراري ولا على العمر ديالهم.</p><form id="f">${R('done','واش كمل 3 أيام؟',['كملهم كاملين','وقف فالنهار 1','وقف فالنهار 2','وقف فالنهار 3'])}${R('worth','واش هادشي يستاهل يكمل حتى 21 يوم؟',['إييه','ما عرفتش','لا'])}<fieldset><legend><label for="miss">شنو ناقص، ولا شنو كان صعيب؟</label></legend><textarea id="miss" name="miss" maxlength="600"></textarea></fieldset><button class="main">صيفط</button><p class="note" id="r" role="status" style="margin-top:12px"></p></form></section></div>`);
+ $('#f').onsubmit=async e=>{e.preventDefault();const d=new FormData(e.target),r=$('#r');if(!d.get('done')){r.textContent='ختارو جواب فالسؤال اللول.';return}
+  if(!FORM_URL){r.textContent='هادي نسخة ديال المعاينة: الجواب ما تصيفطش.';return}
+  const b=e.target.querySelector('.main');b.disabled=true;try{await fetch(FORM_URL,{method:'POST',mode:'no-cors',body:d});r.textContent='وصلنا الجواب ديالكم. شكراً!'}catch(x){b.disabled=false;r.textContent='ما مشاش الجواب. شوفو الأنترنيت وعاودو.'}}}
+
+app.addEventListener('click',e=>{const b=e.target.closest('[data-day],[data-go]');if(!b)return;if(b.dataset.day)day(+b.dataset.day);else({home,guide,form})[b.dataset.go]()});
+home();
+}
+</script></body></html>
